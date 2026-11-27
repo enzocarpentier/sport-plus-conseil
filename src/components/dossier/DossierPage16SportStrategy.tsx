@@ -33,7 +33,7 @@ export const DossierPage16SportStrategy: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Cette exigence sportive s&apos;illustre par des réalisations techniques remarquables : à l&apos;Open de Rouen, l&apos;agence relève chaque année le défi logistique d&apos;installer et de stabiliser en quelques jours une terre battue indoor chauffée aux normes internationales de la WTA au sein du Kindarena. Pour les NBA Paris Games et le All Star Game à l&apos;Accor Arena, elle supervise la pose de parquets en bois franc amortissants certifiés par la NBA et la FIBA. Sur le plan de l&apos;accueil, Sport Plus Conseil gère une chaîne logistique haut de gamme dédiée aux stars mondiales (hôtellerie cinq étoiles, régimes nutritionnels individualisés, navettes blindées sous escorte, conciergerie privée, espaces de récupération cryothérapeutique), instaurant un climat de confiance réciproque avec les joueuses WTA et les franchises NBA.
+          Cette exigence sportive s&apos;illustre par des réalisations techniques remarquables : à l&apos;Open de Rouen, l&apos;agence installe et stabilise en quelques jours une terre battue indoor chauffée aux normes internationales de la WTA au sein du Kindarena. Pour les NBA Paris Games et le All Star Game à l&apos;Accor Arena, elle supervise la pose de parquets en bois franc amortissants certifiés par la NBA et la FIBA. Sur le plan de l&apos;accueil, Sport Plus Conseil orchestre une chaîne logistique haut de gamme dédiée aux athlètes mondiaux (hôtellerie de prestige, conciergerie privée, espaces de récupération), instaurant une confiance pérenne avec les joueuses WTA et les franchises NBA.
         </p>
 
         <h2 className="academic-h1">

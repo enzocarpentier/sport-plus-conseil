@@ -33,7 +33,7 @@ export const DossierPage07PestelPolEco: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Pour Sport Plus Conseil, la dimension politique s&apos;exprime par une relation étroite avec les pouvoirs locaux, notamment la Métropole de Rouen Normandie et la Région Normandie pour le Seine-Marathon 76 et l&apos;Open de tennis. Les collectivités agissent comme des partenaires institutionnels exigeant des retombées mesurables en animation territoriale, inclusion sociale et rayonnement d&apos;image. L&apos;agence doit se conformer aux règles strictes de la commande publique et aux conventions pluriannuelles d&apos;objectifs, tout en anticipant les aléas des alternances électorales locales.
+          Pour Sport Plus Conseil, la dimension politique s&apos;exprime par une relation étroite avec les pouvoirs locaux (Métropole de Rouen Normandie et Région Normandie pour le Seine-Marathon 76 et l&apos;Open de tennis). Les collectivités agissent comme des partenaires institutionnels exigeant des retombées mesurables en animation territoriale, inclusion sociale et rayonnement d&apos;image. L&apos;agence se conforme aux règles strictes de la commande publique et aux conventions pluriannuelles d&apos;objectifs, tout en anticipant les aléas des alternances électorales locales.
         </p>
 
         <h2 className="academic-h1">
@@ -41,11 +41,11 @@ export const DossierPage07PestelPolEco: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Sur le plan économique, le marché du spectacle sportif connaît une polarisation marquée des investissements publicitaires. Si les entreprises maintiennent des budgets conséquents pour des opérations d&apos;hospitalités VIP et de relations publiques à forte valeur expérientielle, elles rationalisent leurs dépenses de sponsoring classique. L&apos;agence conçoit ainsi des offres hautement segmentées pour fidéliser les décideurs économiques au All Star Game et à l&apos;Open Capfinances, sécurisant des marges unitaires substantielles indispensables à son modèle d&apos;affaires.
+          Sur le plan économique, le marché connaît une polarisation des investissements publicitaires. Si les entreprises maintiennent des budgets conséquents pour des hospitalités VIP et des relations publiques à forte valeur expérientielle, elles rationalisent leurs dépenses de sponsoring classique. L&apos;agence conçoit ainsi des offres segmentées pour fidéliser les décideurs au All Star Game et à l&apos;Open Capfinances, sécurisant des marges unitaires substantielles indispensables à son modèle d&apos;affaires.
         </p>
 
         <p>
-          Parallèlement, le secteur subit une inflation structurelle des coûts d&apos;exploitation : hausse des loyers des grandes enceintes (Accor Arena, Kindarena), renchérissement énergétique (chauffage de la terre battue indoor), logistique et sécurité privée agréée CNAPS. À cette tension s&apos;ajoute un risque financier méconnu : le risque de change Dollar américain / Euro. En effet, les contrats de production NBA et les dotations officielles du circuit WTA (Prize Money contractuel en dollars américains) exposent l&apos;agence aux fluctuations des devises, imposant une gestion financière rigoureuse de couverture de change à terme pour préserver ses marges d&apos;exploitation.
+          Parallèlement, le secteur subit une inflation des coûts d&apos;exploitation : hausse des loyers d&apos;arénas (Accor Arena, Kindarena), renchérissement énergétique (chauffage de la terre battue indoor), logistique et sécurité privée agréée CNAPS. S&apos;y ajoute un risque financier méconnu : le risque de change Dollar / Euro. En effet, les contrats NBA et les dotations officielles WTA (Prize Money fixé en dollars américains) exposent l&apos;agence aux fluctuations des devises, imposant une couverture de change rigoureuse à terme pour préserver ses marges d&apos;exploitation.
         </p>
       </div>
 

@@ -31,10 +31,6 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
 
       {/* Centre : Titre, nature et objet d'étude concret */}
       <div className="text-center space-y-4 py-4 my-auto">
-        <p className="text-[10pt] uppercase tracking-[0.2em] text-gray-600 font-medium">
-          Dossier d&apos;Évaluation Continue : Note Stratégique (75 %)
-        </p>
-
         <h1 className="text-[15.5pt] font-bold leading-snug uppercase max-w-xl mx-auto text-black">
           Analyse Stratégique et Modèle d&apos;Affaires d&apos;une Organisation Sportive de Niveau 2 : Le Cas de Sport Plus Conseil et de l&apos;Open Capfinances (WTA 250)
         </h1>

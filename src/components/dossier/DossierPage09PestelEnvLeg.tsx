@@ -29,23 +29,23 @@ export const DossierPage09PestelEnvLeg: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          La dimension environnementale constitue aujourd&apos;hui un impératif stratégique majeur. Sous l&apos;impulsion de l&apos;Agenda Olympique 2020+5 du CIO et des cadres de responsabilité sociétale (Jurisport n° 117), Sport Plus Conseil intègre la sobriété écologique et les principes de la norme ISO 26000 au cœur de son ingénierie. L&apos;empreinte carbone d&apos;une compétition sportive provenant essentiellement des transports, l&apos;agence noue des partenariats avec les réseaux urbains (gratuité du réseau Astuce pour les coureurs du Seine-Marathon 76) et incite aux mobilités douces.
+          L&apos;écologie est aujourd&apos;hui un enjeu central. En suivant les recommandations de l&apos;Agenda Olympique 2020+5 du CIO et les règles de responsabilité sociétale (RSE, norme ISO 26000), Sport Plus Conseil cherche à réduire l&apos;impact environnemental de ses événements. Comme les déplacements du public représentent la plus grande part de pollution, l&apos;agence travaille avec les transports locaux (gratuité du réseau Astuce pour les coureurs du Seine-Marathon 76) afin d&apos;encourager les trajets sans voiture.
         </p>
 
         <p>
-          Sur le plan de l&apos;économie circulaire, l&apos;agence a banni le plastique à usage unique sur ses ravitaillements de masse, remplaçant les bouteilles jetables par des rampes d&apos;eau courante et des gobelets réutilisables consignés. La valorisation des biodéchets des salons VIP fait l&apos;objet de conventions avec des associations locales de redistribution et de compostage. Cette éco-conception proactive est devenue un critère éliminatoire lors des appels d&apos;offres des métropoles et un argument de vente décisif auprès des sponsors soucieux de leurs indicateurs RSE.
+          Sur le terrain, l&apos;agence a supprimé les bouteilles en plastique jetables sur ses courses, en les remplaçant par des rampes d&apos;eau et des gobelets réutilisables. Les restes alimentaires des espaces VIP sont aussi triés et redistribués avec des associations locales de compostage et d&apos;aide alimentaire. Cette démarche écologique est devenue indispensable pour remporter les appels d&apos;offres des villes et convaincre les sponsors.
         </p>
 
         <h2 className="academic-h1">
-          2.6 L&apos;Environnement Légal : Normes ERP, Sécurité Publique et Cahiers des Charges
+          2.6 L&apos;Environnement Légal : Sécurité des Salles, Contrats et Données
         </h2>
 
         <p>
-          Le cadre juridique régissant l&apos;événementiel sportif en France figure parmi les plus stricts au monde. L&apos;exploitation d&apos;arénas fermées de premier plan (Accor Arena, Kindarena) impose le respect rigoureux des normes relatives aux Établissements Recevant du Public (ERP) de 1ère catégorie : commissions préfectorales de sécurité, dimensionnement des issues de secours, systèmes de désenfumage et accessibilité PMR intégrale. L&apos;agence doit en outre articuler ses dispositifs opérationnels avec le niveau Urgence Attentat du plan Vigipirate, mobilisant des agents cynophiles et des stadiers agréés CNAPS, tout en coordonnant les postes médicaux avancés avec le SAMU et la Croix-Rouge.
+          Les lois qui encadrent les événements sportifs en France sont très strictes. Utiliser de grandes salles comme l&apos;Accor Arena ou le Kindarena oblige à respecter les règles des Établissements Recevant du Public (ERP) de 1ère catégorie : contrôles de sécurité en préfecture, sorties de secours, systèmes anti-incendie et accès pour les personnes à mobilité réduite. Avec le niveau élevé du plan Vigipirate, l&apos;agence doit aussi engager des agents de sécurité agréés CNAPS et installer des postes de secours avec le SAMU et la Croix-Rouge.
         </p>
 
         <p>
-          Au-delà du droit public et administratif, l&apos;agence se conforme aux cahiers des charges particulièrement exigeants des ligues mondiales et ayants droit délégataires (NBA, WTA) : cession des droits à l&apos;image des athlètes internationaux, protection contractuelle contre l&apos;<em>ambush marketing</em> dans les périmètres d&apos;exclusion commerciale et étalonnage des normes d&apos;éclairage pour la retransmission TV. Enfin, la collecte des données de billetterie dématérialisée et des fichiers d&apos;invités d&apos;affaires impose une conformité exemplaire au RGPD, écartant tout risque de contentieux juridique ou d&apos;atteinte réputationnelle préjudiciable.
+          En plus de la loi française, l&apos;agence doit respecter les règles très précises des ligues internationales (NBA, WTA) : gestion des droits à l&apos;image des joueurs, protection des sponsors officiels contre les marques concurrentes non autorisées (<em>ambush marketing</em>) et qualité d&apos;éclairage pour la télévision. Enfin, la gestion des billets numériques et des listes d&apos;invités exige un respect strict du RGPD pour protéger les données personnelles.
         </p>
       </div>
 

@@ -29,11 +29,11 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Au cœur de la théorie managériale, David Teece (2010) et Joan Magretta (2002) définissent le modèle d&apos;affaires comme « l&apos;architecture conceptuelle par laquelle l&apos;entreprise crée, délivre et capte de la valeur économique ». Joan Magretta démontre qu&apos;un modèle d&apos;affaires valide doit surmonter deux épreuves fondamentales : le <em>test narratif</em> (l&apos;histoire a-t-elle du sens pour les clients et partenaires ?) et le <em>test des chiffres</em> (l&apos;équation financière dégage-t-elle des marges nettes positives et pérennes ?). Cette approche est complétée par le modèle RCOV de Xavier Lecocq, Benoît Demil et Vanessa Warnier (2006), articulant Ressources et compétences (R), Organisation et coordination (C), Offre (O) et Volume des revenus et des coûts (V).
+          Pour David Teece (2010) et Joan Magretta (2002), le modèle économique (Business Model) explique « comment l&apos;entreprise crée, livre et vend de la valeur pour gagner de l&apos;argent ». Joan Magretta montre qu&apos;un bon modèle doit réussir deux tests simples : le <em>test du récit</em> (est-ce que l&apos;offre a du sens pour les clients ?) et le <em>test des chiffres</em> (est-ce que l&apos;activité est rentable durablement ?). En France, le modèle RCOV (Lecocq, Demil et Warnier, 2006) complète cette vision en reliant Ressources (R), Organisation (C), Offre (O) et Revenus/Coûts (V).
         </p>
 
         <p>
-          Il convient de ne pas commettre l&apos;erreur épistémologique de confondre modèle d&apos;affaires et stratégie, distinction centrale enseignée par Aurélien François : le modèle d&apos;affaires ne se focalise pas directement sur la concurrence, mais décrit l&apos;architecture de création et de captation de valeur interne ; la stratégie, quant à elle, détermine les choix directeurs délibérés pour faire mieux que ses rivaux et instaurer un avantage concurrentiel défendable. Le modèle d&apos;affaires constitue ainsi la traduction opérationnelle et financière des arbitrages stratégiques formulés par les dirigeants de l&apos;agence.
+          Comme le rappelle Aurélien François en cours, il ne faut pas confondre modèle économique et stratégie : le modèle économique décrit comment l&apos;entreprise fonctionne et gagne de l&apos;argent en interne, tandis que la stratégie regroupe les choix faits pour devancer ses concurrents. Le modèle économique est donc la mise en pratique concrète et financière des décisions prises par la direction de l&apos;agence.
         </p>
 
         <h2 className="academic-h1">
@@ -41,11 +41,11 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;application du modèle d&apos;affaires au sport spectacle impose de dissocier les organisations de niveau 1 de celles de niveau 2. Les OS de niveau 1, à savoir les fédérations internationales (CIO, FIFA), ligues professionnelles et clubs affiliés, poursuivent historiquement une finalité sportive et associative d&apos;intérêt général. Pour elles, générer des profits ne va pas de soi : la priorité réside dans l&apos;utilité sociale, le rayonnement de la discipline et l&apos;équilibre compétitif, la rentabilité financière n&apos;étant qu&apos;un moyen au service du projet sportif.
+          Dans le sport spectacle, il faut bien séparer les organisations de niveau 1 et de niveau 2. Les organisations de niveau 1 (fédérations internationales comme le CIO ou la FIFA, ligues et clubs) ont d&apos;abord une mission sportive et d&apos;intérêt général : leur priorité est l&apos;utilité sociale, l&apos;équité des compétitions et la promotion de leur sport, pas le profit à tout prix.
         </p>
 
         <p>
-          À l&apos;inverse, Sport Plus Conseil se positionne clairement comme une organisation sportive de niveau 2 (OS 2). En tant qu&apos;agence commerciale privée et gestionnaire d&apos;événements, la captation de valeur marchande et la rentabilité financière sont des conditions de survie impérieuses. L&apos;agence engage ses capitaux propres, supporte le risque de billetterie et de régie publicitaire, et doit dégager une marge brute suffisante pour rémunérer ses salariés permanents, amortir ses investissements dans TV Sport Events et absorber l&apos;ensemble des aléas inhérents au spectacle vivant et aux imprévus techniques d&apos;exploitation sur chaque site événementiel.
+          À l&apos;inverse, Sport Plus Conseil est une organisation sportive de niveau 2 (OS 2). En tant qu&apos;agence commerciale privée, elle doit absolument être rentable pour survivre. L&apos;agence investit son propre argent, prend le risque financier sur la billetterie et le sponsoring, et doit dégager assez de bénéfices pour payer ses salariés permanents, rentabiliser TV Sport Events et couvrir les imprévus techniques de chaque événement.
         </p>
       </div>
 

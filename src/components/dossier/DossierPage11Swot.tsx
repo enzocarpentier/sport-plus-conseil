@@ -29,23 +29,23 @@ export const DossierPage11Swot: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Sur le versant externe, les opportunités issues du macro-environnement confortent la trajectoire d&apos;expansion de Sport Plus Conseil. L&apos;appétence renouvelée des entreprises pour les relations publiques expérientielles et les hospitalités VIP permet de dégager des marges unitaires substantielles sur les événements d&apos;élite. L&apos;essor continu du « sportainment », la médiatisation accélérée du sport féminin (WTA) et l&apos;exigence sociétale de décarbonation constituent des leviers puissants pour séduire de nouveaux commanditaires privés sensibles aux engagements RSE. Par ailleurs, la détention des Dragons de Rouen ouvre des perspectives fécondes de synergies territoriales et de fidélisation d&apos;abonnés dans le bassin normand.
+          À l&apos;extérieur de l&apos;entreprise, plusieurs opportunités soutiennent la croissance de Sport Plus Conseil. Les entreprises cherchent de plus en plus à inviter leurs clients dans des espaces VIP conviviaux, ce qui rapporte de bonnes marges sur les grands événements. De plus, le succès du « sportainment », la montée en puissance du sport féminin (WTA) et l&apos;importance des projets écologiques (RSE) attirent de nouveaux sponsors. Enfin, le rachat des Dragons de Rouen permet de fidéliser un public local toute l&apos;année en Normandie.
         </p>
 
         <p>
-          Néanmoins, les menaces externes imposent une vigilance managériale permanente. La concurrence des groupes mondiaux du spectacle (Live Nation, Infront, IMG), capables d&apos;engager des garanties financières considérables, exerce une pression concurrentielle sur les droits d&apos;exploitation. À cela s&apos;ajoutent l&apos;inflation persistante des coûts opérationnels (sécurité agréée CNAPS, énergie pour le chauffage de la terre battue indoor, loyers d&apos;arénas) et le risque de rationalisation des subventions des collectivités publiques dans le contexte budgétaire post-olympique.
+          Cependant, l&apos;agence doit rester vigilante face à plusieurs menaces. De grands groupes internationaux du spectacle (Live Nation, Infront, IMG) disposent d&apos;énormes moyens financiers pour tenter de récupérer des droits d&apos;événements. À cela s&apos;ajoutent la hausse continue des prix (sécurité privée CNAPS, chauffage de la terre battue en salle, loyers des salles) et le risque de baisse des subventions publiques après les Jeux de Paris 2024.
         </p>
 
         <h2 className="academic-h1">
-          2.12 Matrice Stratégique Croisée (TOWS) et Alignement des Orientations
+          2.12 Matrice Croisée (TOWS) : Passer du Constat à l&apos;Action
         </h2>
 
         <p>
-          La confrontation des forces et faiblesses internes avec les opportunités et menaces externes (matrice stratégique TOWS de Weihrich, 1982) permet de dégager quatre orientations opérationnelles majeures pour Sport Plus Conseil :
+          En croisant les éléments internes et externes avec la matrice TOWS (Weihrich, 1982), quatre pistes d&apos;action claires se dessinent pour Sport Plus Conseil :
         </p>
 
         <p>
-          Premièrement, l&apos;axe <em>Forces-Opportunités (Maxi-Maxi)</em> consiste à exploiter l&apos;expertise technique de l&apos;agence et ses labels prestigieux (NBA, WTA) pour capter la demande croissante d&apos;hospitalités B2B régionales. Deuxièmement, l&apos;axe <em>Faiblesses-Opportunités (Mini-Maxi)</em> vise à compenser la taille resserrée de la PME en nouant des alliances pluriannuelles avec les collectivités et les associations de bénévoles, convertissant les ressources territoriales en leviers d&apos;agilité. Troisièmement, l&apos;axe <em>Forces-Menaces (Maxi-Mini)</em> mobilise l&apos;intégration verticale (TV Sport Events, régie) et l&apos;ancrage local pour résister aux tentatives de prédation des multinationales du divertissement. Enfin, l&apos;axe <em>Faiblesses-Menaces (Mini-Mini)</em> impose de pré-financer systématiquement les productions événementielles par des contrats de partenariat amont, sanctuarisant la rentabilité face aux risques d&apos;inflation des coûts.
+          D&apos;abord, utiliser ses forces et les opportunités (<em>Maxi-Maxi</em>) en s&apos;appuyant sur les labels NBA et WTA pour vendre plus d&apos;espaces VIP aux entreprises locales. Ensuite, compenser sa petite taille (<em>Mini-Maxi</em>) grâce à des accords durables avec les mairies et les bénévoles. Troisièmement, se protéger des grands groupes (<em>Maxi-Mini</em>) grâce à son outil vidéo interne (TV Sport Events) et à son ancrage local fort. Enfin, sécuriser ses budgets (<em>Mini-Mini</em>) en signant des contrats de sponsoring avant le début des événements pour éviter de perdre de l&apos;argent si les coûts augmentent.
         </p>
       </div>
 

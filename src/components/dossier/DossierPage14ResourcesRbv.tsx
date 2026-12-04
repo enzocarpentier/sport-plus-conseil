@@ -29,23 +29,23 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Initiée par Birger Wernerfelt (1984) et théorisée par Jay Barney (1991), la théorie des ressources et compétences (<em>Resource-Based View</em> ou RBV) déplace la focale de l&apos;analyse stratégique : l&apos;avantage concurrentiel durable d&apos;une firme ne provient pas exclusivement du positionnement externe sur un marché attractif, mais repose fondamentalement sur la détention, le développement et l&apos;agencement optimal d&apos;un stock interne de facteurs de production uniques et difficilement reproductibles.
+          Lancée par Birger Wernerfelt (1984) et développée par Jay Barney (1991), la théorie des ressources (<em>Resource-Based View</em> ou RBV) explique que la réussite durable d&apos;une entreprise ne vient pas seulement de son marché, mais surtout de ses propres forces internes : ses équipements, ses compétences et ses atouts difficiles à copier par la concurrence.
         </p>
 
         <p>
-          Pour une organisation sportive de niveau 2 dont l&apos;activité est par essence immatérielle et événementielle, l&apos;analyse des ressources impose une distinction rigoureuse entre les actifs matériels directement tangibles et les ressources intangibles. Souvent invisibles dans le bilan comptable traditionnel, ces dernières constituent pourtant le véritable moteur de la valeur marchande réelle et de la rentabilité opérationnelle de l&apos;agence sur ses différents marchés d&apos;intervention.
+          Pour une agence événementielle de niveau 2 dont l&apos;activité repose sur le service et l&apos;organisation, il faut séparer deux types d&apos;atouts : les ressources matérielles (visibles et concrètes) et les ressources immatérielles (humaines, relationnelles ou liées à l&apos;image). Même si ces dernières n&apos;apparaissent pas dans les comptes financiers, ce sont elles qui font vraiment la différence et assurent les revenus de l&apos;entreprise.
         </p>
 
         <h2 className="academic-h1">
-          3.10 Cartographie des Ressources Tangibles et Intangibles de Sport Plus Conseil
+          3.10 Les Ressources Matérielles et Immatérielles de Sport Plus Conseil
         </h2>
 
         <p>
-          Sur le plan des ressources tangibles, Sport Plus Conseil se distingue par ses équipements techniques de pointe. Grâce à l&apos;intégration de TV Sport Events, l&apos;agence est propriétaire d&apos;unités de régie audiovisuelle mobile, de caméras haute définition de standard broadcast et de stations de montage numérique. S&apos;y ajoutent des systèmes d&apos;information robustes (logiciels de billetterie en temps réel, interfaces CRM, serveurs de contrôle des flux d&apos;accès) et des bases de données qualifiées regroupant des dizaines de milliers de profils de coureurs et de spectateurs. Enfin, l&apos;agence dispose d&apos;une assise financière solide et d&apos;une trésorerie éprouvée, lui permettant de fournir les cautions bancaires de plusieurs centaines de milliers d&apos;euros exigées par la NBA ou la WTA avant toute signature.
+          Côté matériel, Sport Plus Conseil possède des équipements techniques de haut niveau. Grâce à TV Sport Events, l&apos;agence est propriétaire de caméras de télévision, de régies vidéo mobiles et de matériel de montage. Elle utilise aussi des logiciels performants pour la billetterie et la gestion de ses bases de données (des dizaines de milliers de contacts de coureurs et de spectateurs). Enfin, sa trésorerie solide lui permet de verser les garanties bancaires importantes demandées par la NBA ou la WTA avant de signer un contrat.
         </p>
 
         <p>
-          Toutefois, ce sont les ressources intangibles qui fondent la supériorité compétitive de l&apos;agence. Le capital réputationnel accumulé depuis 1996 par Pascal Biojout confère à la marque un label de sérieux et de probité reconnu par l&apos;ensemble du microcosme sportif national. Ce socle est démultiplié par le capital relationnel exceptionnel de Gaëtan Muller, dont le statut de dirigeant en EuroLeague (LDLC ASVEL) ouvre des portes inaccessibles aux agences concurrentes régionales. S&apos;y ajoutent des compétences collectives tacites : un savoir-faire d&apos;orfèvre dans la gestion du stress en direct, la synchronisation millimétrée des protocoles de match et la coordination de centaines d&apos;intervenants sur le terrain.
+          Mais ce sont surtout ses ressources immatérielles qui font sa force. La bonne réputation construite depuis 1996 par Pascal Biojout inspire confiance dans tout le sport français. Cet atout est renforcé par le carnet d&apos;adresses de Gaëtan Muller, dirigeant en EuroLeague (LDLC ASVEL), qui ouvre des portes fermées aux autres agences. L&apos;équipe possède aussi un vrai savoir-faire pratique : savoir gérer le stress du direct et coordonner des centaines de personnes le jour J.
         </p>
       </div>
 

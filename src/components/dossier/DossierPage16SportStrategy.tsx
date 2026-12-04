@@ -29,23 +29,23 @@ export const DossierPage16SportStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;analyse des orientations de Sport Plus Conseil révèle un lien de parenté organique et une complémentarité étroite entre trois axes stratégiques : le volet sportif (création d&apos;actifs d&apos;élite), le volet commercial (monétisation B2B) et le volet territorial et sociétale (légitimité publique et RSE). En réponse directe aux opportunités de l&apos;environnement (essor du sportainment et du sport féminin) et à ses menaces (inflation des coûts, concurrence des géants du divertissement), ces stratégies renforcent mutuellement le modèle d&apos;affaires : l&apos;excellence sportive crédibilise l&apos;offre commerciale, dont les marges financent l&apos;ancrage territorial. Ce triptyque débute par la stratégie sportive.
+          Les choix de Sport Plus Conseil reposent sur trois axes qui se complètent : la stratégie sportive (organiser des événements de haut niveau), la stratégie commerciale (vendre des espaces VIP) et la stratégie locale et sociale (travailler avec les collectivités et s&apos;engager en RSE). Ces trois axes se renforcent mutuellement : la qualité sportive attire les entreprises, dont les budgets financent l&apos;ancrage local.
         </p>
 
         <p>
-          Cette exigence sportive s&apos;illustre par des réalisations techniques remarquables : à l&apos;Open de Rouen, l&apos;agence installe et stabilise en quelques jours une terre battue indoor chauffée aux normes internationales de la WTA au sein du Kindarena. Pour les NBA Paris Games et le All Star Game à l&apos;Accor Arena, elle supervise la pose de parquets en bois franc amortissants certifiés par la NBA et la FIBA. Sur le plan de l&apos;accueil, Sport Plus Conseil orchestre une chaîne logistique haut de gamme dédiée aux athlètes mondiaux (hôtellerie de prestige, conciergerie privée, espaces de récupération), instaurant une confiance pérenne avec les joueuses WTA et les franchises NBA.
+          Sur le terrain, cette exigence sportive se voit dans la technique : pour l&apos;Open de Rouen au Kindarena, l&apos;agence installe en quelques jours une terre battue en salle chauffée aux normes de la WTA. Pour les NBA Paris Games et le All Star Game à l&apos;Accor Arena, elle pose des parquets en bois agréés par la NBA et la FIBA. Elle gère aussi un accueil haut de gamme pour les athlètes (hôtels, transport privé, zones de récupération), ce qui lui assure la confiance des joueuses et des équipes.
         </p>
 
         <h2 className="academic-h1">
-          4.2 La Passerelle Club : L&apos;Intégration des Dragons de Rouen (RHE 76)
+          4.2 Le Lien avec un Club : Le Rachat des Dragons de Rouen (RHE 76)
         </h2>
 
         <p>
-          La stratégie sportive de l&apos;agence a franchi un palier décisif à travers l&apos;entrée au capital puis le rachat majoritaire du Rouen Hockey Élite 76 (les Dragons de Rouen) par Gaëtan Muller et Charles Roche en 2024–2025. Cette opération matérialise une stratégie d&apos;hybridation inédite entre l&apos;activité d&apos;organisateur d&apos;événements ponctuels et la gestion quotidienne d&apos;un club professionnel d&apos;élite évoluant au sommet du hockey français et européen (Champions Hockey League).
+          L&apos;agence a franchi un nouveau cap en 2024-2025 avec le rachat majoritaire du club de hockey Rouen Hockey Élite 76 (les Dragons de Rouen) par Gaëtan Muller et Charles Roche. Cette opération permet de relier l&apos;organisation d&apos;événements ponctuels à la gestion quotidienne d&apos;un grand club professionnel qui joue le haut du tableau en France et en Europe (Champions Hockey League).
         </p>
 
         <p>
-          Cette convergence stratégique génère de puissantes fertilisations croisées : les compétences de Sport Plus Conseil en matière de « sportainment », de scénographie lumineuse et de captation vidéo (TV Sport Events) sont injectées dans les matchs réguliers à la patinoire de l&apos;Île Lacroix, transformant chaque rencontre de Ligue Magnus en un show événementiel attractif. Réciproquement, le club apporte à l&apos;agence un ancrage communautaire permanent et une base de supporters fidélisés toute l&apos;année, permettant de tester de nouvelles activations commerciales et de consolider le statut de référence sportive du groupe auprès des pouvoirs publics normands.
+          Ce rapprochement profite aux deux côtés : les équipes de Sport Plus Conseil apportent leur savoir-faire en spectacle (« sportainment », jeux de lumière et vidéo avec TV Sport Events) lors des matchs à la patinoire de l&apos;Île Lacroix. En retour, le club offre à l&apos;agence un lien permanent avec des supporters fidèles toute l&apos;année, ce qui permet de tester de nouvelles offres commerciales et de renforcer sa place en Normandie.
         </p>
       </div>
 

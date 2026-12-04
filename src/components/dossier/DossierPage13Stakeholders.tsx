@@ -29,23 +29,23 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Développée par R. Edward Freeman dans son ouvrage séminal de 1984, la théorie des parties prenantes (<em>Stakeholder Theory</em>) postule que la performance globale, la pérennité et la légitimité institutionnelle d&apos;une entreprise dépendent étroitement de sa capacité à équilibrer les intérêts de l&apos;ensemble des acteurs « pouvant affecter ou être affectés par la réalisation des objectifs de l&apos;organisation ». Dans le cadre d&apos;une OS de niveau 2 opérant dans l&apos;événementiel sportif comme Sport Plus Conseil, cette cartographie constitue un outil indispensable de pilotage relationnel, de co-création de valeur partagée et de sécurisation contractuelle de long terme face à des partenaires hétérogènes.
+          Selon la théorie de R. Edward Freeman (1984), la réussite et la durée de vie d&apos;une entreprise dépendent de sa capacité à répondre aux attentes de tous les acteurs qui l&apos;entourent (ses « parties prenantes »). Pour une agence événementielle comme Sport Plus Conseil, bien identifier et gérer ces différents acteurs est essentiel pour travailler sereinement sur le long terme avec des partenaires aux besoins très variés.
         </p>
 
         <p>
-          Au premier rang figurent les parties prenantes primaires, analysées par Aurélien François comme de véritables <em>apporteuses de ressources</em> indispensables à la survie de la firme : les ligues délégataires (NBA, LNB, WTA) concèdent des droits d&apos;exploitation d&apos;élite ; les collectivités publiques (Métropole de Rouen, Région Normandie, Ville de Paris) apportent subventions, caution institutionnelle et arénas d&apos;exception (Kindarena, Accor Arena) ; les partenaires privés (Capfinances, sponsors B2B) fournissent le flux de trésorerie ; et les spectateurs et coureurs apportent les recettes directes de billetterie.
+          On distingue d&apos;abord les parties prenantes primaires, qui apportent directement les ressources nécessaires à l&apos;agence : les ligues (NBA, LNB, WTA) accordent le droit d&apos;organiser les compétitions ; les collectivités (Métropole de Rouen, Région Normandie, Ville de Paris) apportent les subventions et les salles (Kindarena, Accor Arena) ; les sponsors privés (Capfinances, partenaires B2B) financent les budgets ; et le public (spectateurs et coureurs) paie les billets et les inscriptions.
         </p>
 
         <h2 className="academic-h1">
-          3.6 Parties Prenantes Secondaires et Régulation des Tensions d&apos;Intérêts
+          3.6 Parties Prenantes Secondaires et Équilibre entre les Attentes
         </h2>
 
         <p>
-          Les parties prenantes secondaires rassemblent les acteurs qui, sans lien contractuel direct, apportent des ressources non financières capitales. La composante la plus critique réside dans la communauté des bénévoles : sans l&apos;engagement de 800 volontaires sur le marathon et 200 à l&apos;Open de tennis, l&apos;équation économique de l&apos;agence serait intenable. S&apos;y ajoutent les services de l&apos;État (préfectures, police, SAMU) et les collectivités qui mettent à disposition voirie et arénas. Ces ressources non financières configurent directement le modèle d&apos;affaires : elles permettent à une structure de 15 salariés de délivrer des événements de standard mondial sans supporter les coûts fixes d&apos;infrastructures lourdes.
+          Les parties prenantes secondaires n&apos;ont pas de contrat commercial direct, mais apportent une aide indispensable. Le meilleur exemple est celui des bénévoles : sans les 800 volontaires du Seine-Marathon 76 et les 200 bénévoles de l&apos;Open de tennis, l&apos;agence ne pourrait pas équilibrer ses budgets. On y trouve aussi les services publics (préfectures, police, SAMU) et les mairies qui prêtent les routes et les stades. Ce soutien permet à une petite équipe de 15 salariés d&apos;organiser de grands événements sans avoir à acheter ses propres salles.
         </p>
 
         <p>
-          Le management stratégique consiste à concilier des attentes souvent divergentes au sein d&apos;un même événement : les collectivités publiques exigent des tarifs populaires et des retombées sociales inclusives, tandis que la rentabilité marchande et les sponsors réclament une montée en gamme exclusive des prestations d&apos;hospitalités VIP. Sport Plus Conseil y parvient par une segmentation tarifaire soignée, préservant des accès très accessibles pour les familles et les scolaires tout en développant des salons d&apos;affaires privatifs à haute rentabilité unitaire, qui garantissent l&apos;équilibre économique global de son modèle événementiel.
+          Le rôle des dirigeants est alors de concilier des demandes opposées : les élus veulent des prix accessibles et des retombées pour tous, tandis que les sponsors veulent des espaces VIP haut de gamme pour leurs invités. Sport Plus Conseil règle ce problème en proposant des tarifs bien séparés : des places abordables pour les familles et les jeunes, et des loges privées très rentables pour les entreprises.
         </p>
       </div>
 

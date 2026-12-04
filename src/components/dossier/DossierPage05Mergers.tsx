@@ -29,23 +29,23 @@ export const DossierPage05Mergers: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;année 2015 marque un tournant capital dans la trajectoire de l&apos;agence avec la fusion opérée entre Sport Plus Conseil et GM Sports Consulting, fondée et dirigée par Gaëtan Muller. Ancien basketteur professionnel, figure entrepreneuriale montante du sport business français et Président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller accède à la présidence du groupe unifié. Classé premier du palmarès Choiseul Sport &amp; Business, son arrivée dote l&apos;agence d&apos;un capital relationnel de premier ordre, décloisonnant les accès vers le monde corporate et les instances sportives internationales.
+          L&apos;année 2015 marque un tournant majeur pour l&apos;agence avec son rapprochement avec GM Sports Consulting, société créée par Gaëtan Muller. Ancien basketteur professionnel et président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller devient président du groupe. Classé en tête du classement Choiseul Sport &amp; Business, il apporte à l&apos;agence un réseau de contacts très solide auprès des grandes entreprises et des instances sportives internationales.
         </p>
 
         <p>
-          Cette alliance a permis de conjuguer l&apos;expertise logistique historique forgée par Pascal Biojout avec une vision commerciale offensive axée sur le développement de partenariats premium et la monétisation des hospitalités B2B. La gouvernance bicéphale ainsi instaurée a insufflé une dynamique d&apos;expansion maîtrisée, renforçant la stature de Sport Plus Conseil en tant qu&apos;interlocuteur de confiance incontournable auprès de la Ligue Nationale de Basket et de la Fédération Française de Basket-Ball, scellant des accords d&apos;exploitation pluriannuels majeurs.
+          Cette fusion a permis d&apos;associer le savoir-faire logistique de Pascal Biojout à une approche commerciale plus offensive, tournée vers les grands sponsors et l&apos;accueil VIP des entreprises. Cette direction à deux têtes a permis à Sport Plus Conseil de grandir de façon maîtrisée et de devenir un partenaire de confiance incontournable pour la Ligue Nationale de Basket et la Fédération Française de Basket-Ball, avec plusieurs contrats sur le long terme.
         </p>
 
         <h2 className="academic-h1">
-          1.4 L&apos;Intégration de TV Sport Events (2019) et les Synergies Territoriales Récentes
+          1.4 L&apos;Intégration de TV Sport Events (2019) et le Lien avec le Territoire
         </h2>
 
         <p>
-          Consciente que la valeur d&apos;un événement sportif contemporain réside autant dans sa diffusion médiatique que dans son déroulement physique, l&apos;agence réalise en 2019 l&apos;intégration stratégique de TV Sport Events, sous la direction de Samir Boudjemaa. Cette opération a permis d&apos;internaliser la chaîne de valeur audiovisuelle : production en direct, réalisation multicaméras haute définition, captation pour les diffuseurs officiels et habillage graphique des arénas. En s&apos;appropriant ces compétences technologiques, Sport Plus Conseil s&apos;est affranchie des surcoûts liés à la sous-traitance audiovisuelle tout en renforçant son offre de « sportainment » immersif.
+          Sachant que la valeur d&apos;un événement sportif passe aussi par sa diffusion à l&apos;écran, l&apos;agence intègre en 2019 TV Sport Events, dirigée par Samir Boudjemaa. Cette étape permet de réaliser en interne toute la production vidéo : tournage en direct, caméras multiples, diffusion pour les chaînes TV et animation des écrans géants dans les salles. En maîtrisant ces outils, Sport Plus Conseil évite de payer cher des sous-traitants et propose des spectacles plus modernes et attractifs.
         </p>
 
         <p>
-          Cette stratégie de renforcement territorial a franchi une étape supplémentaire en 2024–2025 avec la prise de participation puis le rachat majoritaire du Rouen Hockey Élite 76 (les Dragons de Rouen), club le plus titré de l&apos;histoire de la Ligue Magnus, par Gaëtan Muller et Charles Roche. Cette opération ancre définitivement l&apos;agence dans le tissu sportif normand, créant une passerelle unique entre la gestion événementielle ponctuelle et l&apos;administration pérenne d&apos;une franchise sportive professionnelle à l&apos;année, tout en maximisant les synergies commerciales avec la Métropole de Rouen Normandie.
+          Cet ancrage local s&apos;est encore renforcé en 2024-2025 avec le rachat majoritaire du club de hockey Rouen Hockey Élite 76 (les Dragons de Rouen), le club le plus titré de Ligue Magnus, par Gaëtan Muller et Charles Roche. Ce rachat installe durablement le groupe en Normandie et crée un lien direct entre l&apos;organisation d&apos;événements ponctuels et la gestion d&apos;un club professionnel tout au long de l&apos;année, tout en renforçant les partenariats avec la Métropole de Rouen Normandie.
         </p>
       </div>
 

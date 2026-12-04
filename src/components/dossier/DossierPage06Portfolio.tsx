@@ -29,23 +29,23 @@ export const DossierPage06Portfolio: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Le portefeuille d&apos;activités de Sport Plus Conseil se caractérise par une forte diversité disciplinaire, structurée autour de piliers emblématiques. Le premier de ces piliers est le basket-ball de très haut niveau, discipline dans laquelle l&apos;agence dispose d&apos;une légitimité historique inégalée. Sur le plan international, Sport Plus Conseil opère la logistique et l&apos;encadrement protocolaire des NBA Paris Games à l&apos;Accor Arena, match officiel de saison régulière nord-américaine exigeant le strict respect des standards nord-américains les plus stricts en matière de sécurité, de parquet démontable, d&apos;accueil des franchises et d&apos;hospitalités corporate de prestige.
+          Sport Plus Conseil gère un portefeuille d&apos;événements varié, organisé autour de trois sports principaux. Le premier est le basket-ball de haut niveau, domaine dans lequel l&apos;agence possède une grande légitimité historique. Au niveau international, elle gère la logistique et l&apos;accueil des NBA Paris Games à l&apos;Accor Arena, un match officiel du championnat américain qui demande de respecter des règles très strictes : sécurité, parquet démontable, accueil des équipes et espaces VIP haut de gamme.
         </p>
 
         <p>
-          À l&apos;échelle nationale, l&apos;agence produit le All Star Game de la Ligue Nationale de Basket, rassemblant annuellement plus de 15 000 spectateurs à guichets fermés au sein de l&apos;Accor Arena. Cet événement référence du sportainment français associe concours de dunks, shows pyrotechniques et match des étoiles. Sport Plus Conseil pilote également la Leaders Cup LNB, tournoi de mi-saison réunissant le top 8 de Betclic Élite, ainsi que diverses étapes du circuit FIBA 3x3, démontrant sa capacité à couvrir les déclinaisons académiques et urbaines du basket contemporain.
+          En France, l&apos;agence organise le All Star Game de la Ligue Nationale de Basket, qui réunit chaque année plus de 15 000 spectateurs à guichets fermés à l&apos;Accor Arena. Cet événement mêle match de gala, concours de dunks et animations musicales. Sport Plus Conseil gère aussi la Leaders Cup LNB (tournoi regroupant les 8 meilleures équipes de Betclic Élite) et des tournois de basket 3x3 FIBA, ce qui montre sa capacité à couvrir le basket sous toutes ses formes.
         </p>
 
         <h2 className="academic-h1">
-          1.6 Le Running Populaire de Masse et le Tennis International Féminin
+          1.6 La Course à Pied Grand Public et le Tennis Féminin International
         </h2>
 
         <p>
-          Le deuxième pilier repose sur la course à pied grand public à travers l&apos;organisation du Seine-Marathon 76. Rassemblant plus de 10 000 participants à travers cinq épreuves (marathon individuel et relais, semi-marathon, 10 km, 5 km et courses enfants), cet événement populaire de masse co-organisé avec la Métropole de Rouen Normandie et le Département de la Seine-Maritime témoigne d&apos;une maîtrise logistique complexe : gestion des flux sur voie publique, sécurisation préfectorale, ravitaillements éco-conçus et mobilisation de plus de 800 bénévoles.
+          Le deuxième pilier est la course à pied populaire avec l&apos;organisation du Seine-Marathon 76. Réunissant plus de 10 000 coureurs sur cinq formats (marathon, semi-marathon, 10 km, 5 km et courses enfants), cet événement co-organisé avec la Métropole de Rouen Normandie et le Département demande une organisation lourde : fermeture des routes, sécurité avec la préfecture, ravitaillements écologiques et gestion de plus de 800 bénévoles.
         </p>
 
         <p>
-          Enfin, le troisième pilier s&apos;incarne dans le tennis professionnel avec l&apos;Open Capfinances Rouen Métropole. Créé en 2022 sous pavillon WTA 125 et promu dès 2024 au rang de tournoi WTA 250, l&apos;événement dirigé par Charles Roche s&apos;est imposé comme le seul tournoi mondial sur terre battue indoor en France, servant de préparation officielle pour Roland-Garros. Distingué comme Meilleur Tournoi International Féminin Français 2025, il a attiré des têtes d&apos;affiche de calibre mondial (Sloane Stephens victorieuse en 2024, Elina Svitolina en 2025). Ce portefeuille est complété par des missions pour la Fédération Française de Handball (FFHB), attestant d&apos;un savoir-faire multisport transversal.
+          Le troisième pilier est le tennis professionnel avec l&apos;Open Capfinances Rouen Métropole. Lancé en 2022 en catégorie WTA 125 et monté dès 2024 en WTA 250, ce tournoi dirigé par Charles Roche est le seul tournoi mondial sur terre battue en salle en France, servant de préparation pour Roland-Garros. Élu Meilleur Tournoi International Féminin Français 2025, il a accueilli de grandes joueuses (Sloane Stephens en 2024, Elina Svitolina en 2025). L&apos;agence réalise aussi des missions pour la Fédération Française de Handball (FFHB).
         </p>
       </div>
 

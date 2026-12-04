@@ -29,23 +29,23 @@ export const DossierPage19RseStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Au-delà des dimensions purement sportives et économiques, Sport Plus Conseil a placé la Responsabilité Sociétale des Entreprises (RSE) au centre névralgique de son projet stratégique global. Le marqueur le plus emblématique de cet engagement sociétal réside dans son investissement audacieux en faveur du tennis féminin professionnel. Alors que le calendrier français des tournois d&apos;élite demeurait historiquement écrasé par les épreuves masculines (Rolex Paris Masters, tournois ATP 250 de Marseille, Montpellier ou Metz), l&apos;agence a pris le pari d&apos;implanter et de financer l&apos;Open Capfinances Rouen Métropole, propulsé au statut de WTA 250 dès 2024 avec un retentissement médiatique exceptionnel.
+          En plus des aspects sportifs et financiers, Sport Plus Conseil place la Responsabilité Sociétale des Entreprises (RSE) au cœur de ses projets. Son engagement le plus fort concerne le sport féminin professionnel. Alors que le tennis français comptait surtout de grands tournois masculins (Paris-Bercy, Marseille, Montpellier, Metz), l&apos;agence a choisi de lancer et de développer l&apos;Open Capfinances Rouen Métropole, devenu un tournoi WTA 250 dès 2024 avec un vrai succès médiatique.
         </p>
 
         <p>
-          En garantissant un niveau de dotation financière élevé et des conditions d&apos;accueil dignes des plus grands tournois du Grand Chelem, l&apos;agence contribue activement à la revalorisation du sport féminin d&apos;élite. L&apos;événement sert de caisse de résonance pour sensibiliser le grand public et le tissu économique à la parité sportive, proposant des tables rondes thématiques sur le leadership féminin dans le sport business et organisant des séances de dédicaces exclusives avec des championnes internationales (Sloane Stephens, Elina Svitolina) afin de susciter de nouvelles vocations auprès des jeunes licenciées des clubs régionaux normands.
+          En offrant de bonnes primes aux joueuses et des conditions d&apos;accueil professionnelles, l&apos;agence aide à mettre le sport féminin en valeur. Le tournoi permet aussi de sensibiliser le public et les entreprises à l&apos;égalité femmes-hommes, grâce à des conférences et à des séances de dédicaces avec des joueuses célèbres (Sloane Stephens, Elina Svitolina) pour inspirer les jeunes licenciées de Normandie.
         </p>
 
         <h2 className="academic-h1">
-          4.8 Éco-Conception des Événements et Démocratisation Sociale
+          4.8 Écologie sur le Terrain et Accès pour Tous
         </h2>
 
         <p>
-          Sur le plan environnemental, Sport Plus Conseil applique une charte d&apos;éco-responsabilité stricte sur l&apos;ensemble de ses productions. Le Seine-Marathon 76 fait figure de modèle : l&apos;agence a éradiqué les bouteilles en plastique à usage unique sur l&apos;ensemble des ravitaillements du parcours de 42 km, distribuant l&apos;eau via des rampes connectées au réseau public d&apos;eau potable et des gobelets réutilisables consignés. Les denrées alimentaires non consommées à l&apos;issue des épreuves sont systématiquement collectées et données le jour même à la Banque Alimentaire et aux associations d&apos;aide aux sans-abri de la métropole rouennaise, évitant tout gaspillage.
+          Sur le plan écologique, Sport Plus Conseil applique des règles strictes lors de ses événements. Le Seine-Marathon 76 en est un bon exemple : il n&apos;y a plus de bouteilles en plastique jetables sur les 42 km du parcours, remplacées par des rampes d&apos;eau reliées au réseau public et des gobelets réutilisables. De plus, les aliments non consommés après les courses sont donnés le jour même à la Banque Alimentaire et à des associations locales pour éviter le gaspillage.
         </p>
 
         <p>
-          Enfin, l&apos;agence développe une politique volontariste d&apos;ouverture sociale. Pour chaque journée de compétition à l&apos;Open de Rouen ou lors des étapes de basket 3x3, des contingents de places gratuites sont attribués aux collèges et lycées situés en Réseau d&apos;Éducation Prioritaire (REP), ainsi qu&apos;aux associations de quartier. Des ateliers d&apos;initiation au basket fauteuil et au tennis handisport sont intégrés aux villages d&apos;animation, démontrant que l&apos;agence conçoit le spectacle sportif comme un vecteur fondamental d&apos;émancipation citoyenne et de cohésion sociale au cœur de la cité.
+          Enfin, l&apos;agence cherche à ouvrir ses événements à tous les publics. À l&apos;Open de Rouen ou sur les tournois de basket 3x3, des places gratuites sont offertes aux collèges et lycées des quartiers prioritaires ainsi qu&apos;aux associations locales. Des initiations au basket fauteuil et au tennis handisport sont également organisées sur les villages d&apos;animation pour que le sport reste un moment de partage et d&apos;inclusion.
         </p>
       </div>
 

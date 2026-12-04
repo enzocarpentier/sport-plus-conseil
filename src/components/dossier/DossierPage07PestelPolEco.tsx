@@ -29,23 +29,23 @@ export const DossierPage07PestelPolEco: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;analyse de l&apos;environnement requiert le choix d&apos;outils rigoureux et adaptés à la structure étudiée. Pour une organisation sportive de niveau 2 telle que Sport Plus Conseil, la méthode PESTEL s&apos;avère particulièrement pertinente : n&apos;ayant pas de pouvoir régalien sur son marché, l&apos;agence commerciale privée est directement tributaire des variables macro-environnementales. L&apos;examen de ces déterminants débute par les facteurs politiques, qui exercent une influence prépondérante sur le secteur événementiel français. Si les Jeux de Paris 2024 ont insufflé un élan étatique au sport, la phase post-olympique est marquée par des restrictions budgétaires, contraignant l&apos;État et les collectivités territoriales à réévaluer leurs subventions aux projets événementiels privés.
+          Pour analyser l&apos;environnement d&apos;une organisation sportive de niveau 2 comme Sport Plus Conseil, la méthode PESTEL est très adaptée : comme il s&apos;agit d&apos;une entreprise privée qui ne fixe pas les règles du marché, elle dépend directement de son environnement. Les facteurs politiques jouent d&apos;abord un rôle très important en France. Si les Jeux de Paris 2024 ont donné un élan au sport, la période qui suit est marquée par des coupes budgétaires, ce qui pousse l&apos;État et les collectivités à revoir leurs subventions pour les événements privés.
         </p>
 
         <p>
-          Pour Sport Plus Conseil, la dimension politique s&apos;exprime par une relation étroite avec les pouvoirs locaux (Métropole de Rouen Normandie et Région Normandie pour le Seine-Marathon 76 et l&apos;Open de tennis). Les collectivités agissent comme des partenaires institutionnels exigeant des retombées mesurables en animation territoriale, inclusion sociale et rayonnement d&apos;image. L&apos;agence se conforme aux règles strictes de la commande publique et aux conventions pluriannuelles d&apos;objectifs, tout en anticipant les aléas des alternances électorales locales.
+          Pour Sport Plus Conseil, cet aspect politique passe par des liens très forts avec les élus locaux (Métropole de Rouen Normandie et Région Normandie pour le Seine-Marathon 76 et l&apos;Open de tennis). Les collectivités attendent en retour des résultats concrets : dynamiser le territoire, favoriser l&apos;inclusion sociale et valoriser l&apos;image locale. L&apos;agence doit donc respecter les règles des marchés publics et anticiper les changements liés aux élections locales.
         </p>
 
         <h2 className="academic-h1">
-          2.2 L&apos;Environnement Économique : Arbitrages B2B, Inflation et Risque de Change
+          2.2 L&apos;Environnement Économique : Budgets B2B, Inflation et Taux de Change
         </h2>
 
         <p>
-          Sur le plan économique, le marché connaît une polarisation des investissements publicitaires. Si les entreprises maintiennent des budgets conséquents pour des hospitalités VIP et des relations publiques à forte valeur expérientielle, elles rationalisent leurs dépenses de sponsoring classique. L&apos;agence conçoit ainsi des offres segmentées pour fidéliser les décideurs au All Star Game et à l&apos;Open Capfinances, sécurisant des marges unitaires substantielles indispensables à son modèle d&apos;affaires.
+          Sur le plan économique, les entreprises font des choix plus sélectifs pour leurs dépenses de communication. Elles continuent d&apos;investir dans les espaces VIP et les relations publiques pour inviter leurs clients, mais elles réduisent le sponsoring classique. Sport Plus Conseil crée donc des offres sur mesure pour fidéliser les dirigeants au All Star Game et à l&apos;Open Capfinances, ce qui lui assure de bonnes marges indispensables à son équilibre financier.
         </p>
 
         <p>
-          Parallèlement, le secteur subit une inflation des coûts d&apos;exploitation : hausse des loyers d&apos;arénas (Accor Arena, Kindarena), renchérissement énergétique (chauffage de la terre battue indoor), logistique et sécurité privée agréée CNAPS. S&apos;y ajoute un risque financier méconnu : le risque de change Dollar / Euro. En effet, les contrats NBA et les dotations officielles WTA (Prize Money fixé en dollars américains) exposent l&apos;agence aux fluctuations des devises, imposant une couverture de change rigoureuse à terme pour préserver ses marges d&apos;exploitation.
+          En même temps, le secteur subit une hausse générale des coûts : loyers plus élevés des grandes salles (Accor Arena, Kindarena), coût de l&apos;énergie (chauffage pour la terre battue en salle), logistique et sécurité privée agréée CNAPS. À cela s&apos;ajoute un risque financier souvent oublié : le taux de change Dollar / Euro. Comme les contrats NBA et les primes officielles WTA (Prize Money en dollars américains) sont payés en dollars, l&apos;agence doit se protéger contre les variations de change pour préserver ses marges.
         </p>
       </div>
 

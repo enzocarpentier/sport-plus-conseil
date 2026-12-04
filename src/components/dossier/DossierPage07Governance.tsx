@@ -25,7 +25,7 @@ export const DossierPage07Governance: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          1.7 Gouvernance Bicéphale et Architecture Fonctionnelle de la PME
+          1.7 Direction à Deux Têtes et Organisation de la PME
         </h2>
 
         <p>

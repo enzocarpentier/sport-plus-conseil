@@ -29,23 +29,23 @@ export const DossierPage08PestelSocTech: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Sur le plan socioculturel, les attentes des consommateurs de sport ont connu une mutation profonde au cours de la dernière décennie. Le public ne se satisfait plus d&apos;une simple confrontation sportive linéaire : il exige une expérience globale et immersive, qualifiée dans l&apos;industrie de « sportainment ». Ce croisement entre performance sportive pure et show de divertissement à l&apos;américaine constitue l&apos;ADN des productions de Sport Plus Conseil, comme l&apos;illustrent les spectacles son et lumière, les animations pyrotechniques et les concerts intégrés au All Star Game de la LNB ou aux NBA Paris Games.
+          Sur le plan social, les attentes du public ont beaucoup changé ces dix dernières années. Les spectateurs ne viennent plus seulement voir un match : ils veulent vivre un vrai spectacle complet, appelé « sportainment ». Ce mélange entre compétition sportive et show à l&apos;américaine est au cœur du savoir-faire de Sport Plus Conseil, comme le montrent les jeux de lumière, les effets pyrotechniques et les concerts organisés lors du All Star Game LNB ou des NBA Paris Games.
         </p>
 
         <p>
-          Simultanément, la société manifeste un engouement croissant pour les pratiques physiques de santé et de bien-être, expliquant le succès phénoménal des courses sur route telles que le Seine-Marathon 76. Le running répond à un besoin de dépassement personnel, de convivialité et de reconnexion collective au cœur de l&apos;espace urbain. Enfin, la sensibilité sociétale en faveur de l&apos;égalité hommes-femmes constitue une tendance de fond majeure : en hissant l&apos;Open de Rouen au rang de tournoi WTA 250, l&apos;agence offre une vitrine d&apos;excellence au sport féminin professionnel.
+          En parallèle, les Français s&apos;intéressent de plus en plus au sport santé et au bien-être, ce qui explique le grand succès des courses populaires comme le Seine-Marathon 76. La course à pied répond à une envie de défi personnel et de convivialité en ville. Enfin, l&apos;attente autour de l&apos;égalité femmes-hommes est une tendance forte : en faisant monter l&apos;Open de Rouen au niveau WTA 250, l&apos;agence donne une belle visibilité au tennis féminin professionnel.
         </p>
 
         <h2 className="academic-h1">
-          2.4 L&apos;Environnement Technologique : Maîtrise Audiovisuelle et Digitalisation In-Arena
+          2.4 L&apos;Environnement Technologique : Vidéo en Direct et Outils Numériques
         </h2>
 
         <p>
-          L&apos;environnement technologique redéfinit radicalement les standards de délivrance des événements sportifs. La généralisation de la diffusion en continu (streaming OTT), des plateformes numériques et des réseaux sociaux impose aux organisateurs une réactivité instantanée pour la génération de formats courts viraux. Grâce à l&apos;intégration de TV Sport Events, Sport Plus Conseil dispose d&apos;un avantage technologique décisif en produisant en propre des flux vidéo conformes aux exigences des chaînes nationales (beIN Sports, L&apos;Équipe) et des flux internationaux des circuits WTA et NBA.
+          La technologie change aussi la façon d&apos;organiser les événements sportifs. Le développement du streaming (OTT) et des réseaux sociaux oblige les organisateurs à produire très vite des vidéos courtes et faciles à partager. Grâce à l&apos;intégration de TV Sport Events, Sport Plus Conseil possède un vrai avantage : elle filme et réalise ses propres images en direct, au niveau demandé par les chaînes françaises (beIN Sports, L&apos;Équipe) et par les circuits internationaux WTA et NBA.
         </p>
 
         <p>
-          Au sein des enceintes sportives, la digitalisation transforme également le parcours du spectateur. La billetterie est désormais intégralement dématérialisée, s&apos;appuyant sur des protocoles de contrôle d&apos;accès mobiles et sécurisés qui fluidifient l&apos;entrée de milliers de personnes. Sur les courts et les parquets, l&apos;intégration d&apos;outils technologiques de haute précision (caméras haute fréquence du système Hawk-Eye à l&apos;Open de Rouen, écrans géants LED synchronisés et sonorisation directionnelle) contribue à dramatiser le spectacle tout en assurant une équité sportive irréprochable et un confort optimal pour l&apos;ensemble des spectateurs.
+          Dans les salles, le numérique améliore aussi l&apos;accueil du public. La billetterie est désormais entièrement numérique sur smartphone, ce qui accélère l&apos;entrée de milliers de spectateurs. Sur les terrains, l&apos;utilisation d&apos;outils modernes (caméras du système Hawk-Eye à l&apos;Open de Rouen, écrans géants LED synchronisés et sono de qualité) rend le spectacle plus vivant tout en garantissant un arbitrage juste et un meilleur confort pour tous.
         </p>
       </div>
 

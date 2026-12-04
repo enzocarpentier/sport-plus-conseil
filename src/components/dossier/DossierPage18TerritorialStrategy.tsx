@@ -29,23 +29,23 @@ export const DossierPage18TerritorialStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          La stratégie de Sport Plus Conseil s&apos;articule étroitement avec les politiques d&apos;attractivité des collectivités territoriales. Dans le management public contemporain, les métropoles régionales mobilisent les grands événements sportifs comme des instruments privilégiés de marketing territorial, visant à accroître leur notoriété, dynamiser leur fierté locale et attirer des flux touristiques et économiques extérieurs. L&apos;agence s&apos;est positionnée comme l&apos;opérateur de référence capable de traduire ces ambitions politiques en succès d&apos;organisation concrets.
+          Sport Plus Conseil travaille en lien étroit avec les villes et les régions. Aujourd&apos;hui, les grandes agglomérations utilisent les événements sportifs pour faire connaître leur territoire, renforcer la fierté des habitants et attirer des visiteurs. L&apos;agence a su devenir un partenaire fiable capable de transformer ces projets publics en réussites concrètes sur le terrain.
         </p>
 
         <p>
-          L&apos;ancrage de l&apos;Open Capfinances Rouen Métropole au sein du Kindarena illustre parfaitement cette symbiose. Diffusé dans plus de 130 pays à travers le réseau mondial des diffuseurs de la WTA, le tournoi confère à la Métropole de Rouen Normandie une visibilité médiatique internationale exceptionnelle, associant le nom de la ville à des championnes de stature planétaire. De même, le tracé du Seine-Marathon 76, serpentant le long des quais de Seine et devant les monuments historiques de la ville aux cent clochers, offre une carte postale sportive mettant en valeur le patrimoine architectural et les aménagements urbains récents.
+          L&apos;installation de l&apos;Open Capfinances Rouen Métropole au Kindarena en est un très bon exemple. Diffusé dans plus de 130 pays grâce aux chaînes partenaires de la WTA, ce tournoi offre à la Métropole de Rouen Normandie une belle exposition à l&apos;international, en associant le nom de la ville à de grandes joueuses mondiales. De la même façon, le parcours du Seine-Marathon 76 le long des quais met en valeur les monuments et les paysages de Rouen.
         </p>
 
         <h2 className="academic-h1">
-          4.6 Retombées Économiques Locales et Partenariats Public-Privé Vertueux
+          4.6 Retombées Économiques Locales et Partenariat Public-Privé
         </h2>
 
         <p>
-          Au-delà de l&apos;image institutionnelle, les événements pilotés par Sport Plus Conseil injectent des retombées économiques directes massives dans le tissu économique normand. Durant la semaine de l&apos;Open de tennis et le week-end du Seine-Marathon, le taux d&apos;occupation des établissements hôteliers de l&apos;agglomération rouennaise dépasse les 90 %, alimenté par l&apos;hébergement des joueuses, des arbitres, des délégations officielles, des journalistes et de milliers de coureurs venus de toute la France et d&apos;Europe. La restauration de centre-ville, les commerces de détail et les transports urbains bénéficient directement de cette manne de consommation non délocalisable.
+          Au-delà de l&apos;image, les événements organisés par Sport Plus Conseil rapportent concrètement de l&apos;argent à l&apos;économie locale. Pendant la semaine de l&apos;Open de tennis et le week-end du Seine-Marathon, les hôtels de l&apos;agglomération rouennaise sont remplis à plus de 90 % grâce aux joueuses, aux arbitres, aux journalistes et aux milliers de coureurs venus de toute la France. Les restaurants, les commerces et les transports locaux profitent directement de cette activité.
         </p>
 
         <p>
-          Cette valeur créée fonde la légitimité d&apos;un partenariat public-privé équilibré. L&apos;agence ne se positionne pas comme un demandeur de subsides, mais comme un coproducteur d&apos;intérêt général optimisant l&apos;exploitation d&apos;équipements publics majeurs. En exploitant pleinement le Kindarena pour le tennis d&apos;élite ou la patinoire de l&apos;Île Lacroix pour le hockey sur glace, Sport Plus Conseil permet à la Métropole de rentabiliser socialement et médiatiquement ses investissements dans les grandes arénas sportives, créant un alignement d&apos;intérêts pérenne entre l&apos;opérateur privé et les élus du territoire.
+          Ces retombées justifient un partenariat équilibré entre le privé et le public. L&apos;agence ne se contente pas de demander des aides : elle aide la ville à faire vivre et à rentabiliser ses grands équipements sportifs. En organisant du tennis international au Kindarena ou du hockey à la patinoire de l&apos;Île Lacroix, Sport Plus Conseil permet à la Métropole de valoriser ses infrastructures publiques, ce qui satisfait à la fois les élus et l&apos;agence.
         </p>
       </div>
 

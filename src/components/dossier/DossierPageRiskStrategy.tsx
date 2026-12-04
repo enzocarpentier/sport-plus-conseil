@@ -29,7 +29,7 @@ export const DossierPageRiskStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;activité d&apos;opérateur événementiel expose Sport Plus Conseil à des risques exogènes susceptibles de remettre en cause le déroulement même d&apos;une manifestation. Sur les épreuves en extérieur telles que le Seine-Marathon 76, le risque météorologique (canicule, tempête, vigilance préfectorale) et le risque sanitaire imposent l&apos;élaboration de protocoles de repli stricts ainsi que la souscription de polices d&apos;assurance annulation coûteuses mais indispensables pour protéger les fonds propres de la SAS.
+          Organiser des événements sportifs expose Sport Plus Conseil à des risques extérieurs qui peuvent menacer le bon déroulement d&apos;une compétition. Sur les courses en extérieur comme le Seine-Marathon 76, la météo (canicule, tempête) ou un problème sanitaire obligent à prévoir des plans de secours et à souscrire des assurances annulation coûteuses, mais nécessaires pour protéger les finances de l&apos;entreprise.
         </p>
 
         <p>
@@ -41,7 +41,7 @@ export const DossierPageRiskStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Sur le plan financier, Sport Plus Conseil doit composer avec une forte saisonnalité des flux de trésorerie. Les débours initiaux (acomptes de location de salles, garanties fédérales, achats techniques) précèdent souvent de plusieurs mois l&apos;encaissement des recettes de billetterie. La solidité bilancielle de l&apos;entreprise et la gestion rigoureuse du besoin en fonds de roulement permettent d&apos;absorber ce décalage sans fragiliser le cycle d&apos;exploitation.
+          Sur le plan financier, Sport Plus Conseil doit gérer des rentrées d&apos;argent très irrégulières selon les mois. Les premières dépenses (acomptes pour les salles, garanties aux fédérations, matériel technique) arrivent souvent plusieurs mois avant la vente des billets. La solidité financière de l&apos;agence et une gestion sérieuse de sa trésorerie lui permettent de passer ces caps sans mettre en danger son activité.
         </p>
 
         <p>

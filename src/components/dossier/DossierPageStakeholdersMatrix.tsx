@@ -71,7 +71,7 @@ export const DossierPageStakeholdersMatrix: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          En tant qu&apos;organisation de niveau 2, Sport Plus Conseil joue un rôle d&apos;intermédiation stratégique : elle doit simultanément satisfaire les exigences sportives et protocolaires des ayants droit de niveau 1 (WTA, NBA, LNB), les objectifs d&apos;attractivité territoriale des élus normands et les attentes de retour sur investissement des partenaires privés. La solidité des relations interpersonnelles entretenues par Gaëtan Muller et Pascal Biojout constitue le liant indispensable pour arbitrer ces intérêts parfois divergents sans compromettre l&apos;équilibre financier des opérations.
+          En tant qu&apos;organisation de niveau 2, Sport Plus Conseil joue un rôle central de lien entre tous ces acteurs : elle doit répondre en même temps aux exigences sportives des ligues de niveau 1 (WTA, NBA, LNB), aux attentes des élus normands et aux objectifs des sponsors privés. Les bonnes relations entretenues par Gaëtan Muller et Pascal Biojout permettent de trouver des compromis durables sans fragiliser les budgets.
         </p>
       </div>
 

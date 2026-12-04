@@ -29,23 +29,23 @@ export const DossierPage04Genesis: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Fondée en 1996 sous l&apos;impulsion de Pascal Biojout, Sport Plus Conseil s&apos;est constituée avec l&apos;ambition d&apos;accompagner la professionnalisation du spectacle sportif français et de jouer sur plusieurs tableaux stratégiques complémentaires (ingénierie d&apos;arénas, régie commerciale, conseil aux ayants droit, production TV et gestion de club). Évoluant sous la forme d&apos;une Société par Actions Simplifiée (SAS), l&apos;agence incarne de manière archétypale le concept d&apos;organisation sportive de niveau 2 développé dans la littérature académique du management du sport : elle ne produit pas directement la performance athlétique mais structure les conditions logistiques, marchandes et médiatiques nécessaires à sa valorisation.
+          Créée en 1996 par Pascal Biojout, Sport Plus Conseil est née avec l&apos;objectif d&apos;accompagner la professionnalisation du spectacle sportif en France en intervenant sur plusieurs métiers complémentaires : gestion de salles, régie commerciale, conseil aux fédérations, production TV et gestion de club. Sous le statut juridique d&apos;une Société par Actions Simplifiée (SAS), l&apos;agence représente parfaitement l&apos;organisation sportive de niveau 2 : elle ne produit pas la compétition sportive elle-même, mais organise toute la logistique, la vente et la médiatisation qui permettent de la rentabiliser.
         </p>
 
         <p>
-          Depuis près de trois décennies, l&apos;entreprise a traversé les mutations successives du spectacle sportif hexagonal, passant de simples prestations d&apos;animation à l&apos;ingénierie globale de méga-événements. Sa culture d&apos;entreprise, marquée par l&apos;amour du jeu et une exigence maniaque du détail sur le terrain, puise ses racines dans le parcours de ses fondateurs, pour qui chaque rendez-vous sportif constitue une œuvre éphémère devant concilier intensité des émotions collectives, rigueur protocolaire d&apos;accueil et sécurité sans faille des spectateurs.
+          En près de trente ans, l&apos;entreprise a suivi l&apos;évolution du sport français, passant de simples animations à l&apos;organisation complète de grands événements. Sa culture d&apos;entreprise repose sur la passion du sport et un grand souci du détail sur le terrain. Pour ses dirigeants, chaque événement doit offrir à la fois de fortes émotions au public, un accueil de qualité pour les partenaires et une sécurité irréprochable.
         </p>
 
         <h2 className="academic-h1">
-          1.2 Modèle PME, Flexibilité Opérationnelle et Maillage Territorial
+          1.2 Modèle PME, Réactivité Terrain et Présence Régionale
         </h2>
 
         <p>
-          Contrairement aux multinationales et grands groupes cotés en bourse, Sport Plus Conseil a préservé un modèle d&apos;affaires à dimension humaine, s&apos;appuyant sur un effectif stable de 10 à 19 salariés permanents. Cette structure légère confère à l&apos;organisation une agilité stratégique décisive : les circuits de validation hiérarchique y sont courts, favorisant une réactivité immédiate face aux aléas de terrain ou aux requêtes urgentes des ayants droit. En contrepartie, ce dimensionnement impose une forte polyvalence interne, chaque collaborateur occupant des responsabilités croisées allant de la négociation commerciale à la coordination des flux de sécurité.
+          À la différence des grands groupes cotés en bourse, Sport Plus Conseil a choisi de rester une PME à taille humaine, avec une équipe stable de 10 à 19 salariés permanents. Cette structure légère lui donne une grande rapidité d&apos;action : les décisions se prennent vite, sans lourdeur administrative, ce qui est précieux face aux imprévus du terrain ou aux demandes urgentes des ligues. En échange, chaque salarié doit être très polyvalent et savoir gérer aussi bien les dossiers commerciaux que la logistique le jour de l&apos;événement.
         </p>
 
         <p>
-          Afin de concilier la proximité avec les grands centres décisionnels et l&apos;ancrage au sein des bassins de population régionaux, l&apos;agence a déployé son activité à travers quatre bureaux stratégiques : Paris (siège social et interface avec les fédérations internationales, les ligues et les diffuseurs télévisuels), Lyon (pôle commercial et événementiel au cœur de la région Auvergne-Rhône-Alpes), Limoges (bastion historique lié aux racines du basket français) et Rouen (pôle normand dédié à l&apos;organisation de l&apos;Open de tennis WTA et du Seine-Marathon). Cette présence multipolaire garantit une immersion intime dans les écosystèmes institutionnels locaux tout en maintenant une surface de contact nationale.
+          Pour rester proche à la fois des grands décideurs et des territoires locaux, l&apos;agence dispose de quatre bureaux : Paris (siège social, lien avec les fédérations et les chaînes TV), Lyon (pôle commercial en Auvergne-Rhône-Alpes), Limoges (ville historique du basket français) et Rouen (base normande pour l&apos;Open de tennis WTA et le Seine-Marathon). Cette implantation répartie lui permet de bien connaître les acteurs locaux tout en gardant un rayonnement national.
         </p>
       </div>
 

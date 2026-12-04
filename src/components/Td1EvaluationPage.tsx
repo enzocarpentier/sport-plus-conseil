@@ -45,10 +45,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
           <div>
             <div className="flex items-center gap-2 text-blue-200 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-1 print:text-gray-700">
               <BookOpen size={16} />
-              <span>Université de Rouen Normandie — UFR STAPS</span>
+              <span>Université de Rouen Normandie - UFR STAPS</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-white print:text-black">
-              TD N°1 — Points d&apos;Avancée du Dossier de Stratégie
+              TD N°1 : Points d&apos;Avancée du Dossier de Stratégie
             </h1>
             <p className="text-gray-200 text-sm mt-1 print:text-gray-800">
               Master Management du Sport • Enseignant responsable : <strong>Aurélien FRANÇOIS</strong> (Maître de conférences)

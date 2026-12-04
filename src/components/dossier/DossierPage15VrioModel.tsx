@@ -18,7 +18,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS — Cas Sport Plus Conseil</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
         <span className="italic whitespace-nowrap shrink-0">Partie 3 : Modèle VRIO de Jay Barney</span>
       </div>
 
@@ -33,7 +33,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Le critère de la Valeur (V) est pleinement validé : les compétences logistiques et le réseau d&apos;affaires de l&apos;agence lui permettent de saisir des opportunités de forte croissance — telles que l&apos;obtention de la licence WTA 250 pour Rouen ou la pérennisation du match NBA à Paris — tout en neutralisant la menace d&apos;éviction par des concurrents régionaux. Le critère de la Rareté (R) est également satisfait : sur le marché français de l&apos;événementiel sportif, très peu de structures indépendantes détiennent à la fois la maîtrise opérationnelle d&apos;arénas de standard international et une filiale audiovisuelle intégrée (TV Sport Events) capable d&apos;assurer le signal international en direct.
+          Le critère de la Valeur (V) est pleinement validé : les compétences logistiques et le réseau d&apos;affaires de l&apos;agence lui permettent de saisir des opportunités de forte croissance, telles que l&apos;obtention de la licence WTA 250 pour Rouen ou la pérennisation du match NBA à Paris, tout en neutralisant la menace d&apos;éviction par des concurrents régionaux. Le critère de la Rareté (R) est également satisfait : sur le marché français de l&apos;événementiel sportif, très peu de structures indépendantes détiennent à la fois la maîtrise opérationnelle d&apos;arénas de standard international et une filiale audiovisuelle intégrée (TV Sport Events) capable d&apos;assurer le signal international en direct.
         </p>
 
         <h2 className="academic-h1">
@@ -51,7 +51,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
 
       {/* Pied de page académique centré */}
       <div className="page-footer pt-2 flex items-center justify-between text-[10pt] text-gray-700 border-t border-gray-400 shrink-0">
-        <span className="text-left whitespace-nowrap">Université de Rouen Normandie — UFR STAPS</span>
+        <span className="text-left whitespace-nowrap">Université de Rouen Normandie - UFR STAPS</span>
         <span className="absolute left-1/2 -translate-x-1/2 font-medium text-[10.5pt]">{pageNumber}</span>
         <span className="text-right italic whitespace-nowrap">Note collective de synthèse</span>
       </div>

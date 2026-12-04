@@ -27,11 +27,11 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-2 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS — Cas Sport Plus Conseil</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
         <span className="italic whitespace-nowrap shrink-0">Sommaire Général</span>
       </div>
 
-      {/* Corps du Sommaire — strict TNR 12pt, interligne 1,5, alignement à gauche strict (zéro espace de justification) */}
+      {/* Corps du Sommaire - strict TNR 12pt, interligne 1,5, alignement à gauche strict (zéro espace de justification) */}
       <div className="sommaire-container flex-1 flex flex-col justify-start py-1 text-[12pt] leading-[1.5]">
         <div className="text-center mb-3 w-full">
           <h1
@@ -74,7 +74,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 1 — Présentation de l&apos;Organisation Choisie
+              Partie 1 : Présentation de l&apos;Organisation Choisie
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 4</span>
@@ -128,7 +128,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 2 — Analyse de l&apos;Environnement (Macro et Micro)
+              Partie 2 : Analyse de l&apos;Environnement (Macro et Micro)
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 7</span>
@@ -204,7 +204,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 3 — Analyse du Modèle d&apos;Affaires (Business Model)
+              Partie 3 : Analyse du Modèle d&apos;Affaires (Business Model)
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 12</span>
@@ -269,7 +269,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 4 — Analyse des Stratégies à l&apos;Œuvre
+              Partie 4 : Analyse des Stratégies à l&apos;Œuvre
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 16</span>
@@ -334,7 +334,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 5 — Analyse Prospective (Valant Conclusion)
+              Partie 5 : Analyse Prospective (Valant Conclusion)
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 20</span>
@@ -377,7 +377,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
               className="font-bold text-[12pt] shrink min-w-0 text-left"
               style={{ textAlign: 'left', wordSpacing: 'normal' }}
             >
-              Partie 6 — Sources et Bibliographie Académique Complète
+              Partie 6 : Sources et Bibliographie Académique Complète
             </span>
             <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[16px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 21</span>
@@ -422,7 +422,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
 
       {/* Pied de page académique centré */}
       <div className="page-footer pt-2 flex items-center justify-between text-[10pt] text-gray-700 border-t border-gray-400 shrink-0">
-        <span className="text-left whitespace-nowrap">Université de Rouen Normandie — UFR STAPS</span>
+        <span className="text-left whitespace-nowrap">Université de Rouen Normandie - UFR STAPS</span>
         <span className="absolute left-1/2 -translate-x-1/2 font-medium text-[10.5pt]">{pageNumber}</span>
         <span className="text-right italic whitespace-nowrap">Note collective de synthèse</span>
       </div>

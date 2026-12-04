@@ -18,7 +18,7 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS — Cas Sport Plus Conseil</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
         <span className="italic whitespace-nowrap shrink-0">Partie 3 : Modèle d&apos;Affaires dans les OS 2</span>
       </div>
 
@@ -41,7 +41,7 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;application du modèle d&apos;affaires au sport spectacle impose de dissocier les organisations de niveau 1 de celles de niveau 2. Les OS de niveau 1 — fédérations internationales (CIO, FIFA), ligues professionnelles et clubs affiliés — poursuivent historiquement une finalité sportive et associative d&apos;intérêt général. Pour elles, générer des profits ne va pas de soi : la priorité réside dans l&apos;utilité sociale, le rayonnement de la discipline et l&apos;équilibre compétitif, la rentabilité financière n&apos;étant qu&apos;un moyen au service du projet sportif.
+          L&apos;application du modèle d&apos;affaires au sport spectacle impose de dissocier les organisations de niveau 1 de celles de niveau 2. Les OS de niveau 1, à savoir les fédérations internationales (CIO, FIFA), ligues professionnelles et clubs affiliés, poursuivent historiquement une finalité sportive et associative d&apos;intérêt général. Pour elles, générer des profits ne va pas de soi : la priorité réside dans l&apos;utilité sociale, le rayonnement de la discipline et l&apos;équilibre compétitif, la rentabilité financière n&apos;étant qu&apos;un moyen au service du projet sportif.
         </p>
 
         <p>
@@ -51,7 +51,7 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
 
       {/* Pied de page académique centré */}
       <div className="page-footer pt-2 flex items-center justify-between text-[10pt] text-gray-700 border-t border-gray-400 shrink-0">
-        <span className="text-left whitespace-nowrap">Université de Rouen Normandie — UFR STAPS</span>
+        <span className="text-left whitespace-nowrap">Université de Rouen Normandie - UFR STAPS</span>
         <span className="absolute left-1/2 -translate-x-1/2 font-medium text-[10.5pt]">{pageNumber}</span>
         <span className="text-right italic whitespace-nowrap">Note collective de synthèse</span>
       </div>

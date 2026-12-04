@@ -18,8 +18,8 @@ export const DossierPage08PestelSocTech: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS — Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 2 : PESTEL — Sociale &amp; Technologique</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 2 : PESTEL (Sociale &amp; Technologique)</span>
       </div>
 
       {/* Corps du texte */}
@@ -45,13 +45,13 @@ export const DossierPage08PestelSocTech: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Au sein des enceintes sportives, la digitalisation transforme également le parcours du spectateur. La billetterie est désormais intégralement dématérialisée, s&apos;appuyant sur des protocoles de contrôle d&apos;accès mobiles et sécurisés qui fluidifient l&apos;entrée de milliers de personnes. Sur les courts et les parquets, l&apos;intégration d&apos;outils technologiques de haute précision — caméras haute fréquence du système Hawk-Eye à l&apos;Open de Rouen, écrans géants LED synchronisés et sonorisation directionnelle — contribue à dramatiser le spectacle tout en assurant une équité sportive irréprochable et un confort optimal pour l&apos;ensemble des spectateurs.
+          Au sein des enceintes sportives, la digitalisation transforme également le parcours du spectateur. La billetterie est désormais intégralement dématérialisée, s&apos;appuyant sur des protocoles de contrôle d&apos;accès mobiles et sécurisés qui fluidifient l&apos;entrée de milliers de personnes. Sur les courts et les parquets, l&apos;intégration d&apos;outils technologiques de haute précision (caméras haute fréquence du système Hawk-Eye à l&apos;Open de Rouen, écrans géants LED synchronisés et sonorisation directionnelle) contribue à dramatiser le spectacle tout en assurant une équité sportive irréprochable et un confort optimal pour l&apos;ensemble des spectateurs.
         </p>
       </div>
 
       {/* Pied de page académique centré */}
       <div className="page-footer pt-2 flex items-center justify-between text-[10pt] text-gray-700 border-t border-gray-400 shrink-0">
-        <span className="text-left whitespace-nowrap">Université de Rouen Normandie — UFR STAPS</span>
+        <span className="text-left whitespace-nowrap">Université de Rouen Normandie - UFR STAPS</span>
         <span className="absolute left-1/2 -translate-x-1/2 font-medium text-[10.5pt]">{pageNumber}</span>
         <span className="text-right italic whitespace-nowrap">Note collective de synthèse</span>
       </div>

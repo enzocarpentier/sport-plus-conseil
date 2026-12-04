@@ -42,27 +42,27 @@ const GROUP_MEMBERS = [
 ]
 
 const PAGE_NAMES: Record<number, string> = {
-  1: 'Page 1 — Page de Garde Académique',
-  2: 'Page 2 — Sommaire Général (Cliquable)',
-  3: 'Page 3 — Introduction Générale & Problématique',
-  4: 'Page 4 — Genèse, PME & Culture d\'Entreprise',
-  5: 'Page 5 — Rapprochements & Alliances Stratégiques',
-  6: 'Page 6 — Portefeuille Multisport d\'Événements',
-  7: 'Page 7 — PESTEL : Dimensions Politique & Économique',
-  8: 'Page 8 — PESTEL : Dimensions Sociale & Technologique',
-  9: 'Page 9 — PESTEL : Dimensions Écologique & Légale',
-  10: 'Page 10 — SWOT (1/2) : Forces & Vulnérabilités Internes',
-  11: 'Page 11 — SWOT (2/2) : Opportunités, Menaces & TOWS',
-  12: 'Page 12 — Modèle d\'Affaires dans les OS 2 (RCOV)',
-  13: 'Page 13 — Cartographie des Parties Prenantes (Freeman)',
-  14: 'Page 14 — Théorie des Ressources (RBV)',
-  15: 'Page 15 — Modèle VRIO de Barney',
-  16: 'Page 16 — Stratégie Sportive de l\'Agence',
-  17: 'Page 17 — Stratégie Commerciale & Hospitalités B2B',
-  18: 'Page 18 — Stratégie Territoriale & Commande Publique',
-  19: 'Page 19 — Stratégie Sociétale, Parité & RSE',
-  20: 'Page 20 — Prospective & Fable de Mintzberg',
-  21: 'Page 21 — Sources & Bibliographie Académique'
+  1: 'Page 1 : Page de Garde Académique',
+  2: 'Page 2 : Sommaire Général (Cliquable)',
+  3: 'Page 3 : Introduction Générale & Problématique',
+  4: 'Page 4 : Genèse, PME & Culture d\'Entreprise',
+  5: 'Page 5 : Rapprochements & Alliances Stratégiques',
+  6: 'Page 6 : Portefeuille Multisport d\'Événements',
+  7: 'Page 7 : PESTEL : Dimensions Politique & Économique',
+  8: 'Page 8 : PESTEL : Dimensions Sociale & Technologique',
+  9: 'Page 9 : PESTEL : Dimensions Écologique & Légale',
+  10: 'Page 10 : SWOT (1/2) : Forces & Vulnérabilités Internes',
+  11: 'Page 11 : SWOT (2/2) : Opportunités, Menaces & TOWS',
+  12: 'Page 12 : Modèle d\'Affaires dans les OS 2 (RCOV)',
+  13: 'Page 13 : Cartographie des Parties Prenantes (Freeman)',
+  14: 'Page 14 : Théorie des Ressources (RBV)',
+  15: 'Page 15 : Modèle VRIO de Barney',
+  16: 'Page 16 : Stratégie Sportive de l\'Agence',
+  17: 'Page 17 : Stratégie Commerciale & Hospitalités B2B',
+  18: 'Page 18 : Stratégie Territoriale & Commande Publique',
+  19: 'Page 19 : Stratégie Sociétale, Parité & RSE',
+  20: 'Page 20 : Prospective & Fable de Mintzberg',
+  21: 'Page 21 : Sources & Bibliographie Académique'
 }
 
 export const CommentsPanel: React.FC<CommentsPanelProps> = ({

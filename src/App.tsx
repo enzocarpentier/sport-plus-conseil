@@ -353,7 +353,7 @@ export function App() {
             <div key={page.num} className="dossier-page-item relative flex flex-col items-center w-full print:block print:w-auto print:m-0 print:p-0">
               <div className="no-print print:hidden w-[210mm] max-w-full flex justify-between items-center mb-1.5 px-1 text-xs text-gray-600">
                 <span className="font-semibold text-gray-700">
-                  Page {page.num} — {page.title}
+                  Page {page.num} : {page.title}
                 </span>
                 <button
                   onClick={() => handleOpenCommentsForPage(page.num)}

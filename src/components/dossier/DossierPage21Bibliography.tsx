@@ -18,7 +18,7 @@ export const DossierPage21Bibliography: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-2 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS — Cas Sport Plus Conseil</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
         <span className="italic whitespace-nowrap shrink-0">Partie 6 : Sources &amp; Bibliographie</span>
       </div>
 
@@ -72,7 +72,7 @@ export const DossierPage21Bibliography: React.FC<DossierPageProps> = ({
         </h3>
         <div className="space-y-0.5 mb-1 text-[9.5pt] leading-[1.2]">
           <p className="indent-0! text-justify">
-            • <strong>FRANÇOIS, A. (2026).</strong> <em>Stratégie des Organisations Sportives — Théories des OS, PESTEL, VRIO, RCOV et Business Models</em>, Support de cours magistral et séminaire, UFR STAPS, Université de Rouen Normandie.
+            • <strong>FRANÇOIS, A. (2026).</strong> <em>Stratégie des Organisations Sportives : Théories des OS, PESTEL, VRIO, RCOV et Business Models</em>, Support de cours magistral et séminaire, UFR STAPS, Université de Rouen Normandie.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export const DossierPage21Bibliography: React.FC<DossierPageProps> = ({
 
       {/* Pied de page académique centré */}
       <div className="page-footer pt-2 flex items-center justify-between text-[10pt] text-gray-700 border-t border-gray-400 shrink-0">
-        <span className="text-left whitespace-nowrap">Université de Rouen Normandie — UFR STAPS</span>
+        <span className="text-left whitespace-nowrap">Université de Rouen Normandie - UFR STAPS</span>
         <span className="absolute left-1/2 -translate-x-1/2 font-medium text-[10.5pt]">{pageNumber}</span>
         <span className="text-right italic whitespace-nowrap">Note collective de synthèse</span>
       </div>

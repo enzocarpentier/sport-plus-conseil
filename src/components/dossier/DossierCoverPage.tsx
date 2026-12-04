@@ -58,9 +58,6 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
               <p>• Louis LIEURY &amp; Romain LAVICE</p>
               <p>• Kilian LECOMTE &amp; Clément USUBELLI</p>
               <p>• Enzo CARPENTIER</p>
-              <p className="text-[9.5pt] text-gray-600 font-normal pt-1">
-                Promotion Master Management du Sport - UFR STAPS
-              </p>
             </div>
           </div>
 

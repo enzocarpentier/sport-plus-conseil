@@ -25,7 +25,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.7 Le Modèle VRIO de Jay Barney (1991) Appliqué à l&apos;Agence Sport Plus Conseil
+          3.11 Le Modèle VRIO de Jay Barney (1991) Appliqué à l&apos;Agence Sport Plus Conseil
         </h2>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          3.8 Inimitabilité Historique, Organisation Interne et Avantage Concurrentiel Durable
+          3.12 Inimitabilité Historique, Organisation Interne et Avantage Concurrentiel Durable
         </h2>
 
         <p>

@@ -25,7 +25,7 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.5 Les Fondements de la Resource-Based View (RBV) dans les Entreprises de Services
+          3.9 Les Fondements de la Resource-Based View (RBV) dans les Entreprises de Services
         </h2>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          3.6 Cartographie des Ressources Tangibles et Intangibles de Sport Plus Conseil
+          3.10 Cartographie des Ressources Tangibles et Intangibles de Sport Plus Conseil
         </h2>
 
         <p>

@@ -25,7 +25,7 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          2.7 Démarche Méthodologique du Diagnostic Stratégique d&apos;une OS 2 Intégrée
+          2.9 Démarche Méthodologique du Diagnostic Stratégique d&apos;une OS 2 Intégrée
         </h2>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          2.8 Diagnostic Interne : Forces Compétitives et Vulnérabilités de la PME
+          2.10 Diagnostic Interne : Forces Compétitives et Vulnérabilités de la PME
         </h2>
 
         <p>

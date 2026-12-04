@@ -25,7 +25,7 @@ export const DossierPage11Swot: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          2.9 Diagnostic Externe : Opportunités de Croissance et Menaces Environnementales
+          2.11 Diagnostic Externe : Opportunités de Croissance et Menaces Environnementales
         </h2>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage11Swot: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          2.10 Matrice Stratégique Croisée (TOWS) et Alignement des Orientations
+          2.12 Matrice Stratégique Croisée (TOWS) et Alignement des Orientations
         </h2>
 
         <p>

@@ -5,20 +5,29 @@ import { DossierPage03Intro } from './components/dossier/DossierPage03Intro'
 import { DossierPage04Genesis } from './components/dossier/DossierPage04Genesis'
 import { DossierPage05Mergers } from './components/dossier/DossierPage05Mergers'
 import { DossierPage06Portfolio } from './components/dossier/DossierPage06Portfolio'
+import { DossierPage07Governance } from './components/dossier/DossierPage07Governance'
+import { DossierPage08Benchmark } from './components/dossier/DossierPage08Benchmark'
 import { DossierPage07PestelPolEco } from './components/dossier/DossierPage07PestelPolEco'
 import { DossierPage08PestelSocTech } from './components/dossier/DossierPage08PestelSocTech'
 import { DossierPage09PestelEnvLeg } from './components/dossier/DossierPage09PestelEnvLeg'
+import { DossierPagePestelSynthesis } from './components/dossier/DossierPagePestelSynthesis'
 import { DossierPage10PorterForces } from './components/dossier/DossierPage10PorterForces'
 import { DossierPage11Swot } from './components/dossier/DossierPage11Swot'
+import { DossierPageTowsOperational } from './components/dossier/DossierPageTowsOperational'
 import { DossierPage12BusinessModel } from './components/dossier/DossierPage12BusinessModel'
+import { DossierPageRcovFinancial } from './components/dossier/DossierPageRcovFinancial'
 import { DossierPage13Stakeholders } from './components/dossier/DossierPage13Stakeholders'
+import { DossierPageStakeholdersMatrix } from './components/dossier/DossierPageStakeholdersMatrix'
 import { DossierPage14ResourcesRbv } from './components/dossier/DossierPage14ResourcesRbv'
 import { DossierPage15VrioModel } from './components/dossier/DossierPage15VrioModel'
 import { DossierPage16SportStrategy } from './components/dossier/DossierPage16SportStrategy'
 import { DossierPage17CommercialStrategy } from './components/dossier/DossierPage17CommercialStrategy'
 import { DossierPage18TerritorialStrategy } from './components/dossier/DossierPage18TerritorialStrategy'
 import { DossierPage19RseStrategy } from './components/dossier/DossierPage19RseStrategy'
+import { DossierPageMediaStrategy } from './components/dossier/DossierPageMediaStrategy'
+import { DossierPageRiskStrategy } from './components/dossier/DossierPageRiskStrategy'
 import { DossierPage20ProspectiveMintzberg } from './components/dossier/DossierPage20ProspectiveMintzberg'
+import { DossierPageRoadmap } from './components/dossier/DossierPageRoadmap'
 import { DossierPage21Bibliography } from './components/dossier/DossierPage21Bibliography'
 import { Td1EvaluationPage } from './components/Td1EvaluationPage'
 
@@ -45,25 +54,34 @@ const DOSSIER_PAGES: DossierPageConfig[] = [
   { num: 4, title: "Genèse, PME & Culture d'Entreprise", render: (p, t) => <DossierPage04Genesis id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
   { num: 5, title: 'Rapprochements & Alliances Stratégiques', render: (p, t) => <DossierPage05Mergers id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
   { num: 6, title: "Portefeuille Multisport d'Événements", render: (p, t) => <DossierPage06Portfolio id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 7, title: 'PESTEL : Dimensions Politique & Économique', render: (p, t) => <DossierPage07PestelPolEco id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 8, title: 'PESTEL : Dimensions Sociale & Technologique', render: (p, t) => <DossierPage08PestelSocTech id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 9, title: 'PESTEL : Dimensions Écologique & Légale', render: (p, t) => <DossierPage09PestelEnvLeg id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 10, title: 'SWOT 1/2 : Forces & Vulnérabilités Internes', render: (p, t) => <DossierPage10PorterForces id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 11, title: 'SWOT 2/2 : Opportunités, Menaces & Matrice TOWS', render: (p, t) => <DossierPage11Swot id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 12, title: "Modèle d'Affaires dans les OS 2 (RCOV)", render: (p, t) => <DossierPage12BusinessModel id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 13, title: 'Cartographie des Parties Prenantes', render: (p, t) => <DossierPage13Stakeholders id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 14, title: 'Théorie des Ressources (RBV)', render: (p, t) => <DossierPage14ResourcesRbv id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 15, title: 'Modèle VRIO de Barney', render: (p, t) => <DossierPage15VrioModel id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 16, title: "Stratégie Sportive de l'Agence", render: (p, t) => <DossierPage16SportStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 17, title: 'Stratégie Commerciale & Hospitalités B2B', render: (p, t) => <DossierPage17CommercialStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 18, title: 'Stratégie Territoriale & Pouvoirs Publics', render: (p, t) => <DossierPage18TerritorialStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 19, title: 'Stratégie Sociétale, Parité & RSE', render: (p, t) => <DossierPage19RseStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 20, title: 'Prospective & Fable de Mintzberg', render: (p, t) => <DossierPage20ProspectiveMintzberg id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
-  { num: 21, title: 'Sources & Bibliographie Académique', render: (p, t) => <DossierPage21Bibliography id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 7, title: 'Gouvernance & Organisation Interne', render: (p, t) => <DossierPage07Governance id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 8, title: 'Benchmark & Positionnement Concurrentiel', render: (p, t) => <DossierPage08Benchmark id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 9, title: 'PESTEL : Dimensions Politique & Économique', render: (p, t) => <DossierPage07PestelPolEco id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 10, title: 'PESTEL : Dimensions Sociale & Technologique', render: (p, t) => <DossierPage08PestelSocTech id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 11, title: 'PESTEL : Dimensions Écologique & Légale', render: (p, t) => <DossierPage09PestelEnvLeg id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 12, title: 'Synthèse PESTEL & Variables Pivots', render: (p, t) => <DossierPagePestelSynthesis id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 13, title: 'SWOT 1/2 : Forces & Vulnérabilités Internes', render: (p, t) => <DossierPage10PorterForces id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 14, title: 'SWOT 2/2 : Opportunités, Menaces & Matrice TOWS', render: (p, t) => <DossierPage11Swot id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 15, title: 'Déploiement Opérationnel de la Matrice TOWS', render: (p, t) => <DossierPageTowsOperational id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 16, title: "Modèle d'Affaires dans les OS 2 (RCOV)", render: (p, t) => <DossierPage12BusinessModel id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 17, title: 'Architecture Financière RCOV & Point Mort', render: (p, t) => <DossierPageRcovFinancial id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 18, title: 'Cartographie des Parties Prenantes', render: (p, t) => <DossierPage13Stakeholders id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 19, title: 'Matrice Pouvoir / Intérêt (Mendelow)', render: (p, t) => <DossierPageStakeholdersMatrix id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 20, title: 'Théorie des Ressources (RBV)', render: (p, t) => <DossierPage14ResourcesRbv id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 21, title: 'Modèle VRIO de Barney', render: (p, t) => <DossierPage15VrioModel id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 22, title: "Stratégie Sportive de l'Agence", render: (p, t) => <DossierPage16SportStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 23, title: 'Stratégie Commerciale & Hospitalités B2B', render: (p, t) => <DossierPage17CommercialStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 24, title: 'Stratégie Territoriale & Pouvoirs Publics', render: (p, t) => <DossierPage18TerritorialStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 25, title: 'Stratégie Sociétale, Parité & RSE', render: (p, t) => <DossierPage19RseStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 26, title: 'Stratégie Audiovisuelle & Médias (TV Sport Events)', render: (p, t) => <DossierPageMediaStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 27, title: 'Stratégie de Gestion des Risques & Change USD/EUR', render: (p, t) => <DossierPageRiskStrategy id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 28, title: 'Prospective & Fable de Mintzberg', render: (p, t) => <DossierPage20ProspectiveMintzberg id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 29, title: 'Feuille de Route Stratégique 2026-2030', render: (p, t) => <DossierPageRoadmap id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
+  { num: 30, title: 'Sources & Bibliographie Académique', render: (p, t) => <DossierPage21Bibliography id={`dossier-page-${p}`} pageNumber={p} totalPages={t} /> },
 ]
 
 export function App() {
-  const totalPages = 21
+  const totalPages = 30
   const [comments, setComments] = useState<DossierComment[]>([])
   const [isCommentsOpen, setIsCommentsOpen] = useState(false)
   const [targetPage, setTargetPage] = useState<number>(1)
@@ -333,7 +351,7 @@ export function App() {
         <button
           onClick={handlePrint}
           className="flex items-center gap-2 bg-[#1c2d42] hover:bg-[#0f1b29] text-white px-3.5 py-2 rounded-md shadow-md hover:shadow-lg transition-all text-xs font-serif font-medium cursor-pointer border border-[#2b415e]"
-          title={activeView === 'dossier' ? "Imprimer ou exporter en PDF officiel A4 (21 pages)" : "Imprimer la fiche d'évaluation TD 1"}
+          title={activeView === 'dossier' ? "Imprimer ou exporter en PDF officiel A4 (30 pages)" : "Imprimer la fiche d'évaluation TD 1"}
         >
           <Printer size={14} />
           <span className="hidden sm:inline">Imprimer</span>
@@ -347,7 +365,7 @@ export function App() {
           onBackToDossier={() => handleSwitchView('dossier')}
         />
       ) : (
-        /* LES 21 PAGES A4 DU DOSSIER ACADÉMIQUE */
+        /* LES 30 PAGES A4 DU DOSSIER ACADÉMIQUE */
         <div className="flex flex-col items-center gap-12 w-full max-w-full print:block print:w-auto print:gap-0 print:p-0 print:m-0">
           {DOSSIER_PAGES.map((page) => (
             <div key={page.num} className="dossier-page-item relative flex flex-col items-center w-full print:block print:w-auto print:m-0 print:p-0">

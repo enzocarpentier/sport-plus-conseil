@@ -7,6 +7,71 @@ interface DossierPageProps {
   onNavigatePage?: (pageNum: number) => void
 }
 
+interface SommaireItem {
+  label: string
+  page: number
+}
+
+interface SommaireSection {
+  title: string
+  page: number
+  items: SommaireItem[]
+}
+
+const SOMMAIRE_SECTIONS: SommaireSection[] = [
+  {
+    title: "Partie 1 : Présentation de l'Organisation Choisie",
+    page: 4,
+    items: [
+      { label: '1.1 - 1.4 Genèse historique, culture PME et rapprochements clés', page: 4 },
+      { label: '1.5 - 1.6 Portefeuille multisport (NBA, All Star Game, WTA, Marathon)', page: 6 },
+      { label: '1.7 - 1.10 Gouvernance interne, entreprise étendue et benchmark', page: 7 },
+    ],
+  },
+  {
+    title: "Partie 2 : Analyse de l'Environnement (Macro et Micro)",
+    page: 9,
+    items: [
+      { label: '2.1 - 2.6 Diagnostic PESTEL complet (6 dimensions macro)', page: 9 },
+      { label: '2.7 - 2.8 Synthèse PESTEL et hiérarchisation des variables pivots', page: 12 },
+      { label: '2.9 - 2.14 Diagnostic SWOT et déploiement opérationnel TOWS', page: 13 },
+    ],
+  },
+  {
+    title: "Partie 3 : Analyse du Modèle d'Affaires (Business Model)",
+    page: 16,
+    items: [
+      { label: "3.1 - 3.4 Modèle d'affaires RCOV et architecture financière", page: 16 },
+      { label: '3.5 - 3.8 Parties prenantes (Freeman) et matrice Pouvoir / Intérêt', page: 18 },
+      { label: '3.9 - 3.12 Théorie des ressources (RBV) et modèle VRIO de Barney', page: 20 },
+    ],
+  },
+  {
+    title: "Partie 4 : Analyse des Stratégies à l'Œuvre",
+    page: 22,
+    items: [
+      { label: '4.1 - 4.4 Stratégies sportive et commerciale (hospitalités B2B)', page: 22 },
+      { label: '4.5 - 4.8 Stratégies territoriale (Normandie) et sociétale (RSE)', page: 24 },
+      { label: '4.9 - 4.12 Stratégies audiovisuelle (TV Sport Events) et risques', page: 26 },
+    ],
+  },
+  {
+    title: 'Partie 5 : Analyse Prospective (Valant Conclusion)',
+    page: 28,
+    items: [
+      { label: '5.1 - 5.2 Prospective stratégique et fable de Mintzberg', page: 28 },
+      { label: '5.3 - 5.4 Feuille de route 2026-2030 et conclusion générale', page: 29 },
+    ],
+  },
+  {
+    title: 'Partie 6 : Sources et Bibliographie Académique Complète',
+    page: 30,
+    items: [
+      { label: '6.1 - 6.3 Ouvrages, supports de cours et rapports sectoriels', page: 30 },
+    ],
+  },
+]
+
 export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
   id,
   pageNumber,
@@ -31,9 +96,9 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
         <span className="italic whitespace-nowrap shrink-0">Sommaire Général</span>
       </div>
 
-      {/* Corps du Sommaire - strict TNR 12pt, interligne 1,5, alignement à gauche strict (zéro espace de justification) */}
+      {/* Corps du Sommaire - strict TNR 12pt, interligne 1,5, alignement à gauche strict */}
       <div className="sommaire-container flex-1 flex flex-col justify-start py-1 text-[12pt] leading-[1.5]">
-        <div className="text-center mb-3 w-full">
+        <div className="text-center mb-2 w-full">
           <h1
             className="text-[14pt] font-bold uppercase tracking-wider text-black"
             style={{ textAlign: 'center' }}
@@ -44,380 +109,54 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
         </div>
 
         {/* INTRODUCTION */}
-        <div className="mb-2">
+        <div className="mb-1.5">
           <a
             href="#dossier-page-3"
             onClick={(e) => handleClick(e, 3)}
             className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
             title="Aller à la page 3"
           >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
+            <span className="font-bold text-[12pt] shrink min-w-0 text-left" style={{ textAlign: 'left', wordSpacing: 'normal' }}>
               Introduction Générale et Problématique Stratégique
             </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
+            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[16px]" />
             <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 3</span>
           </a>
         </div>
 
-        {/* PARTIE 1 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-4"
-            onClick={(e) => handleClick(e, 4)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 4"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 1 : Présentation de l&apos;Organisation Choisie
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 4</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
+        {/* PARTIES 1 A 6 */}
+        {SOMMAIRE_SECTIONS.map((section) => (
+          <div key={section.title} className="mb-1.5">
             <a
-              href="#dossier-page-4"
-              onClick={(e) => handleClick(e, 4)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
+              href={`#dossier-page-${section.page}`}
+              onClick={(e) => handleClick(e, section.page)}
+              className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
+              title={`Aller à la page ${section.page}`}
             >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                1.1 Genèse historique, statut juridique SAS et culture PME
+              <span className="font-bold text-[12pt] shrink min-w-0 text-left" style={{ textAlign: 'left', wordSpacing: 'normal' }}>
+                {section.title}
               </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">4</span>
+              <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[16px]" />
+              <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page {section.page}</span>
             </a>
-            <a
-              href="#dossier-page-5"
-              onClick={(e) => handleClick(e, 5)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                1.2 Rapprochements clés : GM Sports Consulting, TV Sport Events et Dragons
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">5</span>
-            </a>
-            <a
-              href="#dossier-page-6"
-              onClick={(e) => handleClick(e, 6)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                1.3 Portefeuille multisport d&apos;événements (NBA, All Star Game, WTA, Marathon)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">6</span>
-            </a>
+            <div className="pl-5 text-[12pt] leading-[1.5] text-gray-800">
+              {section.items.map((item) => (
+                <a
+                  key={item.label}
+                  href={`#dossier-page-${item.page}`}
+                  onClick={(e) => handleClick(e, item.page)}
+                  className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
+                >
+                  <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
+                    {item.label}
+                  </span>
+                  <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[16px]" />
+                  <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">{item.page}</span>
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
-
-        {/* PARTIE 2 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-7"
-            onClick={(e) => handleClick(e, 7)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 7"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 2 : Analyse de l&apos;Environnement (Macro et Micro)
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 7</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
-            <a
-              href="#dossier-page-7"
-              onClick={(e) => handleClick(e, 7)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                2.1 Diagnostic PESTEL : facteurs politiques et économiques
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">7</span>
-            </a>
-            <a
-              href="#dossier-page-8"
-              onClick={(e) => handleClick(e, 8)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                2.2 Diagnostic PESTEL : facteurs socioculturels et technologiques
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">8</span>
-            </a>
-            <a
-              href="#dossier-page-9"
-              onClick={(e) => handleClick(e, 9)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                2.3 Diagnostic PESTEL : facteurs écologiques et légaux
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">9</span>
-            </a>
-            <a
-              href="#dossier-page-10"
-              onClick={(e) => handleClick(e, 10)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                2.4 Diagnostic interne : forces et faiblesses organisationnelles (SWOT 1/2)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">10</span>
-            </a>
-            <a
-              href="#dossier-page-11"
-              onClick={(e) => handleClick(e, 11)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                2.5 Diagnostic externe et confrontation stratégique (SWOT / TOWS)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">11</span>
-            </a>
-          </div>
-        </div>
-
-        {/* PARTIE 3 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-12"
-            onClick={(e) => handleClick(e, 12)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 12"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 3 : Analyse du Modèle d&apos;Affaires (Business Model)
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 12</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
-            <a
-              href="#dossier-page-12"
-              onClick={(e) => handleClick(e, 12)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                3.1 Définition conceptuelle et spécificités des OS 2 (RCOV &amp; Magretta)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">12</span>
-            </a>
-            <a
-              href="#dossier-page-13"
-              onClick={(e) => handleClick(e, 13)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                3.2 Cartographie des parties prenantes apporteuses de ressources (Freeman)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">13</span>
-            </a>
-            <a
-              href="#dossier-page-14"
-              onClick={(e) => handleClick(e, 14)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                3.3 Provenance des ressources tangibles et intangibles (Théorie RBV)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">14</span>
-            </a>
-            <a
-              href="#dossier-page-15"
-              onClick={(e) => handleClick(e, 15)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                3.4 Évaluation stratégique des ressources : le modèle VRIO de Barney
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">15</span>
-            </a>
-          </div>
-        </div>
-
-        {/* PARTIE 4 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-16"
-            onClick={(e) => handleClick(e, 16)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 16"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 4 : Analyse des Stratégies à l&apos;Œuvre
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 16</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
-            <a
-              href="#dossier-page-16"
-              onClick={(e) => handleClick(e, 16)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                4.1 Stratégie sportive : opérateur d&apos;élite et synergies Dragons (RHE 76)
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">16</span>
-            </a>
-            <a
-              href="#dossier-page-17"
-              onClick={(e) => handleClick(e, 17)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                4.2 Stratégie commerciale : régie, naming CDES et hospitalités B2B
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">17</span>
-            </a>
-            <a
-              href="#dossier-page-18"
-              onClick={(e) => handleClick(e, 18)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                4.3 Stratégie territoriale : attractivité métropolitaine et acteurs publics
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">18</span>
-            </a>
-            <a
-              href="#dossier-page-19"
-              onClick={(e) => handleClick(e, 19)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                4.4 Stratégie sociétale : parité (WTA 250) et écoresponsabilité RSE
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">19</span>
-            </a>
-          </div>
-        </div>
-
-        {/* PARTIE 5 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-20"
-            onClick={(e) => handleClick(e, 20)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 20"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 5 : Analyse Prospective (Valant Conclusion)
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[20px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 20</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
-            <a
-              href="#dossier-page-20"
-              onClick={(e) => handleClick(e, 20)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                5.1 Tendances prospectives du secteur : hybridation digitale et climat
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">20</span>
-            </a>
-            <a
-              href="#dossier-page-20"
-              onClick={(e) => handleClick(e, 20)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                5.2 La fable de Mintzberg et la vision stratégique holistique
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[20px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">20</span>
-            </a>
-          </div>
-        </div>
-
-        {/* PARTIE 6 */}
-        <div className="mb-2">
-          <a
-            href="#dossier-page-21"
-            onClick={(e) => handleClick(e, 21)}
-            className="flex items-baseline justify-between w-full text-black hover:text-blue-800 transition-colors group cursor-pointer"
-            title="Aller à la page 21"
-          >
-            <span
-              className="font-bold text-[12pt] shrink min-w-0 text-left"
-              style={{ textAlign: 'left', wordSpacing: 'normal' }}
-            >
-              Partie 6 : Sources et Bibliographie Académique Complète
-            </span>
-            <span className="flex-1 mx-2 border-b border-dotted border-gray-400 group-hover:border-blue-800 min-w-[16px]" />
-            <span className="font-bold text-[12pt] shrink-0 whitespace-nowrap ml-2">Page 21</span>
-          </a>
-          <div className="pl-5 space-y-0.5 text-[12pt] leading-[1.5] text-gray-800">
-            <a
-              href="#dossier-page-21"
-              onClick={(e) => handleClick(e, 21)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                6.1 Ouvrages fondamentaux et articles scientifiques de référence
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[16px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">21</span>
-            </a>
-            <a
-              href="#dossier-page-21"
-              onClick={(e) => handleClick(e, 21)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                6.2 Supports pédagogiques universitaires et cours magistraux
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[16px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">21</span>
-            </a>
-            <a
-              href="#dossier-page-21"
-              onClick={(e) => handleClick(e, 21)}
-              className="flex items-baseline justify-between w-full hover:text-blue-800 transition-colors group cursor-pointer"
-            >
-              <span className="group-hover:underline shrink min-w-0 text-left" style={{ textAlign: 'left' }}>
-                6.3 Rapports institutionnels, observatoires et données d&apos;entreprise
-              </span>
-              <span className="flex-1 mx-2 border-b border-dotted border-gray-300 min-w-[16px]" />
-              <span className="text-gray-700 shrink-0 whitespace-nowrap ml-2">21</span>
-            </a>
-          </div>
-        </div>
+        ))}
       </div>
 
       {/* Pied de page académique centré */}

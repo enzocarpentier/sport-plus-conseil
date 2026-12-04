@@ -25,7 +25,7 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.3 Fondements Théoriques de Freeman (1984) et Parties Prenantes Primaires
+          3.5 Fondements Théoriques de Freeman (1984) et Parties Prenantes Primaires
         </h2>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          3.4 Parties Prenantes Secondaires et Régulation des Tensions d&apos;Intérêts
+          3.6 Parties Prenantes Secondaires et Régulation des Tensions d&apos;Intérêts
         </h2>
 
         <p>

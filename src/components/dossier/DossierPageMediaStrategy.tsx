@@ -25,27 +25,27 @@ export const DossierPageMediaStrategy: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          4.9 L&apos;Intégration Verticale Audiovisuelle via TV Sport Events
+          4.9 Pourquoi Intégrer TV Sport Events en 2019 ? Facteurs et Métiers
         </h2>
 
         <p>
-          Contrairement à la majorité des agences événementielles qui sous-traitent intégralement la captation vidéo à des prestataires externes, Sport Plus Conseil a fait le choix stratégique de l&apos;intégration verticale en intégrant la structure TV Sport Events. Cette internalisation transforme profondément la proposition de valeur de l&apos;agence : elle maîtrise en propre la production du signal international en direct, la réalisation multi-caméras, l&apos;habillage graphique et la post-production des contenus numériques.
+          Contrairement à la majorité des agences événementielles du réseau Sporsora qui sous-traitent toute la captation vidéo à des prestataires externes, Sport Plus Conseil s&apos;est réunie dès 2019 avec TV Sport Events au sein d&apos;un même groupe (Sporsora, 2025/2026). Trois raisons principales expliquent ce choix : capter la marge financière de la production télévisée au lieu de la laisser à un sous-traitant, garder la maîtrise totale des délais et de la qualité d&apos;image, et répondre aux cahiers des charges stricts des ligues (WTA, LNB, NBA) sans dépendre d&apos;un prestataire tiers.
         </p>
 
         <p>
-          Sur le plan économique, cette intégration permet de capter une marge additionnelle qui échappe habituellement aux organisateurs d&apos;événements, tout en garantissant une réactivité éditoriale totale. Pour des tournois exigeants comme l&apos;Open Capfinances Rouen Métropole (WTA 250) ou les rencontres de la LNB, la capacité à livrer un flux conforme aux standards des diffuseurs nationaux et internationaux (beIN SPORTS, La Chaîne L&apos;Équipe, plateformes OTT fédérales) constitue un argument décisif lors des appels d&apos;offres.
+          Ce rapprochement a transformé les métiers internes de l&apos;agence. Les équipes ne se limitent plus à la logistique de salle : elles réunissent désormais des profils de régisseurs techniques, réalisateurs multi-caméras, monteurs et chargés de diffusion qui travaillent directement avec les chefs de projet événementiels. En interne, la conception d&apos;un tournoi ou d&apos;une soirée d&apos;arène intègre dès le départ les angles de caméras, l&apos;habillage graphique et les besoins des diffuseurs (beIN SPORTS, La Chaîne L&apos;Équipe).
         </p>
 
         <h2 className="academic-h1">
-          4.10 Valorisation des Droits Médias, Contenus Sociaux et Visibilité Sponsors
+          4.10 Lien avec le Modèle d&apos;Affaires : Droits Médias, Réseaux Sociaux et Sponsors
         </h2>
 
         <p>
-          Dans l&apos;économie contemporaine du spectacle sportif, la valeur d&apos;un événement ne se mesure plus uniquement à la jauge physique de l&apos;enceinte, mais à son empreinte médiatique globale. Grâce à TV Sport Events, Sport Plus Conseil orchestre une stratégie de production de contenus multicanale : diffusion linéaire pour les temps forts sportifs, flux OTT en continu pour les premiers tours, et formats courts verticaux optimisés pour les réseaux sociaux (Instagram, TikTok, YouTube).
+          Cette stratégie média soutient directement le modèle d&apos;affaires du groupe. Dans l&apos;économie actuelle du sport, un événement ne vaut plus seulement par le nombre de spectateurs dans les tribunes, mais par son audience sur les écrans. Grâce à TV Sport Events, l&apos;agence produit à la fois les directs télévisés, les flux en ligne (OTT) et des vidéos courtes pour Instagram, TikTok et YouTube.
         </p>
 
         <p>
-          Cette maîtrise de la chaîne de valeur audiovisuelle démultiplie directement l&apos;attractivité des offres de sponsoring. L&apos;agence peut ainsi garantir aux partenaires privés et aux collectivités territoriales une exposition mesurable (temps de présence à l&apos;écran de la panneautique LED, mentions éditoriales, reprises presse), transformant chaque événement en véritable plateforme médiatique génératrice de retour sur investissement quantifiable.
+          Cette maîtrise complète renforce les ventes B2B et le sponsoring : Sport Plus Conseil peut garantir aux marques partenaires et aux collectivités un temps de visibilité précis à l&apos;écran (panneaux LED, logos, reprises dans la presse). La production audiovisuelle devient ainsi un levier commercial qui sécurise les revenus privés du modèle d&apos;affaires.
         </p>
       </div>
 

@@ -37,15 +37,15 @@ export const DossierPage20ProspectiveMintzberg: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          5.2 La Fable de Mintzberg : Voir l&apos;Entreprise dans son Ensemble
+          5.2 La Fable de Mintzberg et la « Reliance » d&apos;Edgar Morin : Relier Environnement, Modèle d&apos;Affaires et Stratégies
         </h2>
 
         <p>
-          Pour conclure cette analyse, on peut s&apos;appuyer sur la célèbre fable des aveugles et de l&apos;éléphant, racontée par Henry Mintzberg, Bruce Ahlstrand et Joseph Lampel (2009) dans <em>Safari en pays stratégie</em>. Plusieurs aveugles touchent un éléphant pour le décrire : celui qui touche la patte pense à un arbre, celui qui touche la trompe voit un serpent, et celui qui tient la queue décrit une corde. Chacun décrit une petite partie de la réalité, mais personne ne comprend l&apos;animal en entier.
+          Pour conclure cette analyse, on peut croiser la fable des aveugles et de l&apos;éléphant d&apos;Henry Mintzberg, Bruce Ahlstrand et Joseph Lampel (2009) avec le principe de « reliance » d&apos;Edgar Morin (1990). Dans la fable, chaque aveugle touche une seule partie de l&apos;éléphant (la patte, la trompe, la queue) et passe à côté de l&apos;animal entier. De la même façon, la pensée complexe de Morin invite à relier les éléments entre eux plutôt qu&apos;à les étudier séparément.
         </p>
 
         <p>
-          Appliquée au management, cette histoire montre qu&apos;il ne faut pas résumer une entreprise à un seul aspect. Réduire Sport Plus Conseil uniquement à sa logistique, à ses espaces VIP ou à sa production vidéo ferait passer à côté de l&apos;essentiel. Si l&apos;agence réussit depuis 1996, c&apos;est parce qu&apos;elle combine tout cela à la fois : la rapidité d&apos;une PME, la maîtrise du terrain, des revenus privés solides, un fort ancrage en Normandie et des valeurs sociales. C&apos;est cette vision d&apos;ensemble qui lui permet de tenir tête aux géants du secteur.
+          Appliquée à Sport Plus Conseil, cette lecture systémique montre que l&apos;environnement, le modèle d&apos;affaires et les stratégies s&apos;alimentent mutuellement. D&apos;un côté, la stratégie média (TV Sport Events), les offres VIP et la RSE renforcent directement le modèle d&apos;affaires en attirant les sponsors et en rassurant les collectivités. De l&apos;autre, une tension subsiste entre l&apos;ambition internationale (WTA, NBA) et la dépendance aux subventions publiques ou au réseau personnel des fondateurs. Tenir ensemble l&apos;agilité d&apos;une PME et ces choix stratégiques explique la réussite du groupe depuis 1996.
         </p>
       </div>
 

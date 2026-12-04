@@ -33,10 +33,10 @@ export const DossierPage21Bibliography: React.FC<DossierPageProps> = ({
         </p>
 
         {/* 6.1 Ouvrages fondamentaux */}
-        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9.5pt]">
+        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9pt]">
           6.1 Ouvrages Fondamentaux et Articles Scientifiques de Référence
         </h3>
-        <div className="space-y-0.5 mb-1 text-[9.5pt] leading-[1.2]">
+        <div className="space-y-0.5 mb-1 text-[8.8pt] leading-[1.15]">
           <p className="indent-0! text-justify">
             • <strong>BARGET, E., VAILLEAU, P. (2008).</strong> « Management stratégique des organisations sportives », dans <em>Management du sport</em>, De Boeck Supérieur.
           </p>
@@ -62,27 +62,30 @@ export const DossierPage21Bibliography: React.FC<DossierPageProps> = ({
             • <strong>MINTZBERG, H., AHLSTRAND, B., LAMPEL, J. (2009).</strong> <em>Safari en pays stratégie</em>, Paris, Pearson Education France, 496 p.
           </p>
           <p className="indent-0! text-justify">
+            • <strong>MORIN, E. (1990).</strong> <em>Introduction à la pensée complexe</em> (concept de « reliance »), Paris, Éditions du Seuil, 158 p.
+          </p>
+          <p className="indent-0! text-justify">
             • <strong>TEECE, D. J. (2010).</strong> « Business Models, Business Strategy and Innovation », <em>Long Range Planning</em>, vol. 43, n° 2-3, p. 172–194.
           </p>
         </div>
 
         {/* 6.2 Supports universitaires */}
-        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9.5pt]">
+        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9pt]">
           6.2 Supports Pédagogiques Universitaires et Cours Magistraux
         </h3>
-        <div className="space-y-0.5 mb-1 text-[9.5pt] leading-[1.2]">
+        <div className="space-y-0.5 mb-1 text-[8.8pt] leading-[1.15]">
           <p className="indent-0! text-justify">
             • <strong>FRANÇOIS, A. (2026).</strong> <em>Stratégie des Organisations Sportives : Théories des OS, PESTEL, VRIO, RCOV et Business Models</em>, Support de cours magistral et séminaire, UFR STAPS, Université de Rouen Normandie.
           </p>
         </div>
 
         {/* 6.3 Rapports et sources d'entreprise */}
-        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9.5pt]">
+        <h3 className="font-bold text-black mb-0.5 border-b border-gray-300 pb-0.5 text-[9pt]">
           6.3 Rapports Institutionnels, Observatoires Sectoriels et Sources d&apos;Entreprise
         </h3>
-        <div className="space-y-0.5 text-[9.5pt] leading-[1.2]">
+        <div className="space-y-0.5 text-[8.8pt] leading-[1.15]">
           <p className="indent-0! text-justify">
-            • <strong>RAPPORTS &amp; INSTITUTIONS :</strong> CIO (2021), <em>Agenda Olympique 2020+5</em> ; LNB (2024–2025), <em>Rapports All Star Game</em> ; CDES Limoges (2018), <em>Observatoire du Naming</em> ; Métropole de Rouen Normandie (2024–2025), <em>Dossiers d&apos;impact WTA et Marathon</em> ; Jurisport n° 117 (2012) ; Entretiens de G. Muller et P. Biojout dans <em>L&apos;Équipe</em> et <em>SportBusiness.Club</em>.
+            • <strong>RAPPORTS &amp; INSTITUTIONS :</strong> SPORSORA (2025/2026), <em>Qui sont les experts du sport business ? Guide officiel, 5ème édition</em> (p. 182-189 et fiche Sport Plus Conseil / TV Sport Events p. 212) ; CIO (2021), <em>Agenda Olympique 2020+5</em> ; LNB (2024–2025), <em>Rapports All Star Game</em> ; CDES Limoges (2018), <em>Observatoire du Naming</em> ; Métropole de Rouen Normandie (2024–2025), <em>Dossiers d&apos;impact WTA et Marathon</em> ; Jurisport n° 117 (2012) ; Entretiens de G. Muller et P. Biojout dans <em>L&apos;Équipe</em> et <em>SportBusiness.Club</em>.
           </p>
         </div>
       </div>

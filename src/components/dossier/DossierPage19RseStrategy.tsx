@@ -25,27 +25,23 @@ export const DossierPage19RseStrategy: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          4.7 Promotion du Sport Féminin et Engagement Pionnier pour la Parité
+          4.7 Sport Féminin, Marketing Solidaire (CRM) et Légitimité Commerciale
         </h2>
 
         <p>
-          En plus des aspects sportifs et financiers, Sport Plus Conseil place la Responsabilité Sociétale des Entreprises (RSE) au cœur de ses projets. Son engagement le plus fort concerne le sport féminin professionnel. Alors que le tennis français comptait surtout de grands tournois masculins (Paris-Bercy, Marseille, Montpellier, Metz), l&apos;agence a choisi de lancer et de développer l&apos;Open Capfinances Rouen Métropole, devenu un tournoi WTA 250 dès 2024 avec un vrai succès médiatique.
-        </p>
-
-        <p>
-          En offrant de bonnes primes aux joueuses et des conditions d&apos;accueil professionnelles, l&apos;agence aide à mettre le sport féminin en valeur. Le tournoi permet aussi de sensibiliser le public et les entreprises à l&apos;égalité femmes-hommes, grâce à des conférences et à des séances de dédicaces avec des joueuses célèbres (Sloane Stephens, Elina Svitolina) pour inspirer les jeunes licenciées de Normandie.
+          La Responsabilité Sociétale des Entreprises (RSE) joue un rôle stratégique chez Sport Plus Conseil, notamment à travers le sport féminin. En transformant l&apos;Open Capfinances Rouen Métropole en tournoi WTA 250 dès 2024, l&apos;agence a répondu à une attente forte du public : selon Sporsora (2025/2026), 78 % des Français ont une image positive des entreprises engagées dans le sport féminin, et 85 % chez les 18-34 ans. L&apos;agence associe aussi ses tournois à des actions de Cause-Related Marketing (marketing lié à une cause), en mobilisant sponsors et spectateurs autour d&apos;opérations caritatives ou solidaires locales.
         </p>
 
         <h2 className="academic-h1">
-          4.8 Écologie sur le Terrain et Accès pour Tous
+          4.8 Écologie sur le Terrain : Contrainte Publique ou Levier du Modèle d&apos;Affaires ?
         </h2>
 
         <p>
-          Sur le plan écologique, Sport Plus Conseil applique des règles strictes lors de ses événements. Le Seine-Marathon 76 en est un bon exemple : il n&apos;y a plus de bouteilles en plastique jetables sur les 42 km du parcours, remplacées par des rampes d&apos;eau reliées au réseau public et des gobelets réutilisables. De plus, les aliments non consommés après les courses sont donnés le jour même à la Banque Alimentaire et à des associations locales pour éviter le gaspillage.
+          Sur le terrain, le Seine-Marathon 76 supprime les bouteilles en plastique jetables au profit de rampes d&apos;eau et de gobelets réutilisables, tandis que les surplus alimentaires sont donnés le jour même à la Banque Alimentaire. À Rouen, des places gratuites sont aussi offertes aux jeunes des quartiers prioritaires avec des initiations handisport.
         </p>
 
         <p>
-          Enfin, l&apos;agence cherche à ouvrir ses événements à tous les publics. À l&apos;Open de Rouen ou sur les tournois de basket 3x3, des places gratuites sont offertes aux collèges et lycées des quartiers prioritaires ainsi qu&apos;aux associations locales. Des initiations au basket fauteuil et au tennis handisport sont également organisées sur les villages d&apos;animation pour que le sport reste un moment de partage et d&apos;inclusion.
+          D&apos;un point de vue critique, quelle est la vraie place de cette RSE dans une société privée à but lucratif (OS 2) ? Elle répond d&apos;abord à une exigence des collectivités publiques (Métropole Rouen Normandie, mairies), qui conditionnent les autorisations et les subventions au respect de critères écologiques et sociaux. Comme le note Sporsora (2025/2026), la durabilité est devenue « un facteur clé de légitimité et d&apos;acceptabilité ». Loin d&apos;être un simple coût, la RSE renforce donc le modèle d&apos;affaires de l&apos;agence : elle protège ses contrats publics tout en attirant des sponsors sensibles à leur image responsable.
         </p>
       </div>
 

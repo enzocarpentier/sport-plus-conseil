@@ -25,56 +25,62 @@ export const DossierPage08Benchmark: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          1.9 Positionnement Concurrentiel sur le Marché Français des Agences
+          1.9 Positionnement Concurrentiel sur le Marché Français des Agences (Référentiel Sporsora)
         </h2>
 
         <p>
-          Le marché français de l&apos;événementiel et du marketing sportif présente une structure fortement polarisée. D&apos;un côté opèrent des groupes internationaux et filiales de grands conglomérats médias ou BTP, tels qu&apos;Amaury Sport Organisation (ASO), GL Events ou Sportfive, qui disposent de capacités financières massives pour sécuriser des droits mondiaux ou gérer des enceintes d&apos;envergure olympique. De l&apos;autre gravitent de nombreuses agences locales généralistes ou micro-structures spécialisées dans l&apos;activation de marque ponctuelle, dépourvues de capacité de production autonome.
+          Selon l&apos;annuaire officiel de Sporsora (5ème édition, 2025/2026), le marché français des agences sportives est très éclaté. D&apos;un côté, on trouve de grands groupes internationaux ou adossés à des géants industriels, comme Infront, Wasserman ou LIVE by GL events, qui gèrent des droits mondiaux, des cérémonies ou des fan zones à grande échelle. De l&apos;autre côté, la majorité des agences indépendantes se concentrent sur un seul métier : le conseil en sponsoring (XIX Sport Consulting), la création digitale (LaFourmi, Carburant) ou l&apos;événementiel outdoor et solidaire (EBRA Sports, KCO Event).
         </p>
 
         <p>
-          Sport Plus Conseil occupe un positionnement stratégique singulier de PME indépendante experte. Sans rivaliser frontalement avec ASO sur les méga-événements planétaires, l&apos;agence surclasse les acteurs locaux par sa maîtrise complète de la chaîne de valeur événementielle et audiovisuelle, et par sa capacité à piloter des contrats exigeants avec la NBA, la WTA ou la LNB.
+          Sport Plus Conseil occupe une place à part dans ce paysage. Réunie depuis 2019 avec TV Sport Events, l&apos;entreprise compte près de 25 salariés permanents entre Paris et Lyon et organise plus de 30 événements par an (Sporsora, 2025/2026). Elle reste une PME indépendante, mais elle maîtrise toute la chaîne de valeur : conception d&apos;événements, logistique d&apos;arène (NBA, WTA, LNB), production audiovisuelle intégrée et gestion d&apos;un club professionnel (Dragons de Rouen).
         </p>
 
         <h2 className="academic-h1">
-          1.10 Analyse Comparative des Acteurs du Secteur (Benchmark)
+          1.10 Analyse Comparative avec les Agences Événementielles du Réseau Sporsora
         </h2>
 
         <div className="overflow-hidden border border-gray-400 my-2">
-          <table className="w-full text-[9.5pt] leading-[1.3] border-collapse">
+          <table className="w-full text-[9pt] leading-[1.25] border-collapse">
             <thead>
               <tr className="bg-gray-100 border-b border-gray-400 text-left">
-                <th className="p-1.5 border-r border-gray-300 font-bold">Catégorie d&apos;acteur</th>
-                <th className="p-1.5 border-r border-gray-300 font-bold">Exemples</th>
+                <th className="p-1.5 border-r border-gray-300 font-bold">Acteur (Sporsora 2025/2026)</th>
+                <th className="p-1.5 border-r border-gray-300 font-bold">Structure &amp; modèle</th>
                 <th className="p-1.5 border-r border-gray-300 font-bold">Cœur de métier</th>
-                <th className="p-1.5 font-bold">Différenciation de SPC</th>
+                <th className="p-1.5 font-bold">Différence avec Sport Plus Conseil</th>
               </tr>
             </thead>
             <tbody>
               <tr className="border-b border-gray-300">
-                <td className="p-1.5 border-r border-gray-300 font-semibold">Géants intégrés</td>
-                <td className="p-1.5 border-r border-gray-300">ASO, GL Events</td>
-                <td className="p-1.5 border-r border-gray-300">Méga-événements, gestion d&apos;enceintes</td>
-                <td className="p-1.5">Agilité PME, proximité élus et décideurs locaux</td>
+                <td className="p-1.5 border-r border-gray-300 font-semibold">LIVE by GL events / Infront</td>
+                <td className="p-1.5 border-r border-gray-300">Grands groupes intégrés</td>
+                <td className="p-1.5 border-r border-gray-300">Méga-événements, droits TV, hospitalités VIP</td>
+                <td className="p-1.5">SPC est plus souple et proche des élus et publics locaux</td>
               </tr>
               <tr className="border-b border-gray-300">
-                <td className="p-1.5 border-r border-gray-300 font-semibold">Régies marketing</td>
-                <td className="p-1.5 border-r border-gray-300">Sportfive, Havas Play</td>
-                <td className="p-1.5 border-r border-gray-300">Droits TV, sponsoring et conseil marque</td>
-                <td className="p-1.5">Maîtrise terrain directe et production clé en main</td>
+                <td className="p-1.5 border-r border-gray-300 font-semibold">Hopscotch Sport / Auditoire</td>
+                <td className="p-1.5 border-r border-gray-300">Pôles de groupes de com&apos;</td>
+                <td className="p-1.5 border-r border-gray-300">Conseil, activation de marques, cérémonies</td>
+                <td className="p-1.5">SPC possède ses propres tournois et courses (WTA, Marathon)</td>
+              </tr>
+              <tr className="border-b border-gray-300">
+                <td className="p-1.5 border-r border-gray-300 font-semibold">EBRA Sports / Spartner</td>
+                <td className="p-1.5 border-r border-gray-300">Agences événementielles</td>
+                <td className="p-1.5 border-r border-gray-300">Événements outdoor, conseil aux collectivités</td>
+                <td className="p-1.5">Pas de pôle TV interne ni de show d&apos;arène (NBA/LNB)</td>
               </tr>
               <tr>
-                <td className="p-1.5 border-r border-gray-300 font-semibold">Agences régionales</td>
-                <td className="p-1.5 border-r border-gray-300">Acteurs locaux</td>
-                <td className="p-1.5 border-r border-gray-300">Événements grand public de proximité</td>
-                <td className="p-1.5">Labels NBA/WTA et régie TV intégrée</td>
+                <td className="p-1.5 border-r border-gray-300 font-semibold">KCO Event</td>
+                <td className="p-1.5 border-r border-gray-300">PME indépendante (2005)</td>
+                <td className="p-1.5 border-r border-gray-300">Événements sportifs, corporate et solidaires</td>
+                <td className="p-1.5">SPC ajoute la production TV et le pilotage d&apos;un club pro</td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <p>
-          Ce benchmark confirme que l&apos;avantage compétitif de Sport Plus Conseil réside dans son positionnement hybride : suffisamment robuste financièrement et techniquement pour rassurer les ligues nord-américaines et internationales, tout en demeurant suffisamment souple pour co-construire des projets territoriaux sur mesure en Normandie.
+          Cette comparaison montre que le modèle d&apos;affaires de Sport Plus Conseil se distingue des autres agences événementielles françaises par son intégration verticale : au lieu de sous-traiter la vidéo ou de dépendre uniquement de prestations ponctuelles pour des marques, le groupe réunit l&apos;organisation terrain, la régie télévisée et des actifs sportifs durables en Normandie.
         </p>
       </div>
 

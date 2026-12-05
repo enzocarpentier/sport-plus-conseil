@@ -41,7 +41,7 @@ export const DossierPage15VrioModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Le critère d&apos;Inimitabilité (I) est le point le plus fort de Sport Plus Conseil. Selon Barney, un concurrent ne peut pas copier facilement ce qui s&apos;est construit avec le temps et les relations humaines. La confiance gagnée depuis 1996 par Pascal Biojout auprès des ligues et des villes ne s&apos;achète pas du jour au lendemain. De même, la légitimité de Gaëtan Muller dans le basket mondial vient de sa carrière d&apos;ancien joueur pro et de dirigeant d&apos;EuroLeague, ce qu&apos;un concurrent ne peut pas reproduire.
+          Le critère d&apos;Inimitabilité (I) est le point le plus fort de Sport Plus Conseil. Selon Barney, un concurrent ne peut pas copier facilement ce qui s&apos;est construit avec le temps et les relations humaines. La confiance gagnée depuis 1996 auprès des ligues et des villes, la légitimité de Gaëtan Muller dans le basket mondial et la fidélité des centaines de bénévoles normands ne s&apos;achètent pas du jour au lendemain : une agence extérieure qui arrive pour un seul week-end ne peut pas mobiliser un tel collectif humain sur le terrain.
         </p>
 
         <p>

@@ -45,7 +45,7 @@ export const DossierPage11Swot: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          D&apos;abord, utiliser ses forces et les opportunités (<em>Maxi-Maxi</em>) en s&apos;appuyant sur les labels NBA et WTA pour vendre plus d&apos;espaces VIP aux entreprises locales. Ensuite, compenser sa petite taille (<em>Mini-Maxi</em>) grâce à des accords durables avec les mairies et les bénévoles. Troisièmement, se protéger des grands groupes (<em>Maxi-Mini</em>) grâce à son outil vidéo interne (TV Sport Events) et à son ancrage local fort. Enfin, sécuriser ses budgets (<em>Mini-Mini</em>) en signant des contrats de sponsoring avant le début des événements pour éviter de perdre de l&apos;argent si les coûts augmentent.
+          D&apos;abord, utiliser ses forces et les opportunités (<em>Maxi-Maxi</em>) en s&apos;appuyant sur les labels NBA et WTA pour vendre plus d&apos;espaces VIP aux entreprises locales. Ensuite, compenser sa petite équipe permanente (<em>Mini-Maxi</em>) grâce à des accords durables avec les mairies. Troisièmement, se protéger des grands groupes (<em>Maxi-Mini</em>) grâce à son outil vidéo interne (TV Sport Events), à son ancrage local et surtout à la force de ses centaines de bénévoles fidèles, qui assurent un accueil humain impossible à copier. Enfin, sécuriser ses budgets (<em>Mini-Mini</em>) en signant des contrats de sponsoring avant le début des événements pour éviter de perdre de l&apos;argent si les coûts augmentent.
         </p>
       </div>
 

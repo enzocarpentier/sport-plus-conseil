@@ -41,11 +41,11 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Du côté des forces, Sport Plus Conseil bénéficie d&apos;abord d&apos;un portefeuille très équilibré entre plusieurs sports (NBA, tennis WTA 250, All Star Game LNB, Seine-Marathon 76 et club de hockey sur glace), ce qui évite de dépendre d&apos;une seule discipline. Sa deuxième force est de maîtriser toute la chaîne de fabrication d&apos;un événement, de la logistique jusqu&apos;à la vidéo. Enfin, la réputation et le carnet d&apos;adresses de ses dirigeants (Pascal Biojout et Gaëtan Muller) sont un atout majeur pour gagner la confiance des grandes ligues et des élus locaux.
+          Du côté des forces, Sport Plus Conseil bénéficie d&apos;abord d&apos;un portefeuille très équilibré entre plusieurs sports (NBA, tennis WTA 250, All Star Game LNB, Seine-Marathon 76 et club de hockey sur glace), ce qui évite de dépendre d&apos;une seule discipline. Sa deuxième force est de maîtriser toute la chaîne d&apos;un événement, de la logistique jusqu&apos;à la vidéo (TV Sport Events). Troisièmement, la vraie force terrain de l&apos;agence lors des événements repose sur son réseau fidèle de bénévoles (jusqu&apos;à 800 personnes sur le Seine-Marathon 76 et 200 sur l&apos;Open de Rouen) : leur engagement permet d&apos;accueillir des milliers de participants et spectateurs avec chaleur, tout en gardant des coûts maîtrisés le jour J. Enfin, le carnet d&apos;adresses de ses dirigeants (Pascal Biojout et Gaëtan Muller) rassure les grandes ligues et les élus locaux.
         </p>
 
         <p>
-          En revanche, ses principales faiblesses viennent de sa petite taille (environ quinze salariés permanents). Lors des périodes chargées du calendrier, les équipes sont très sollicitées. L&apos;entreprise dépend aussi fortement de nombreux prestataires techniques externes et de centaines de bénévoles pour faire tourner les grands événements comme le marathon.
+          En revanche, ses principales faiblesses viennent de la taille réduite de son équipe permanente (environ 25 salariés). Lors des périodes chargées du calendrier, les chefs de projet sont très sollicités, et l&apos;entreprise doit faire appel à des prestataires techniques externes spécialisés (sécurité, installations de salle) dont les tarifs peuvent augmenter.
         </p>
       </div>
 

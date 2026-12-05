@@ -45,7 +45,7 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Mais ce sont surtout ses ressources immatérielles qui font sa force. La bonne réputation construite depuis 1996 par Pascal Biojout inspire confiance dans tout le sport français. Cet atout est renforcé par le carnet d&apos;adresses de Gaëtan Muller, dirigeant en EuroLeague (LDLC ASVEL), qui ouvre des portes fermées aux autres agences. L&apos;équipe possède aussi un vrai savoir-faire pratique : savoir gérer le stress du direct et coordonner des centaines de personnes le jour J.
+          Mais ce sont surtout ses ressources humaines et immatérielles qui font sa force. La bonne réputation construite depuis 1996 par Pascal Biojout et le réseau de Gaëtan Muller ouvrent des portes fermées aux autres agences. Surtout, l&apos;agence dispose d&apos;une ressource humaine décisive le jour des événements : un vivier fidèle de bénévoles locaux (800 sur le Seine-Marathon, 200 sur l&apos;Open de Rouen). Encadrés par des chefs de projet habitués à gérer la pression du direct, ces bénévoles représentent une vraie force opérationnelle et économique qui permet d&apos;organiser de grands rendez-vous sans alourdir les salaires fixes.
         </p>
       </div>
 

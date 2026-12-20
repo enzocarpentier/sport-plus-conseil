@@ -29,7 +29,7 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Pour analyser une organisation sportive de niveau 2, il faut croiser ce qui se passe à l&apos;extérieur de l&apos;entreprise avec ses capacités internes. Après l&apos;analyse PESTEL qui étudie les facteurs extérieurs, la matrice SWOT (Bayle, 2007 ; François, 2026) est l&apos;outil idéal pour faire le bilan des forces et faiblesses de l&apos;agence face aux opportunités et menaces du marché.
+          Pour analyser une organisation sportive de niveau 2, il faut croiser ce qui se passe à l&apos;extérieur de l&apos;entreprise avec ses capacités internes. Après l&apos;analyse PESTEL qui étudie les facteurs extérieurs, la matrice SWOT (François, 2026) est l&apos;outil idéal pour faire le bilan des forces et faiblesses de l&apos;agence face aux opportunités et menaces du marché.
         </p>
 
         <p>
@@ -41,11 +41,11 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Du côté des forces, Sport Plus Conseil bénéficie d&apos;abord d&apos;un portefeuille très équilibré entre plusieurs sports (NBA, tennis WTA 250, All Star Game LNB, Seine-Marathon 76 et club de hockey sur glace), ce qui évite de dépendre d&apos;une seule discipline. Sa deuxième force est de maîtriser toute la chaîne d&apos;un événement, de la logistique jusqu&apos;à la vidéo (TV Sport Events). Troisièmement, la vraie force terrain de l&apos;agence lors des événements repose sur son réseau fidèle de bénévoles (jusqu&apos;à 800 personnes sur le Seine-Marathon 76 et 200 sur l&apos;Open de Rouen) : leur engagement permet d&apos;accueillir des milliers de participants et spectateurs avec chaleur, tout en gardant des coûts maîtrisés le jour J. Enfin, le carnet d&apos;adresses de ses dirigeants (Pascal Biojout et Gaëtan Muller) rassure les grandes ligues et les élus locaux.
+          Du côté des forces, Sport Plus Conseil bénéficie d&apos;abord d&apos;un portefeuille très équilibré entre plusieurs sports (NBA, tennis WTA 250, All Star Game LNB, Seine-Marathon 76 et club de hockey sur glace), ce qui évite de dépendre d&apos;une seule discipline. Sa deuxième force est de maîtriser toute la chaîne d&apos;un événement, de la logistique jusqu&apos;à la vidéo (TV Sport Events). Troisièmement, la vraie force terrain de l&apos;agence lors des événements repose sur son réseau fidèle de bénévoles (plus de 700 bénévoles sur le Seine-Marathon 76, organisation 2025, et 93 sur l&apos;Open de Rouen, Paris-Normandie 2026) : leur engagement permet d&apos;accueillir des milliers de participants et spectateurs avec chaleur, tout en gardant des coûts maîtrisés le jour J. Enfin, le carnet d&apos;adresses de ses dirigeants (Pascal Biojout et Gaëtan Muller) rassure les grandes ligues et les élus locaux.
         </p>
 
         <p>
-          En revanche, ses principales faiblesses viennent de la taille réduite de son équipe permanente (environ 25 salariés). Lors des périodes chargées du calendrier, les chefs de projet sont très sollicités, et l&apos;entreprise doit faire appel à des prestataires techniques externes spécialisés (sécurité, installations de salle) dont les tarifs peuvent augmenter.
+          En revanche, ses principales faiblesses viennent de la taille réduite de son équipe permanente (10 à 19 salariés, Pappers 2022). Lors des périodes chargées du calendrier, les chefs de projet sont très sollicités, et l&apos;entreprise doit faire appel à des prestataires techniques externes spécialisés (sécurité, installations de salle) dont les tarifs peuvent augmenter.
         </p>
       </div>
 

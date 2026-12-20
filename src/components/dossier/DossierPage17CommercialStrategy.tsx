@@ -29,7 +29,7 @@ export const DossierPage17CommercialStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          La stratégie commerciale de Sport Plus Conseil s&apos;appuie sur plusieurs sources de revenus complémentaires : la vente de billets au grand public, le sponsoring et la vente d&apos;espaces publicitaires. Pour la billetterie, l&apos;agence adapte ses prix selon la demande (<em>yield management</em>), l&apos;heure des matchs et l&apos;affiche proposée, tout en gardant des places à petits prix pour remplir les tribunes.
+          La stratégie commerciale de Sport Plus Conseil s&apos;appuie sur plusieurs sources de revenus complémentaires : la vente de billets au grand public, le sponsoring et la vente d&apos;espaces publicitaires. Pour la billetterie, l&apos;agence adapte ses prix en fonction de la demande (<em>yield management</em>), de l&apos;heure des matchs et de l&apos;affiche proposée, tout en gardant des places à petits prix pour remplir les tribunes.
         </p>
 
         <p>
@@ -45,7 +45,7 @@ export const DossierPage17CommercialStrategy: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Ces offres VIP génèrent de bonnes marges qui permettent à l&apos;agence de moins dépendre de l&apos;argent public. Alors que beaucoup d&apos;événements sportifs locaux dépendent à plus de 50 % des subventions des villes ou des régions, Sport Plus Conseil a augmenté la part de ses revenus privés (sponsors et VIP). Cela protège l&apos;agence si les budgets publics baissent et lui laisse une vraie liberté de décision.
+          Ces offres VIP génèrent de bonnes marges qui permettent à l&apos;agence de moins dépendre de l&apos;argent public. Alors que beaucoup d&apos;événements sportifs locaux dépendent fortement des subventions des villes ou des régions, Sport Plus Conseil a augmenté la part de ses revenus privés (sponsors et VIP). Cela protège l&apos;agence si les budgets publics baissent et lui laisse une vraie liberté de décision.
         </p>
       </div>
 

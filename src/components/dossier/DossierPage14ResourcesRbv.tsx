@@ -25,11 +25,11 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.9 Les Fondements de la Resource-Based View (RBV) dans les Entreprises de Services
+          3.5 Les Fondements de la Resource-Based View (RBV) dans les Entreprises de Services
         </h2>
 
         <p>
-          Lancée par Birger Wernerfelt (1984) et développée par Jay Barney (1991), la théorie des ressources (<em>Resource-Based View</em> ou RBV) explique que la réussite durable d&apos;une entreprise ne vient pas seulement de son marché, mais surtout de ses propres forces internes : ses équipements, ses compétences et ses atouts difficiles à copier par la concurrence.
+          Développée par Jay Barney (1991), la théorie des ressources (<em>Resource-Based View</em> ou RBV) explique que la réussite durable d&apos;une entreprise ne vient pas seulement de son marché, mais surtout de ses propres forces internes : ses équipements, ses compétences et ses atouts difficiles à copier par la concurrence.
         </p>
 
         <p>
@@ -37,7 +37,7 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          3.10 Les Ressources Matérielles et Immatérielles de Sport Plus Conseil
+          3.6 Les Ressources Matérielles et Immatérielles de Sport Plus Conseil
         </h2>
 
         <p>
@@ -45,7 +45,7 @@ export const DossierPage14ResourcesRbv: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Mais ce sont surtout ses ressources humaines et immatérielles qui font sa force. La bonne réputation construite depuis 1996 par Pascal Biojout et le réseau de Gaëtan Muller ouvrent des portes fermées aux autres agences. Surtout, l&apos;agence dispose d&apos;une ressource humaine décisive le jour des événements : un vivier fidèle de bénévoles locaux (800 sur le Seine-Marathon, 200 sur l&apos;Open de Rouen). Encadrés par des chefs de projet habitués à gérer la pression du direct, ces bénévoles représentent une vraie force opérationnelle et économique qui permet d&apos;organiser de grands rendez-vous sans alourdir les salaires fixes.
+          Mais ce sont surtout ses ressources humaines et immatérielles qui font sa force. La bonne réputation construite depuis 1996 par Pascal Biojout et le réseau de Gaëtan Muller ouvrent des portes fermées aux autres agences. Surtout, l&apos;agence dispose d&apos;une ressource humaine décisive le jour des événements : un vivier fidèle de bénévoles locaux (plus de 700 sur le Seine-Marathon, organisation 2025 ; 93 sur l&apos;Open de Rouen, Paris-Normandie 2026). Encadrés par des chefs de projet habitués à gérer la pression du direct, ces bénévoles représentent une vraie force opérationnelle et économique qui permet d&apos;organiser de grands rendez-vous sans alourdir les salaires fixes.
         </p>
       </div>
 

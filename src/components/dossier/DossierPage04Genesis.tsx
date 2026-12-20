@@ -41,11 +41,11 @@ export const DossierPage04Genesis: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          À la différence des grands groupes cotés en bourse, Sport Plus Conseil a choisi de rester une PME à taille humaine, avec une équipe stable de 10 à 19 salariés permanents. Cette structure légère lui donne une grande rapidité d&apos;action : les décisions se prennent vite, sans lourdeur administrative, ce qui est précieux face aux imprévus du terrain ou aux demandes urgentes des ligues. En échange, chaque salarié doit être très polyvalent et savoir gérer aussi bien les dossiers commerciaux que la logistique le jour de l&apos;événement.
+          À la différence des grands groupes cotés en bourse, Sport Plus Conseil a choisi de rester une PME à taille humaine, avec une équipe stable de 10 à 19 salariés permanents (Pappers, 2022). Cette structure légère lui donne une grande rapidité d&apos;action : les décisions se prennent vite, sans lourdeur administrative, ce qui est précieux face aux imprévus du terrain ou aux demandes urgentes des ligues. En échange, chaque salarié doit être très polyvalent et savoir gérer aussi bien les dossiers commerciaux que la logistique le jour de l&apos;événement.
         </p>
 
         <p>
-          Pour rester proche à la fois des grands décideurs et des territoires locaux, l&apos;agence dispose de quatre bureaux : Paris (siège social, lien avec les fédérations et les chaînes TV), Lyon (pôle commercial en Auvergne-Rhône-Alpes), Limoges (ville historique du basket français) et Rouen (base normande pour l&apos;Open de tennis WTA et le Seine-Marathon). Cette implantation répartie lui permet de bien connaître les acteurs locaux tout en gardant un rayonnement national.
+          Pour rester proche à la fois des grands décideurs et des territoires locaux, l&apos;agence dispose de quatre bureaux (site de l&apos;agence) : Paris (siège social, lien avec les fédérations et les chaînes TV), Lyon (pôle commercial en Auvergne-Rhône-Alpes), Limoges (ville historique du basket français) et Rouen (base normande pour l&apos;Open de tennis WTA et le Seine-Marathon). Cette implantation répartie lui permet de bien connaître les acteurs locaux tout en gardant un rayonnement national.
         </p>
       </div>
 

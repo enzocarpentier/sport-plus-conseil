@@ -33,7 +33,7 @@ export const DossierPage18TerritorialStrategy: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          L&apos;installation de l&apos;Open Capfinances Rouen Métropole au Kindarena en est un très bon exemple. Diffusé dans plus de 130 pays grâce aux chaînes partenaires de la WTA, ce tournoi offre à la Métropole de Rouen Normandie une belle exposition à l&apos;international, en associant le nom de la ville à de grandes joueuses mondiales. De la même façon, le parcours du Seine-Marathon 76 le long des quais met en valeur les monuments et les paysages de Rouen.
+          L&apos;installation de l&apos;Open Capfinances Rouen Métropole au Kindarena en est un très bon exemple. Diffusé dans 68 pays (Rouen Tourisme, 2025) grâce aux chaînes partenaires de la WTA, le tournoi a attiré 22 000 entrées en 2025 (Métropole Rouen Normandie, 2025), pour une dotation de 275 094 dollars (WTA, 2025). Il offre aussi à la Métropole de Rouen Normandie une belle exposition à l&apos;international, en associant le nom de la ville à de grandes joueuses mondiales. De la même façon, le parcours du Seine-Marathon 76 le long des quais met en valeur les monuments et les paysages de Rouen.
         </p>
 
         <h2 className="academic-h1">
@@ -41,7 +41,7 @@ export const DossierPage18TerritorialStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Au-delà de l&apos;image, les événements organisés par Sport Plus Conseil rapportent concrètement de l&apos;argent à l&apos;économie locale. Pendant la semaine de l&apos;Open de tennis et le week-end du Seine-Marathon, les hôtels de l&apos;agglomération rouennaise sont remplis à plus de 90 % grâce aux joueuses, aux arbitres, aux journalistes et aux milliers de coureurs venus de toute la France. Les restaurants, les commerces et les transports locaux profitent directement de cette activité.
+          Au-delà de l&apos;image, les événements organisés par Sport Plus Conseil rapportent concrètement de l&apos;argent à l&apos;économie locale. Pendant la semaine de l&apos;Open de tennis et le week-end du Seine-Marathon, les hôtels de l&apos;agglomération rouennaise sont très remplis grâce aux joueuses, aux arbitres, aux journalistes et aux milliers de coureurs venus de toute la France. Les restaurants, les commerces et les transports locaux profitent directement de cette activité.
         </p>
 
         <p>

@@ -9,13 +9,13 @@
 ### A. Culture d'entreprise et dirigeants
 - **Fondation :** 1996 par Pascal Biojout.
 - **Forme juridique :** Société par Actions Simplifiée (SAS), statut PME.
-- **Effectif :** 10 à 19 salariés permanents (grande agilité opérationnelle, forte polyvalence).
+- **Effectif :** 10 à 19 salariés permanents (Pappers, 2022) ; grande agilité opérationnelle, forte polyvalence.
 - **Gouvernance :**
-  - **Gaëtan Muller :** Président du groupe Sport Plus Conseil (depuis la fusion en 2015 avec GM Sports Consulting ; également Président délégué de LDLC ASVEL et 1er du palmarès Choiseul Sport & Business).
+  - **Gaëtan Muller :** Président du groupe Sport Plus Conseil (depuis la fusion en 2015 avec GM Sports Consulting ; également Président délégué de LDLC ASVEL).
   - **Pascal Biojout :** Fondateur et dirigeant historique.
   - **Samir Boudjemaa :** Directeur pôle audiovisuel (issu de TV Sport Events).
   - **Charles Roche :** Associé, directeur de projets et directeur de l'Open de Rouen.
-- **Implantations géographiques (4 bureaux) :** Paris (siège), Lyon, Limoges et **Rouen** (ancrage local stratégique).
+- **Implantations géographiques (4 bureaux, site de l'agence) :** Paris (siège), Lyon, Limoges et **Rouen** (ancrage local stratégique).
 - **Historique des rapprochements stratégiques :**
   - **2015 :** Fusion avec GM Sports Consulting (Gaëtan Muller) étendant le réseau d'influence et l'offre commerciale.
   - **2019 :** Rapprochement avec TV Sport Events (Samir Boudjemaa) intégrant la production, la captation audiovisuelle et le *sportainment*.
@@ -24,13 +24,13 @@
 ### B. Portefeuille d'événements majeurs et diversifié
 1. **Basket-ball d'élite & international :**
    - **NBA Paris Games :** Organisation opérationnelle et protocole du match officiel NBA à l'Accor Arena.
-   - **All Star Game LNB :** Événement annuel phare du basket français à guichets fermés (Accor Arena, plus de 15 000 spectateurs, dimension *sportainment*).
+   - **All Star Game LNB :** Événement annuel phare du basket français à guichets fermés (Accor Arena, 15 912 spectateurs, LNB 2025, dimension *sportainment*).
    - **Leaders Cup LNB :** Compétition de mi-saison réunissant les 8 meilleures équipes de Betclic Élite.
    - **Tournois FIBA 3x3 :** Circuits urbains de basket 3x3.
 2. **Course à pied grand public & ancrage territorial :**
-   - **Seine-Marathon 76 :** Événement populaire de masse rassemblant plus de 10 000 coureurs (Marathon, Semi-Marathon, 10 km, 5 km) co-organisé avec la Métropole de Rouen Normandie et le Département.
+   - **Seine-Marathon 76 :** Événement populaire de masse rassemblant près de 17 000 participants sur cinq formats (Marathon, Semi-Marathon, 10 km, 5 km et courses enfants ; organisation, 2025) co-organisé avec la Métropole de Rouen Normandie et le Département.
 3. **Tennis féminin professionnel :**
-   - **Open Capfinances Rouen Métropole (WTA 250) :** Créé en 2022 (WTA 125) et promu en WTA 250 en 2024. Seul tournoi WTA sur terre battue indoor en France, élu Meilleur Tournoi International Féminin Français 2025.
+   - **Open Capfinances Rouen Métropole (WTA 250) :** Créé en 2022 (WTA 125) et promu en WTA 250 en 2024. Seul tournoi WTA sur terre battue indoor en France, élu Meilleur Tournoi International Féminin Français 2025 ; 22 000 entrées et 275 094 dollars de dotation en 2025 (Métropole Rouen Normandie, 2025 ; WTA, 2025), 93 bénévoles (Paris-Normandie, 2026).
 4. **Fédérations & autres disciplines :**
    - Opérations pour la Fédération Française de Handball (FFHB), tournois internationaux, synergies multisports avec le Rouen Hockey Élite 76.
 
@@ -43,7 +43,7 @@
 3. **Sociologique :** Essor du *sportainment* (spectacle, shows, immersion), développement du sport-santé et du running populaire (Seine-Marathon 76), engouement pour la parité et la médiatisation du sport féminin.
 4. **Technologique :** Révolution de la captation TV et du streaming en direct (internalisée via TV Sport Events), billetterie 100 % dématérialisée, systèmes d'arbitrage automatisé (Hawk-Eye) et écrans géants interactifs.
 5. **Environnemental :** RSE et décarbonation des événements (gestion des déchets, éradication du plastique à usage unique, incitation aux mobilités douces pour les coureurs et spectateurs).
-6. **Légal :** Cahiers des charges drastiques des ligues mondiales (NBA, FIBA, WTA), règlements des fédérations nationales (LNB, FFHB), sécurité des Établissements Recevant du Public (ERP), conformité RGPD.
+6. **Légal :** Cahiers des charges exigeants des ligues mondiales (NBA, FIBA, WTA), règlements des fédérations nationales (LNB, FFHB), sécurité des Établissements Recevant du Public (ERP), conformité RGPD.
 
 ---
 

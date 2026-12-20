@@ -29,15 +29,15 @@ export const DossierPage03Intro: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Comme l&apos;expliquent Éric Barget et Patrick Vailleau (2008), le management stratégique d&apos;une organisation sportive répond à trois besoins essentiels : fixer un cap clair en tenant compte du marché et des moyens internes, concentrer les ressources de l&apos;équipe vers un même objectif, et définir clairement l&apos;identité de la structure vis-à-vis de ses partenaires. Dans un secteur du spectacle sportif très médiatisé et soumis à l&apos;incertitude des résultats, avoir une stratégie solide est indispensable pour durer.
+          Comme l&apos;explique Aurélien François (2026), le management stratégique d&apos;une organisation sportive répond à trois besoins essentiels : fixer un cap clair en tenant compte du marché et des moyens internes, concentrer les ressources de l&apos;équipe vers un même objectif, et définir clairement l&apos;identité de la structure vis-à-vis de ses partenaires. Dans un secteur du spectacle sportif très médiatisé et soumis à l&apos;incertitude des résultats, avoir une stratégie solide est indispensable pour durer.
         </p>
 
         <p>
-          Dans ce secteur, le modèle d&apos;Emmanuel Bayle (2007), repris dans le cours d&apos;Aurélien François, classe les organisations sportives en quatre niveaux. Le niveau 1 (fédérations, ligues, clubs) gère les compétitions et l&apos;intérêt général, tandis que les organisations de niveau 2 (agences de conseil, régies et organisateurs d&apos;événements) fonctionnent selon une logique commerciale de prestation de services. Pour ces agences privées, la rentabilité économique, l&apos;équilibre des budgets et la gestion des risques sont directement vitaux pour leur indépendance.
+          Dans ce secteur, le modèle présenté par Aurélien François (2026) classe les organisations sportives en quatre niveaux. Le niveau 1 (fédérations, ligues, clubs) gère les compétitions et l&apos;intérêt général, tandis que les organisations de niveau 2 (agences de conseil, régies et organisateurs d&apos;événements) fonctionnent selon une logique commerciale de prestation de services. Pour ces agences privées, la rentabilité économique, l&apos;équilibre des budgets et la gestion des risques sont directement vitaux pour leur indépendance.
         </p>
 
         <p>
-          En France, Sport Plus Conseil est un très bon exemple d&apos;organisation sportive de niveau 2. Créée en 1996 par Pascal Biojout et présidée depuis 2015 par Gaëtan Muller, l&apos;agence est restée une PME indépendante d&apos;une quinzaine de salariés permanents, tout en pilotant des événements majeurs : opérateur des NBA Paris Games, coproducteur du All Star Game LNB à l&apos;Accor Arena, organisateur du Seine-Marathon 76 (plus de 10 000 coureurs), promoteur du tournoi Open Capfinances Rouen Métropole (WTA 250) et actionnaire majoritaire des Dragons de Rouen (RHE 76).
+          En France, Sport Plus Conseil est un très bon exemple d&apos;organisation sportive de niveau 2. Créée en 1996 par Pascal Biojout et présidée par Gaëtan Muller (site de l&apos;agence), l&apos;agence est restée une PME indépendante d&apos;une quinzaine de salariés permanents, tout en pilotant des événements majeurs : opérateur des NBA Paris Games, coproducteur du All Star Game LNB à l&apos;Accor Arena, organisateur du Seine-Marathon 76 (près de 17 000 participants, organisation 2025), promoteur du tournoi Open Capfinances Rouen Métropole (WTA 250) et actionnaire majoritaire des Dragons de Rouen (RHE 76).
         </p>
 
         <p>

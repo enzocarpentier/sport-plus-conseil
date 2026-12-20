@@ -83,4 +83,4 @@ La stratégie d'une OS remplit une triple fonction :
 
 #### 6. Prospective & Fable de MINTZBERG
 - Henry MINTZBERG, Bruce AHLSTRAND, Joseph LAMPEL (2009), *Safari en pays stratégie* :
-  - La parabole des six aveugles et de l'éléphant de John Godfrey Saxe : la stratégie d'une OS ne peut se résumer à une vision parcellaire (uniquement technique, uniquement financière ou uniquement médiatique). Elle exige une compréhension **holistique et systémique** de l'ensemble de l'organisation.
+  - La parabole des six aveugles et de l'éléphant de John Godfrey Saxe : la stratégie d'une OS ne peut se résumer à une vision parcellaire (uniquement technique, uniquement financière ou uniquement médiatique). Elle exige une compréhension **d'ensemble et systémique** de l'ensemble de l'organisation.

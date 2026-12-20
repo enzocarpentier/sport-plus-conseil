@@ -29,7 +29,7 @@ export const DossierPageRoadmap: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          À l&apos;issue de ce diagnostic stratégique complet, la pérennisation de l&apos;avantage concurrentiel de Sport Plus Conseil suppose de transformer ses atouts historiques en leviers de croissance structurés. La feuille de route ci-dessous hiérarchise quatre chantiers prioritaires à déployer sur l&apos;horizon 2026-2030 pour réduire les vulnérabilités identifiées (dépendance à la commande publique, personnalisation du leadership) tout en captant de nouvelles marges.
+          À l&apos;issue de ce diagnostic stratégique complet, la pérennisation de l&apos;avantage concurrentiel de Sport Plus Conseil suppose de transformer ses atouts historiques en leviers de croissance structurés. La feuille de route ci-dessous hiérarchise trois chantiers prioritaires à déployer sur l&apos;horizon 2026-2030 pour réduire les vulnérabilités identifiées (dépendance à la commande publique, dépendance au leadership) tout en captant de nouvelles marges.
         </p>
 
         <div className="overflow-hidden border border-gray-400 my-2">

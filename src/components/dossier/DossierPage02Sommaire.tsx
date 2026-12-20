@@ -25,49 +25,50 @@ const SOMMAIRE_SECTIONS: SommaireSection[] = [
     items: [
       { label: '1.1 - 1.4 Genèse historique, culture PME et rapprochements clés', page: 4 },
       { label: '1.5 - 1.6 Portefeuille multisport (NBA, All Star Game, WTA, Marathon)', page: 6 },
-      { label: '1.7 - 1.10 Gouvernance interne, entreprise étendue et benchmark', page: 7 },
+      { label: '1.7 - 1.8 Gouvernance interne et entreprise étendue', page: 7 },
     ],
   },
   {
     title: "Partie 2 : Analyse de l'Environnement (Macro et Micro)",
-    page: 9,
+    page: 8,
     items: [
-      { label: '2.1 - 2.6 Diagnostic PESTEL complet (6 dimensions macro)', page: 9 },
-      { label: '2.7 - 2.8 Synthèse PESTEL et hiérarchisation des variables pivots', page: 12 },
-      { label: '2.9 - 2.14 Diagnostic SWOT et déploiement opérationnel TOWS', page: 13 },
+      { label: '2.1 - 2.6 Diagnostic PESTEL complet (6 dimensions macro)', page: 8 },
+      { label: '2.7 - 2.8 Synthèse PESTEL et hiérarchisation des variables pivots', page: 11 },
+      { label: '2.9 - 2.12 Diagnostic SWOT et matrice TOWS', page: 12 },
     ],
   },
   {
     title: "Partie 3 : Analyse du Modèle d'Affaires (Business Model)",
-    page: 16,
+    page: 14,
     items: [
-      { label: "3.1 - 3.4 Modèle d'affaires RCOV et architecture financière", page: 16 },
-      { label: '3.5 - 3.8 Parties prenantes (Freeman) et matrice Pouvoir / Intérêt', page: 18 },
-      { label: '3.9 - 3.12 Théorie des ressources (RBV) et modèle VRIO de Barney', page: 20 },
+      { label: "3.1 - 3.2 Modèle d'affaires et spécificité des OS 2", page: 14 },
+      { label: '3.3 - 3.4 Parties prenantes (Freeman) et attentes', page: 15 },
+      { label: '3.5 - 3.8 Théorie des ressources (RBV) et modèle VRIO de Barney', page: 16 },
     ],
   },
   {
     title: "Partie 4 : Analyse des Stratégies à l'Œuvre",
-    page: 22,
+    page: 18,
     items: [
-      { label: '4.1 - 4.4 Stratégies sportive et commerciale (hospitalités B2B)', page: 22 },
-      { label: '4.5 - 4.8 Stratégies territoriale (Normandie) et sociétale (RSE)', page: 24 },
-      { label: '4.9 - 4.12 Stratégies audiovisuelle (TV Sport Events) et risques', page: 26 },
+      { label: '4.1 - 4.2 Stratégie sportive et rachat des Dragons de Rouen', page: 18 },
+      { label: '4.3 - 4.4 Stratégie commerciale et hospitalités B2B', page: 19 },
+      { label: '4.5 - 4.6 Stratégie territoriale', page: 20 },
+      { label: '4.7 - 4.8 Stratégie sociétale et RSE', page: 21 },
     ],
   },
   {
     title: 'Partie 5 : Analyse Prospective (Valant Conclusion)',
-    page: 28,
+    page: 22,
     items: [
-      { label: '5.1 - 5.2 Prospective stratégique et fable de Mintzberg', page: 28 },
-      { label: '5.3 - 5.4 Feuille de route 2026-2030 et conclusion générale', page: 29 },
+      { label: '5.1 - 5.2 Prospective stratégique et fable de Mintzberg', page: 22 },
+      { label: '5.3 - 5.4 Feuille de route 2026-2030 et conclusion générale', page: 23 },
     ],
   },
   {
     title: 'Partie 6 : Sources et Bibliographie Académique Complète',
-    page: 30,
+    page: 24,
     items: [
-      { label: '6.1 - 6.3 Ouvrages, supports de cours et rapports sectoriels', page: 30 },
+      { label: '6.1 - 6.3 Ouvrages, supports de cours et rapports sectoriels', page: 24 },
     ],
   },
 ]

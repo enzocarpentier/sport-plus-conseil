@@ -29,7 +29,7 @@ export const DossierPage05Mergers: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;année 2015 marque un tournant majeur pour l&apos;agence, qui se rapproche de GM Sports Consulting, société créée par Gaëtan Muller. Ancien basketteur professionnel et président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller devient président du groupe. Classé en tête du classement Choiseul Sport &amp; Business, il apporte à l&apos;agence un réseau de contacts très solide auprès des grandes entreprises et des instances sportives internationales.
+          L&apos;année 2015 marque un tournant majeur pour l&apos;agence, qui se rapproche de GM Sports Consulting, société créée par Gaëtan Muller. Ancien basketteur professionnel et président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller devient président du groupe. Il apporte à l&apos;agence un réseau de contacts très solide auprès des grandes entreprises et des instances sportives internationales.
         </p>
 
         <p>

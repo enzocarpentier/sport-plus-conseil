@@ -41,7 +41,7 @@ export const DossierPage11Swot: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          En croisant les éléments internes et externes avec la matrice TOWS (Weihrich, 1982), quatre pistes d&apos;action claires se dessinent pour Sport Plus Conseil :
+          En croisant les éléments internes et externes avec la matrice TOWS, quatre pistes d&apos;action claires se dessinent pour Sport Plus Conseil :
         </p>
 
         <p>

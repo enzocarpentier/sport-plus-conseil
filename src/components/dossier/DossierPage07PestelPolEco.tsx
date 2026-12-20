@@ -45,7 +45,7 @@ export const DossierPage07PestelPolEco: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          En même temps, le secteur subit une hausse générale des coûts : loyers plus élevés des grandes salles (Accor Arena, Kindarena), coût de l&apos;énergie (chauffage pour la terre battue en salle), logistique et sécurité privée agréée CNAPS. À cela s&apos;ajoute un risque financier souvent oublié : le taux de change Dollar / Euro. Comme les contrats NBA et les primes officielles WTA (Prize Money en dollars américains) sont payées en dollars, l&apos;agence doit se protéger contre les variations de change pour préserver ses marges.
+          En même temps, le secteur subit une hausse générale des coûts : loyers plus élevés des grandes salles (Accor Arena, Kindarena), coût de l&apos;énergie (chauffage pour la terre battue en salle), logistique et sécurité privée agréée CNAPS. À cela s&apos;ajoute un risque financier souvent oublié : le taux de change Dollar / Euro. Comme les contrats NBA et les primes officielles WTA (Prize Money en dollars américains) sont payés en dollars, l&apos;agence doit se protéger contre les variations de change pour préserver ses marges.
         </p>
       </div>
 

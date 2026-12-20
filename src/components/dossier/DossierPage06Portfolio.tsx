@@ -33,7 +33,7 @@ export const DossierPage06Portfolio: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          En France, l&apos;agence organise le All Star Game de la Ligue Nationale de Basket, qui réunit chaque année plus de 15 000 spectateurs à guichets fermés à l&apos;Accor Arena. Cet événement mêle match de gala, concours de dunks et animations musicales. Sport Plus Conseil gère aussi la Leaders Cup LNB (tournoi regroupant les 8 meilleures équipes de Betclic Élite) et des tournois de basket 3x3 FIBA, ce qui montre sa capacité à couvrir le basket sous toutes ses formes.
+          En France, l&apos;agence organise le All Star Game de la Ligue Nationale de Basket, qui a réuni 15 912 spectateurs à l&apos;Accor Arena en 2025, à guichets fermés (LNB, 2025). Cet événement mêle match de gala, concours de dunks et animations musicales. Sport Plus Conseil gère aussi la Leaders Cup LNB (tournoi regroupant les 8 meilleures équipes de Betclic Élite) et des tournois de basket 3x3 FIBA, ce qui montre sa capacité à couvrir le basket sous toutes ses formes.
         </p>
 
         <h2 className="academic-h1">
@@ -41,7 +41,7 @@ export const DossierPage06Portfolio: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Le deuxième pilier est la course à pied populaire avec l&apos;organisation du Seine-Marathon 76. Réunissant plus de 10 000 coureurs sur cinq formats (marathon, semi-marathon, 10 km, 5 km et courses enfants), cet événement co-organisé avec la Métropole de Rouen Normandie et le Département demande une organisation lourde : fermeture des routes, sécurité avec la préfecture, ravitaillements écologiques et gestion de plus de 800 bénévoles.
+          Le deuxième pilier est la course à pied populaire avec l&apos;organisation du Seine-Marathon 76. Réunissant près de 17 000 participants sur cinq formats (marathon, semi-marathon, 10 km, 5 km et courses enfants ; organisation, 2025), cet événement co-organisé avec la Métropole de Rouen Normandie et le Département demande une organisation lourde : fermeture des routes, sécurité avec la préfecture, ravitaillements écologiques et gestion de plus de 700 bénévoles (organisation, 2025).
         </p>
 
         <p>

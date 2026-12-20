@@ -49,29 +49,23 @@ const PAGE_NAMES: Record<number, string> = {
   5: 'Page 5 : Rapprochements & Alliances Stratégiques',
   6: 'Page 6 : Portefeuille Multisport d\'Événements',
   7: 'Page 7 : Gouvernance & Organisation Interne',
-  8: 'Page 8 : Benchmark & Positionnement Concurrentiel',
-  9: 'Page 9 : PESTEL : Dimensions Politique & Économique',
-  10: 'Page 10 : PESTEL : Dimensions Sociale & Technologique',
-  11: 'Page 11 : PESTEL : Dimensions Écologique & Légale',
-  12: 'Page 12 : Synthèse PESTEL & Variables Pivots',
-  13: 'Page 13 : SWOT 1/2 : Forces & Vulnérabilités Internes',
-  14: 'Page 14 : SWOT 2/2 : Opportunités, Menaces & Matrice TOWS',
-  15: 'Page 15 : Déploiement Opérationnel de la Matrice TOWS',
-  16: 'Page 16 : Modèle d\'Affaires dans les OS 2 (RCOV)',
-  17: 'Page 17 : Architecture Financière RCOV & Point Mort',
-  18: 'Page 18 : Cartographie des Parties Prenantes',
-  19: 'Page 19 : Matrice Pouvoir / Intérêt (Mendelow)',
-  20: 'Page 20 : Théorie des Ressources (RBV)',
-  21: 'Page 21 : Modèle VRIO de Barney',
-  22: 'Page 22 : Stratégie Sportive de l\'Agence',
-  23: 'Page 23 : Stratégie Commerciale & Hospitalités B2B',
-  24: 'Page 24 : Stratégie Territoriale & Pouvoirs Publics',
-  25: 'Page 25 : Stratégie Sociétale, Parité & RSE',
-  26: 'Page 26 : Stratégie Audiovisuelle & Médias (TV Sport Events)',
-  27: 'Page 27 : Stratégie de Gestion des Risques & Change USD/EUR',
-  28: 'Page 28 : Prospective & Fable de Mintzberg',
-  29: 'Page 29 : Feuille de Route Stratégique 2026-2030',
-  30: 'Page 30 : Sources & Bibliographie Académique'
+  8: 'Page 8 : PESTEL : Dimensions Politique & Économique',
+  9: 'Page 9 : PESTEL : Dimensions Sociale & Technologique',
+  10: 'Page 10 : PESTEL : Dimensions Écologique & Légale',
+  11: 'Page 11 : Synthèse PESTEL & Variables Pivots',
+  12: 'Page 12 : SWOT 1/2 : Forces & Vulnérabilités Internes',
+  13: 'Page 13 : SWOT 2/2 : Opportunités, Menaces & Matrice TOWS',
+  14: 'Page 14 : Modèle d\'Affaires dans les OS 2 (RCOV)',
+  15: 'Page 15 : Cartographie des Parties Prenantes',
+  16: 'Page 16 : Théorie des Ressources (RBV)',
+  17: 'Page 17 : Modèle VRIO de Barney',
+  18: 'Page 18 : Stratégie Sportive de l\'Agence',
+  19: 'Page 19 : Stratégie Commerciale & Hospitalités B2B',
+  20: 'Page 20 : Stratégie Territoriale & Pouvoirs Publics',
+  21: 'Page 21 : Stratégie Sociétale, Parité & RSE',
+  22: 'Page 22 : Prospective & Fable de Mintzberg',
+  23: 'Page 23 : Feuille de Route Stratégique 2026-2030',
+  24: 'Page 24 : Sources & Bibliographie Académique',
 }
 
 export const CommentsPanel: React.FC<CommentsPanelProps> = ({
@@ -330,7 +324,7 @@ export const CommentsPanel: React.FC<CommentsPanelProps> = ({
           >
             <span>📍 P.{currentVisiblePage} (à l&apos;écran)</span>
           </button>
-          {Array.from({ length: 30 }, (_, i) => i + 1).map((page) => {
+          {Array.from({ length: 24 }, (_, i) => i + 1).map((page) => {
             const count = comments.filter((c) => c.page_number === page).length
             return (
               <button
@@ -476,7 +470,7 @@ export const CommentsPanel: React.FC<CommentsPanelProps> = ({
                 onChange={(e) => onTargetPageChange(Number(e.target.value))}
                 className="w-full px-2.5 py-1.5 text-xs border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-1 focus:ring-blue-500 cursor-pointer font-medium text-gray-800"
               >
-                {Array.from({ length: 30 }, (_, i) => i + 1).map((pageNum) => (
+                {Array.from({ length: 24 }, (_, i) => i + 1).map((pageNum) => (
                   <option key={pageNum} value={pageNum}>
                     {pageNum === currentVisiblePage ? '📍 ' : ''}
                     {PAGE_NAMES[pageNum] || `Page ${pageNum}`}
@@ -614,7 +608,7 @@ export const CommentsPanel: React.FC<CommentsPanelProps> = ({
                               onChange={(e) => setEditPageNumber(Number(e.target.value))}
                               className="text-[10px] bg-white border border-gray-300 rounded px-1 py-0.5 cursor-pointer"
                             >
-                              {Array.from({ length: 30 }, (_, i) => i + 1).map((p) => (
+                              {Array.from({ length: 24 }, (_, i) => i + 1).map((p) => (
                                 <option key={p} value={p}>
                                   P.{p} {p === currentVisiblePage ? '(à l\'écran)' : ''}
                                 </option>

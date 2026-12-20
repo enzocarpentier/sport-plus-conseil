@@ -33,7 +33,7 @@ export const DossierPage07Governance: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Sur le plan organisationnel, l&apos;agence s&apos;articule autour d&apos;un noyau permanent d&apos;environ quinze à vingt collaborateurs spécialisés, répartis en quatre pôles fonctionnels complémentaires : la direction de production et la logistique événementielle, le pôle commercial dédié au sponsoring et aux hospitalités B2B, le pôle communication et billetterie grand public, ainsi que la cellule audiovisuelle intégrée via TV Sport Events. Cette ossature resserrée permet de maîtriser les charges fixes structurelles tout au long de l&apos;année.
+          Sur le plan organisationnel, l&apos;agence s&apos;articule autour d&apos;un noyau permanent d&apos;une quinzaine de salariés spécialisés (10 à 19, Pappers, 2022), répartis en quatre pôles fonctionnels complémentaires : la direction de production et la logistique événementielle, le pôle commercial dédié au sponsoring et aux hospitalités B2B, le pôle communication et billetterie grand public, ainsi que la cellule audiovisuelle intégrée via TV Sport Events. Cette ossature resserrée permet de maîtriser les charges fixes structurelles tout au long de l&apos;année.
         </p>
 
         <h2 className="academic-h1">
@@ -41,11 +41,11 @@ export const DossierPage07Governance: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Pour absorber les pics d&apos;activité inhérents au calendrier sportif (accueil de 15 000 spectateurs à l&apos;Accor Arena, montage de la terre battue indoor au Kindarena ou sécurisation des 42,195 km du Seine-Marathon 76), Sport Plus Conseil fonctionne selon un modèle d&apos;entreprise étendue. Lors de chaque événement majeur, l&apos;équipe permanente pilote un écosystème de plusieurs centaines de prestataires spécialisés (régisseurs techniques, agents de sécurité agréés CNAPS (Conseil national des activités privées de sécurité), prestataires de restauration VIP) et de bénévoles locaux.
+          Pour absorber les pics d&apos;activité inhérents au calendrier sportif (accueil de 15 912 spectateurs à l&apos;Accor Arena, LNB 2025, montage de la terre battue indoor au Kindarena ou sécurisation des 42,195 km du Seine-Marathon 76), Sport Plus Conseil fonctionne selon un modèle d&apos;entreprise étendue. Lors de chaque événement majeur, l&apos;équipe permanente pilote un écosystème de plusieurs centaines de prestataires spécialisés (régisseurs techniques, agents de sécurité agréés CNAPS, Conseil national des activités privées de sécurité, prestataires de restauration VIP) et de bénévoles locaux.
         </p>
 
         <p>
-          Cette organisation modulaire exige une forte polyvalence managériale des chefs de projet permanents, capables de passer d&apos;une fonction de négociation institutionnelle à une fonction de coordination opérationnelle le jour J. La fidélisation d&apos;un vivier récurrent de freelances, d&apos;intermittents du spectacle et d&apos;équipes bénévoles (plus de 800 personnes sur le marathon rouennais) garantit la qualité d&apos;exécution et la transmission des savoir-faire tacites d&apos;une édition à l&apos;autre.
+          Cette organisation modulaire exige une forte polyvalence managériale des chefs de projet permanents, capables de passer d&apos;une fonction de négociation institutionnelle à une fonction de coordination opérationnelle le jour J. La fidélisation d&apos;un vivier récurrent de freelances, d&apos;intermittents du spectacle et d&apos;équipes bénévoles (plus de 700 bénévoles sur le marathon rouennais, organisation 2025) garantit la qualité d&apos;exécution et la transmission des savoir-faire tacites d&apos;une édition à l&apos;autre.
         </p>
       </div>
 

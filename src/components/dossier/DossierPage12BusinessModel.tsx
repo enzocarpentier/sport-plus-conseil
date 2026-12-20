@@ -29,7 +29,7 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Pour David Teece (2010) et Joan Magretta (2002), le modèle économique (Business Model) explique « comment l&apos;entreprise crée, livre et vend de la valeur pour gagner de l&apos;argent ». Joan Magretta montre qu&apos;un bon modèle doit réussir deux tests simples : le <em>test du récit</em> (est-ce que l&apos;offre a du sens pour les clients ?) et le <em>test des chiffres</em> (est-ce que l&apos;activité est rentable durablement ?). En France, le modèle RCOV (Lecocq, Demil et Warnier, 2006) complète cette vision en reliant Ressources (R), Organisation (C), Offre (O) et Revenus/Coûts (V).
+          Pour David Teece (2010) et Joan Magretta (2002), le modèle économique (Business Model) explique « comment l&apos;entreprise crée, livre et vend de la valeur pour gagner de l&apos;argent ». Joan Magretta montre qu&apos;un bon modèle doit réussir deux tests simples : le <em>test du récit</em> (est-ce que l&apos;offre a du sens pour les clients ?) et le <em>test des chiffres</em> (est-ce que l&apos;activité est rentable durablement ?). En France, le modèle RCOV (Lecocq, Demil et Warnier, 2006) complète cette vision en reliant Ressources et compétences (R), Coordination et organisation (C), Offre (O) et Volume de revenus et coûts (V).
         </p>
 
         <p>

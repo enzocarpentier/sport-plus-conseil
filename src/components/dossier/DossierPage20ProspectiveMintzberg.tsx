@@ -25,7 +25,7 @@ export const DossierPage20ProspectiveMintzberg: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          5.1 Tendances Prospectives du Secteur : Hybridation Digitale et Défis Climatiques
+          5.1 Tendances Prospectives du Secteur : Hybridation Numérique et Défis Climatiques
         </h2>
 
         <p>

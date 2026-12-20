@@ -25,7 +25,7 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.5 Fondements Théoriques de Freeman (1984) et Parties Prenantes Primaires
+          3.3 Fondements Théoriques de Freeman (1984) et Parties Prenantes Primaires
         </h2>
 
         <p>
@@ -37,11 +37,11 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
         </p>
 
         <h2 className="academic-h1">
-          3.6 Parties Prenantes Secondaires et Équilibre entre les Attentes
+          3.4 Parties Prenantes Secondaires et Équilibre entre les Attentes
         </h2>
 
         <p>
-          Les parties prenantes secondaires n&apos;ont pas de contrat commercial direct, mais apportent une aide indispensable. Le meilleur exemple est celui des bénévoles : sans les 800 volontaires du Seine-Marathon 76 et les 200 bénévoles de l&apos;Open de tennis, l&apos;agence ne pourrait pas équilibrer ses budgets. On y trouve aussi les services publics (préfectures, police, SAMU) et les mairies qui prêtent les routes et les stades. Ce soutien permet à une petite équipe de 15 salariés d&apos;organiser de grands événements sans avoir à acheter ses propres salles.
+          Les parties prenantes secondaires n&apos;ont pas de contrat commercial direct, mais apportent une aide indispensable. Le meilleur exemple est celui des bénévoles : sans les plus de 700 bénévoles du Seine-Marathon 76 (organisation, 2025) ni les 93 bénévoles de l&apos;Open de tennis (Paris-Normandie, 2026), l&apos;agence ne pourrait pas équilibrer ses budgets. On y trouve aussi les services publics (préfectures, police, SAMU) et les mairies qui prêtent les routes et les stades. Ce soutien permet à une petite équipe d&apos;une quinzaine de salariés d&apos;organiser de grands événements sans avoir à acheter ses propres salles.
         </p>
 
         <p>

@@ -33,7 +33,7 @@ export const DossierPageMediaStrategy: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Ce rapprochement a transformé les métiers internes de l&apos;agence. Les équipes ne se limitent plus à la logistique de salle : elles réunissent désormais des profils de régisseurs techniques, réalisateurs multi-caméras, monteurs et chargés de diffusion qui travaillent directement avec les chefs de projet événementiels. En interne, la conception d&apos;un tournoi ou d&apos;une soirée d&apos;arène intègre dès le départ les angles de caméras, l&apos;habillage graphique et les besoins des diffuseurs (beIN SPORTS, La Chaîne L&apos;Équipe).
+          Ce rapprochement a transformé les métiers internes de l&apos;agence. Les équipes ne se limitent plus à la logistique de salle : elles réunissent désormais des profils de régisseurs techniques, réalisateurs multi-caméras, monteurs et chargés de diffusion qui travaillent directement avec les chefs de projet événementiels. En interne, la conception d&apos;un tournoi ou d&apos;une soirée d&apos;arène intègre dès le départ les angles de caméra, l&apos;habillage graphique et les besoins des diffuseurs (beIN SPORTS, La Chaîne L&apos;Équipe).
         </p>
 
         <h2 className="academic-h1">

@@ -29,7 +29,7 @@ export const DossierPage08Benchmark: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Selon l&apos;annuaire officiel de Sporsora (5ème édition, 2025/2026), le marché français des agences sportives est très éclaté. D&apos;un côté, on trouve de grands groupes internationaux ou adossés à des géants industriels, comme Infront, Wasserman ou LIVE by GL events, qui gèrent des droits mondiaux, des cérémonies ou des fan zones à grande échelle. De l&apos;autre côté, la majorité des agences indépendantes se concentrent sur un seul métier : le conseil en sponsoring (XIX Sport Consulting), la création digitale (LaFourmi, Carburant) ou l&apos;événementiel outdoor et solidaire (EBRA Sports, KCO Event).
+          Selon l&apos;annuaire officiel de Sporsora (5e édition, 2025/2026), le marché français des agences sportives est très éclaté. D&apos;un côté, on trouve de grands groupes internationaux ou adossés à des géants industriels, comme Infront, Wasserman ou LIVE by GL events, qui gèrent des droits mondiaux, des cérémonies ou des fan zones à grande échelle. De l&apos;autre côté, la majorité des agences indépendantes se concentrent sur un seul métier : le conseil en sponsoring (XIX Sport Consulting), la création digitale (LaFourmi, Carburant) ou l&apos;événementiel outdoor et solidaire (EBRA Sports, KCO Event).
         </p>
 
         <p>

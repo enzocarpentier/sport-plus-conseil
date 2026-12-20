@@ -29,7 +29,7 @@ export const DossierPage10PorterForces: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Pour analyser une organisation sportive de niveau 2, il faut croiser ce qui se passe à l&apos;extérieur de l&apos;entreprise avec ses capacités internes. Après l&apos;analyse PESTEL qui étudie les facteurs extérieurs, la matrice SWOT (Bayle, 2007 ; Desbordes, 2019) est l&apos;outil idéal pour faire le bilan des forces et faiblesses de l&apos;agence face aux opportunités et menaces du marché.
+          Pour analyser une organisation sportive de niveau 2, il faut croiser ce qui se passe à l&apos;extérieur de l&apos;entreprise avec ses capacités internes. Après l&apos;analyse PESTEL qui étudie les facteurs extérieurs, la matrice SWOT (Bayle, 2007 ; François, 2026) est l&apos;outil idéal pour faire le bilan des forces et faiblesses de l&apos;agence face aux opportunités et menaces du marché.
         </p>
 
         <p>

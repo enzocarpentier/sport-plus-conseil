@@ -73,7 +73,7 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
         {/* Ligne finale d'archivage sur une seule ligne */}
         <div className="flex justify-between items-center text-[9.5pt] text-gray-700 pt-2 border-t border-gray-300">
           <span>Organisation étudiée : Sport Plus Conseil &amp; Open Capfinances</span>
-          <span className="italic">Année 2026–2027</span>
+          <span className="italic">Année 2026-2027</span>
           <span>Mont-Saint-Aignan, Rouen</span>
         </div>
       </div>

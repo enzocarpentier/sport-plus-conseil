@@ -50,7 +50,7 @@ export const DossierPageTowsOperational: React.FC<DossierPageProps> = ({
               <tr className="border-b border-gray-300">
                 <td className="p-1.5 border-r border-gray-300 font-semibold">WO (Ajustement)</td>
                 <td className="p-1.5 border-r border-gray-300">Faiblesses x Opportunités</td>
-                <td className="p-1.5">Utiliser la base CRM du Seine-Marathon 76 (10 000+ coureurs) pour automatiser la vente additionnelle d&apos;offres B2C/B2B.</td>
+                <td className="p-1.5">Utiliser la base de données clients (CRM) du Seine-Marathon 76 (plus de 10 000 coureurs) pour automatiser la vente additionnelle d&apos;offres B2C/B2B.</td>
               </tr>
               <tr className="border-b border-gray-300">
                 <td className="p-1.5 border-r border-gray-300 font-semibold">ST (Défensif)</td>

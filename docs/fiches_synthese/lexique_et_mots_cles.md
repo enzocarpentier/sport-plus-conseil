@@ -1,4 +1,4 @@
-# 🔤 Lexique, Termes Techniques & Mots-Clés Imposés
+# Lexique, Termes Techniques & Mots-Clés Imposés
 
 *Listez ici le vocabulaire technique et les mots-clés du cours indispensables à intégrer dans le dossier.*
 

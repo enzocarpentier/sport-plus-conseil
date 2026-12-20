@@ -77,7 +77,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             className="flex items-center gap-2 bg-white text-[#1c2d42] hover:bg-blue-50 font-semibold px-4 py-2 rounded-lg shadow-sm transition-all cursor-pointer text-xs"
           >
             <FileText size={14} />
-            <span>Consulter le Dossier complet (21 pages A4)</span>
+            <span>Consulter le Dossier complet (30 pages A4)</span>
           </button>
         </div>
       </div>
@@ -159,7 +159,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 1
               </span>
               <h2 className="text-lg font-bold text-gray-900 font-serif">
-                1. Vérification des créneaux d’évaluation (5’)
+                1. Vérification des créneaux d&apos;évaluation (5’)
               </h2>
             </div>
             <span className="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1">
@@ -169,7 +169,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
 
           <div className="p-6 text-sm text-gray-700 space-y-4 leading-relaxed">
             <p>
-              Ce temps inaugural permet de caler le calendrier de restitution, de confirmer l&apos;ordre de passage et de valider les modalités techniques d&apos;évaluation en visio-conférence.
+              Ce temps inaugural permet de caler le calendrier de restitution, de confirmer l&apos;ordre de passage et de valider les modalités techniques d&apos;évaluation en visioconférence.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
               <div className="bg-blue-50/60 p-4 rounded-lg border border-blue-100">
@@ -182,7 +182,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               </div>
               <div className="bg-blue-50/60 p-4 rounded-lg border border-blue-100">
                 <span className="text-xs font-bold text-blue-900 uppercase tracking-wider block mb-1">Support de référence</span>
-                <p className="text-xs text-blue-950 font-medium">Dossier universitaire dactylographié conforme aux normes A4 (TNR 12, 1.5, marges 2.5 cm).</p>
+                <p className="text-xs text-blue-950 font-medium">Dossier universitaire dactylographié conforme aux normes A4 (TNR 12, interligne 1,5, marges 2,5 cm).</p>
               </div>
             </div>
           </div>
@@ -227,9 +227,9 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 <strong>Sources primaires et secondaires d&apos;un haut niveau de traçabilité :</strong> L&apos;accès à l&apos;information stratégique sur Sport Plus Conseil repose sur un travail rigoureux de croisement documentaire :
               </p>
               <ul className="list-disc list-inside space-y-1 text-gray-600 pl-2 text-xs sm:text-sm">
-                <li><strong>Données corporatives &amp; financières :</strong> Statuts de la SAS, dépôts légaux aux greffes (Infogreffe, Pappers), billetteries et rapports d&apos;activité des compétitions.</li>
+                <li><strong>Données corporatives et financières :</strong> statuts de la SAS, dépôts légaux au greffe (Infogreffe, Pappers), billetterie et rapports d&apos;activité des compétitions.</li>
                 <li><strong>Prises de parole directes des dirigeants :</strong> Entretiens et déclarations publiques de <em>Pascal Biojout</em> (fondateur) et <em>Gaëtan Muller</em> (président depuis 2015).</li>
-                <li><strong>Documents institutionnels des commanditaires :</strong> Dossiers de presse officiels de la NBA (NBA Paris Games), de la LNB (All Star Game), de la WTA (Open Capfinances), et délibérations des conseils métropolitains (Métropole Rouen Normandie, Ville de Paris).</li>
+                <li><strong>Documents institutionnels des ayants droit :</strong> Dossiers de presse officiels de la NBA (NBA Paris Games), de la LNB (All Star Game), de la WTA (Open Capfinances), et délibérations des conseils métropolitains (Métropole Rouen Normandie, Ville de Paris).</li>
               </ul>
             </div>
 
@@ -237,7 +237,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             <div className="border-l-4 border-indigo-600 pl-4 py-1 space-y-2">
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <h3 className="font-bold text-gray-900 text-base">
-                  b. Qualité de l’information
+                  b. Qualité de l&apos;information
                 </h3>
                 <button
                   onClick={() => onNavigateToDossierPage(6)}
@@ -261,7 +261,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             <div className="border-l-4 border-emerald-600 pl-4 py-1 space-y-3">
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <h3 className="font-bold text-gray-900 text-base">
-                  c. Est-ce que l’organisation choisie vous permet de jouer sur plusieurs tableaux ?
+                  c. Est-ce que l&apos;organisation choisie vous permet de jouer sur plusieurs tableaux ?
                 </h3>
                 <button
                   onClick={() => onNavigateToDossierPage(5)}
@@ -281,7 +281,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 </div>
                 <div className="bg-emerald-50/50 p-3 rounded-lg border border-emerald-100 text-xs">
                   <span className="font-bold text-emerald-900 block mb-1">2. Événementiel de Masse &amp; Populaire</span>
-                  Organisateur exclusif du <em>Seine-Marathon 76</em> (10 000 dossards, 800 bénévoles, implication de la métropole).
+                  Organisateur exclusif du <em>Seine-Marathon 76</em> (10 000 dossards, 800 bénévoles, implication de la Métropole).
                 </div>
                 <div className="bg-emerald-50/50 p-3 rounded-lg border border-emerald-100 text-xs">
                   <span className="font-bold text-emerald-900 block mb-1">3. Indoor &amp; Ligues Professionnelles</span>
@@ -303,7 +303,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   § En quoi s&apos;illustre la Professionnalisation ?
                 </span>
                 <p className="text-xs text-gray-700 leading-relaxed">
-                  Sport Plus Conseil a opéré une rupture managériale historique : passée d&apos;une agence artisanale d&apos;ingénierie sportive fondée en 1996 par Pascal Biojout à une <strong>entreprise de divertissement sportif ultra-structurée</strong> sous la présidence de Gaëtan Muller. Cette professionnalisation s&apos;exprime par l&apos;alignement sur les cahiers des charges les plus sévères de la planète (NBA et WTA), la mise en place d&apos;un CRM prédictif, la digitalisation complète des parcours d&apos;hospitalités B2B, et une politique RSE certifiée.
+                  Sport Plus Conseil a opéré une rupture managériale historique : passée d&apos;une agence artisanale d&apos;ingénierie sportive fondée en 1996 par Pascal Biojout à une <strong>entreprise de divertissement sportif structurée</strong> sous la présidence de Gaëtan Muller. Cette professionnalisation s&apos;exprime par l&apos;alignement sur les cahiers des charges les plus exigeants (NBA et WTA), la mise en place d&apos;une gestion de la relation client (CRM) prédictive, la digitalisation complète des parcours d&apos;hospitalités B2B, et une politique de responsabilité sociétale des entreprises (RSE) certifiée.
                 </p>
               </div>
             </div>
@@ -322,7 +322,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 3.a
               </span>
               <h2 className="text-lg font-bold text-gray-900 font-serif">
-                3.a. Analyse de l’environnement
+                3.a. Analyse de l&apos;environnement
               </h2>
             </div>
             <span className="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1">
@@ -340,22 +340,22 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 </h3>
                 <div className="flex items-center gap-1.5">
                   <button
-                    onClick={() => onNavigateToDossierPage(7)}
+                    onClick={() => onNavigateToDossierPage(9)}
                     className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
                   >
-                    P.7-9 PESTEL
+                    P.9-12 PESTEL
                   </button>
                   <button
-                    onClick={() => onNavigateToDossierPage(10)}
+                    onClick={() => onNavigateToDossierPage(13)}
                     className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
                   >
-                    P.10 SWOT (1/2)
+                    P.13 SWOT (1/2)
                   </button>
                   <button
-                    onClick={() => onNavigateToDossierPage(11)}
+                    onClick={() => onNavigateToDossierPage(14)}
                     className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
                   >
-                    P.11 SWOT (2/2) &amp; TOWS
+                    P.14-15 SWOT (2/2) &amp; TOWS
                   </button>
                 </div>
               </div>
@@ -365,11 +365,11 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1 text-xs">
                 <div className="bg-amber-50/50 p-3 rounded-lg border border-amber-100">
                   <strong className="text-amber-900 block mb-1">1. Matrice PESTEL Approfondie (Macro)</strong>
-                  Étude exhaustive des 6 dimensions macro-environnementales : Politique, Économique, Sociale, Technologique, Écologique et Légale (Pages 7 à 9 du dossier).
+                  Étude exhaustive des 6 dimensions macro-environnementales : Politique, Économique, Sociale, Technologique, Écologique et Légale (Pages 9 à 12 du dossier).
                 </div>
                 <div className="bg-amber-50/50 p-3 rounded-lg border border-amber-100">
                   <strong className="text-amber-900 block mb-1">2. Diagnostic SWOT Étendu &amp; Matrice TOWS (Micro/Méso)</strong>
-                  Confrontation rigoureuse des Forces / Faiblesses internes face aux Opportunités / Menaces externes, débouchant sur 4 axes stratégiques croisés (Pages 10 et 11).
+                  Confrontation rigoureuse des Forces / Faiblesses internes face aux Opportunités / Menaces externes, débouchant sur 4 axes stratégiques croisés (Pages 13 à 15).
                 </div>
               </div>
             </div>
@@ -377,13 +377,13 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             {/* PERTINENCE DE L'OUTIL PAR RAPPORT À L'ORGANISATION CHOISIE */}
             <div className="border-l-4 border-purple-600 pl-4 py-1 space-y-3">
               <h3 className="font-bold text-gray-900 text-base">
-                § Pertinence méthodologique de l’articulation PESTEL &amp; SWOT
+                § Pertinence méthodologique de l&apos;articulation PESTEL &amp; SWOT
               </h3>
               
               <div className="space-y-3 text-xs sm:text-sm">
                 <div className="bg-purple-50/40 p-3.5 rounded-lg border border-purple-100">
                   <strong className="text-purple-950 font-serif block mb-1 text-sm">
-                    Pourquoi le PESTEL est-il l&apos;outil d&apos;analyse macro roi pour une OS 2 ?
+                    Pourquoi le PESTEL est-il l&apos;outil d&apos;analyse macro le plus adapté pour une OS 2 ?
                   </strong>
                   <p className="text-gray-700">
                     Contrairement aux organisations de niveau 1 (fédérations ou ligues) qui disposent d&apos;une autorité réglementaire et d&apos;un monopole délégué par l&apos;État, une organisation sportive de niveau 2 comme Sport Plus Conseil est une <strong>société commerciale privée exposée de plein fouet aux variables macro-économiques</strong>. Elle ne maîtrise ni les arrêtés préfectoraux de sécurité, ni l&apos;inflation des coûts de l&apos;énergie, ni les arbitrages de subventions publiques des collectivités. Le PESTEL est donc indispensable pour identifier les risques régaliens et les fenêtres sociétales favorables (parité, sport-santé).
@@ -415,7 +415,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 3.b
               </span>
               <h2 className="text-lg font-bold text-gray-900 font-serif">
-                3.b. Analyse du modèle d’affaires (Business Model)
+                3.b. Analyse du modèle d&apos;affaires (Business Model)
               </h2>
             </div>
             <span className="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1">
@@ -432,10 +432,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   § Arrivez-vous facilement à identifier les parties prenantes apporteuses de ressources ?
                 </h3>
                 <button
-                  onClick={() => onNavigateToDossierPage(13)}
+                  onClick={() => onNavigateToDossierPage(18)}
                   className="inline-flex items-center gap-1.5 text-xs text-blue-700 hover:text-blue-900 font-medium bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 transition-colors cursor-pointer"
                 >
-                  <span>Dossier Page 13 (Stakeholders)</span>
+                  <span>Dossier Page 18 (Parties prenantes)</span>
                   <ArrowRight size={12} />
                 </button>
               </div>
@@ -458,13 +458,13 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             <div className="border-l-4 border-teal-600 pl-4 py-1 space-y-4">
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <h3 className="font-bold text-gray-900 text-base">
-                  § Êtes-vous capable de définir le modèle d’affaires de votre organisation ?
+                  § Êtes-vous capable de définir le modèle d&apos;affaires de votre organisation ?
                 </h3>
                 <button
-                  onClick={() => onNavigateToDossierPage(12)}
+                  onClick={() => onNavigateToDossierPage(16)}
                   className="inline-flex items-center gap-1.5 text-xs text-teal-700 hover:text-teal-900 font-medium bg-teal-50 px-2.5 py-1 rounded-md border border-teal-200 transition-colors cursor-pointer"
                 >
-                  <span>Dossier Page 12 (BM RCOV)</span>
+                  <span>Dossier Page 16 (Modèle d&apos;affaires RCOV)</span>
                   <ArrowRight size={12} />
                 </button>
               </div>
@@ -473,11 +473,11 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <div className="bg-teal-50/40 p-4 rounded-lg border border-teal-100 space-y-2 text-xs sm:text-sm">
                 <strong className="text-teal-950 font-bold block flex items-center gap-1.5">
                   <BarChart3 size={15} className="text-teal-700" />
-                  • D’où viennent les flux de revenus financiers ?
+                  • D&apos;où viennent les flux de revenus financiers ?
                 </strong>
                 <ol className="list-decimal list-inside space-y-1 text-gray-700 pl-1 text-xs sm:text-sm">
-                  <li><strong>Hospitalités B2B &amp; Sponsoring privé (45-50 % des revenus) :</strong> Vente de loges VIP, relations publiques d&apos;entreprises, packages de visibilité pour grands comptes et PME régionales.</li>
-                  <li><strong>Billetterie grand public B2C (25-30 %) :</strong> Vente de places pour les tournois et matchs d&apos;élite, droits d&apos;inscription aux courses de masse (10 000 dossards marathon).</li>
+                  <li><strong>Hospitalités B2B &amp; Sponsoring privé (45-50 % des revenus) :</strong> Vente de loges VIP, relations publiques d&apos;entreprises, offres de visibilité pour grands comptes et PME régionales.</li>
+                  <li><strong>Billetterie grand public B2C (25-30 %) :</strong> Vente de places pour les tournois et matchs d&apos;élite, droits d&apos;inscription aux courses de masse (10 000 dossards du marathon).</li>
                   <li><strong>Marchés publics et subventions d&apos;animation territoriale (15-20 %) :</strong> Prestations de service et conventions d&apos;objectifs avec les métropoles et départements pour animer les arénas publiques.</li>
                   <li><strong>Droits délégués, régie d&apos;arénas &amp; prestations TV (5-10 %) :</strong> Commissions d&apos;exploitation et production exécutive de flux audiovisuels via <em>TV Sport Events</em>.</li>
                 </ol>
@@ -487,7 +487,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <div className="bg-teal-50/40 p-4 rounded-lg border border-teal-100 space-y-2 text-xs sm:text-sm">
                 <strong className="text-teal-950 font-bold block flex items-center gap-1.5">
                   <Users size={15} className="text-teal-700" />
-                  • Y-a-t-il d’autres ressources autres que financières apportées par les parties prenantes ?
+                  • Y a-t-il d&apos;autres ressources que financières apportées par les parties prenantes ?
                 </strong>
                 <p className="text-gray-700">
                   <strong>Oui, des ressources immatérielles, réputationnelles et humaines capitales :</strong>
@@ -516,10 +516,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <div className="bg-teal-50/40 p-4 rounded-lg border border-teal-100 space-y-2 text-xs sm:text-sm">
                 <strong className="text-teal-950 font-bold block flex items-center gap-1.5">
                   <Target size={15} className="text-teal-700" />
-                  • Comment ces ressources s’inscrivent dans le modèle d’affaires et le configurent ?
+                  • Comment ces ressources s&apos;inscrivent dans le modèle d&apos;affaires et le configurent ?
                 </strong>
                 <p className="text-gray-700">
-                  Selon le modèle <strong>RCOV (Demil &amp; Lecocq, 2010)</strong>, ces ressources non financières configurent directement le modèle d&apos;affaires en le rendant <strong>extrêmement agile et allégé en capital fixe (Asset-Light Model)</strong>. Une PME de 15 salariés permanents n&apos;aurait jamais la capacité financière de posséder en propre des arénas de 6 000 à 15 000 places ni de rémunérer 800 agents logistiques sur un week-end. En captant des ressources publiques et bénévoles, Sport Plus Conseil transforme ces contributions externes en leviers d&apos;efficacité opérationnelle, conservant une rentabilité nette protégée de l&apos;amortissement d&apos;infrastructures lourdes.
+                  Selon le modèle <strong>RCOV (Lecocq, Demil et Warnier, 2006)</strong>, ces ressources non financières configurent directement le modèle d&apos;affaires en le rendant <strong>extrêmement agile et allégé en capital fixe (Asset-Light Model)</strong>. Une PME de 15 salariés permanents n&apos;aurait jamais la capacité financière de posséder en propre des arénas de 6 000 à 15 000 places ni de rémunérer 800 agents logistiques sur un week-end. En captant des ressources publiques et bénévoles, Sport Plus Conseil transforme ces contributions externes en leviers d&apos;efficacité opérationnelle, conservant une rentabilité nette protégée de l&apos;amortissement d&apos;infrastructures lourdes.
                 </p>
               </div>
 
@@ -539,7 +539,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 3.c
               </span>
               <h2 className="text-lg font-bold text-gray-900 font-serif">
-                3.c. Les stratégies à l’œuvre
+                3.c. Les stratégies à l&apos;œuvre
               </h2>
             </div>
             <span className="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1">
@@ -553,26 +553,26 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             <div className="border-l-4 border-rose-600 pl-4 py-1 space-y-3">
               <div className="flex items-center justify-between flex-wrap gap-2">
                 <h3 className="font-bold text-gray-900 text-base">
-                  § Arrivez-vous à trouver des éléments pour caractériser les 3 types de stratégies à l’œuvre ?
+                  § Arrivez-vous à trouver des éléments pour caractériser les 3 types de stratégies à l&apos;œuvre ?
                 </h3>
                 <div className="flex items-center gap-1.5">
                   <button
-                    onClick={() => onNavigateToDossierPage(16)}
+                    onClick={() => onNavigateToDossierPage(22)}
                     className="text-xs text-rose-700 hover:text-rose-900 font-medium bg-rose-50 px-2 py-0.5 rounded border border-rose-200 transition-colors cursor-pointer"
                   >
-                    P.16 Sport
+                    P.22 Sport
                   </button>
                   <button
-                    onClick={() => onNavigateToDossierPage(17)}
+                    onClick={() => onNavigateToDossierPage(23)}
                     className="text-xs text-rose-700 hover:text-rose-900 font-medium bg-rose-50 px-2 py-0.5 rounded border border-rose-200 transition-colors cursor-pointer"
                   >
-                    P.17 B2B
+                    P.23 B2B
                   </button>
                   <button
-                    onClick={() => onNavigateToDossierPage(18)}
+                    onClick={() => onNavigateToDossierPage(24)}
                     className="text-xs text-rose-700 hover:text-rose-900 font-medium bg-rose-50 px-2 py-0.5 rounded border border-rose-200 transition-colors cursor-pointer"
                   >
-                    P.18 Territoire
+                    P.24 Territoire
                   </button>
                 </div>
               </div>
@@ -584,7 +584,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 </div>
                 <div className="bg-rose-50/50 p-3 rounded-lg border border-rose-100">
                   <strong className="text-rose-950 font-bold block mb-1 text-sm">2. Stratégie Commerciale</strong>
-                  Monétisation B2B premium : packages d&apos;hospitalités haut de gamme, loges VIP, club d&apos;affaires territorial, merchandising et régie commerciale exclusive.
+                  Monétisation B2B haut de gamme : offres d&apos;hospitalités, loges VIP, club d&apos;affaires territorial, merchandising et régie commerciale exclusive.
                 </div>
                 <div className="bg-rose-50/50 p-3 rounded-lg border border-rose-100">
                   <strong className="text-rose-950 font-bold block mb-1 text-sm">3. Stratégie Territoriale &amp; RSE</strong>
@@ -602,14 +602,14 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 <strong>Un lien de parenté organique et systémique :</strong>
               </p>
               <div className="bg-orange-50/40 p-3 rounded-lg border border-orange-200 text-xs text-orange-950 font-medium">
-                La stratégie sportive génère l&apos;attractivité et l&apos;émotion collective ➔ La stratégie commerciale transforme cette visibilité en flux de trésorerie B2B à haute marge ➔ La stratégie territoriale réinvestit cette rentabilité dans l&apos;écosystème local pour garantir le soutien politique et l&apos;accès aux infrastructures publiques. Chaque stratégie est la condition d&apos;existence des deux autres.
+                La stratégie sportive génère l&apos;attractivité et l&apos;émotion collective, puis la stratégie commerciale transforme cette visibilité en flux de trésorerie B2B à haute marge, puis la stratégie territoriale réinvestit cette rentabilité dans l&apos;écosystème local pour garantir le soutien politique et l&apos;accès aux infrastructures publiques. Chaque stratégie est la condition d&apos;existence des deux autres.
               </div>
             </div>
 
             {/* MENACES OU OPPORTUNITÉS */}
             <div className="border-l-4 border-amber-600 pl-4 py-1 space-y-2">
               <h3 className="font-bold text-gray-900 text-base">
-                • Correspondent-elles à des menaces ou des opportunités de l’environnement ?
+                • Correspondent-elles à des menaces ou des opportunités de l&apos;environnement ?
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
                 <div className="bg-emerald-50 p-3 rounded-lg border border-emerald-200">
@@ -624,7 +624,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   <strong className="text-amber-900 block mb-1">Menaces neutralisées :</strong>
                   <ul className="list-disc list-inside space-y-0.5 text-amber-950">
                     <li>Inflation brutale des coûts de sécurité et d&apos;énergie (absorbée par les marges VIP).</li>
-                    <li>Prédation par les multinationales du divertissement (contrée par l&apos;ancrage local).</li>
+                    <li>Concurrence agressive des multinationales du divertissement (contrée par l&apos;ancrage local).</li>
                     <li>Risque de contestation écologique (neutralisé par les actions RSE certifiées).</li>
                   </ul>
                 </div>
@@ -634,14 +634,14 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             {/* RENFORCEMENT DU MODÈLE D'AFFAIRES & COMPLÉMENTARITÉ */}
             <div className="border-l-4 border-blue-600 pl-4 py-1 space-y-3">
               <h3 className="font-bold text-gray-900 text-base">
-                § En quoi renforcent-elles le modèle d’affaires et en quoi sont-elles complémentaires ?
+                § En quoi renforcent-elles le modèle d&apos;affaires et en quoi sont-elles complémentaires ?
               </h3>
               <div className="space-y-2 text-xs sm:text-sm">
                 <p>
-                  <strong>Renforcement du modèle d&apos;affaires :</strong> Ces stratégies dé-risquent structurellement le modèle économique de l&apos;agence. En pré-vendant les loges B2B et en contractant des partenariats pluriannuels avec les collectivités avant le début de chaque événement, Sport Plus Conseil s&apos;assure de rentabiliser ses opérations indépendamment de la performance sportive des joueurs ou des conditions météorologiques du week-end.
+                  <strong>Renforcement du modèle d&apos;affaires :</strong> Ces stratégies dérisquent structurellement le modèle économique de l&apos;agence. En prévendant les loges B2B et en contractant des partenariats pluriannuels avec les collectivités avant le début de chaque événement, Sport Plus Conseil s&apos;assure de rentabiliser ses opérations indépendamment de la performance sportive des joueurs ou des conditions météorologiques du week-end.
                 </p>
                 <p>
-                  <strong>Complémentarité totale et symbiotique :</strong> Une stratégie sportive isolée produirait des pertes colossales sans la monétisation B2B ; une stratégie commerciale sans prestige sportif n&apos;attirerait aucun sponsor ; et une stratégie événementielle sans ancrage territorial et RSE verrait ses autorisations administratives révoquées par les pouvoirs publics.
+                  <strong>Complémentarité totale :</strong> Une stratégie sportive isolée produirait des pertes importantes sans la monétisation B2B ; une stratégie commerciale sans prestige sportif n&apos;attirerait aucun sponsor ; et une stratégie événementielle sans ancrage territorial et RSE verrait ses autorisations administratives révoquées par les pouvoirs publics.
                 </p>
               </div>
             </div>
@@ -664,10 +664,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               </h2>
             </div>
             <button
-              onClick={() => onNavigateToDossierPage(20)}
+              onClick={() => onNavigateToDossierPage(28)}
               className="inline-flex items-center gap-1.5 text-xs text-blue-700 hover:text-blue-900 font-medium bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 transition-colors cursor-pointer"
             >
-              <span>Dossier Page 20 (Mintzberg)</span>
+              <span>Dossier Page 28 (Prospective et Mintzberg)</span>
               <ArrowRight size={12} />
             </button>
           </div>
@@ -683,7 +683,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 Renforcer la détention directe d&apos;actifs sportifs pérennes (à l&apos;instar des Dragons de Rouen) pour lisser la saisonnalité des revenus événementiels.
               </div>
               <div className="bg-gray-50 p-3.5 rounded-lg border border-gray-200">
-                <strong className="text-gray-900 block mb-1">2. Fan Experience phygitale &amp; billetterie Web3</strong>
+                <strong className="text-gray-900 block mb-1">2. Expérience spectateur et billetterie numérique</strong>
                 Intégration d&apos;outils immersifs de réalité augmentée dans les arénas et sécurisation des billets contre la fraude.
               </div>
               <div className="bg-gray-50 p-3.5 rounded-lg border border-gray-200">
@@ -716,7 +716,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             onClick={onBackToDossier}
             className="bg-[#1c2d42] text-white px-3.5 py-1.5 rounded-md hover:bg-[#2e4768] transition-colors cursor-pointer print:hidden font-serif"
           >
-            Retourner au Dossier (21 pages)
+            Retourner au Dossier (30 pages)
           </button>
         </div>
       </div>

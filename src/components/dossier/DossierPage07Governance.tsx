@@ -41,7 +41,7 @@ export const DossierPage07Governance: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Pour absorber les pics d&apos;activité inhérents au calendrier sportif (accueil de 15 000 spectateurs à l&apos;Accor Arena, montage de la terre battue indoor au Kindarena ou sécurisation des 42,195 km du Seine-Marathon 76), Sport Plus Conseil fonctionne selon un modèle d&apos;entreprise étendue. Lors de chaque événement majeur, l&apos;équipe permanente pilote un écosystème de plusieurs centaines de prestataires spécialisés (régisseurs techniques, agents de sécurité agréés CNAPS, prestataires de restauration VIP) et de bénévoles locaux.
+          Pour absorber les pics d&apos;activité inhérents au calendrier sportif (accueil de 15 000 spectateurs à l&apos;Accor Arena, montage de la terre battue indoor au Kindarena ou sécurisation des 42,195 km du Seine-Marathon 76), Sport Plus Conseil fonctionne selon un modèle d&apos;entreprise étendue. Lors de chaque événement majeur, l&apos;équipe permanente pilote un écosystème de plusieurs centaines de prestataires spécialisés (régisseurs techniques, agents de sécurité agréés CNAPS (Conseil national des activités privées de sécurité), prestataires de restauration VIP) et de bénévoles locaux.
         </p>
 
         <p>

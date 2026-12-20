@@ -210,7 +210,7 @@
    • Alignement parfait avec les marges gauche (25 mm), droite (25 mm) et haute (25 mm)
    • Filet supérieur : placé à 3,2 cm du bord inférieur (32 mm)
    • Texte et folio centré : scellés à 2,5 cm du bord inférieur (25 mm)
-   • Rigoureusement immobile et identique au millimètre près sur l'ensemble des 20 pages */
+   • Rigoureusement immobile et identique au millimètre près sur l'ensemble des 30 pages */
 .page-footer {
   position: absolute !important;
   left: 25mm !important;
@@ -316,6 +316,22 @@
   margin-top: 6pt !important;
   margin-bottom: 3pt !important;
   text-indent: 0 !important;
+  text-align: left !important;
+}
+
+/* PAGE BIBLIOGRAPHIE : CORPS RÉDUIT POUR TENIR SUR UNE SEULE PAGE */
+.biblio-compact,
+.biblio-compact p,
+.biblio-compact span,
+.biblio-compact a,
+.biblio-compact div:not(.page-header):not(.page-footer) {
+  font-size: 8.2pt !important;
+  line-height: 1.12 !important;
+}
+
+.biblio-compact p {
+  text-indent: 0 !important;
+  margin-bottom: 2pt !important;
   text-align: left !important;
 }
 

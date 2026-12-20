@@ -29,7 +29,7 @@ export const DossierPage17CommercialStrategy: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          La stratégie commerciale de Sport Plus Conseil s&apos;appuie sur plusieurs sources de revenus complémentaires : la vente de billets au grand public, le sponsoring et la vente d&apos;espaces publicitaires. Pour la billetterie, l&apos;agence adapte ses prix (<em>yield management</em>) selon l&apos;heure des matchs et l&apos;affiche proposée, tout en gardant des places à petits prix pour remplir les tribunes.
+          La stratégie commerciale de Sport Plus Conseil s&apos;appuie sur plusieurs sources de revenus complémentaires : la vente de billets au grand public, le sponsoring et la vente d&apos;espaces publicitaires. Pour la billetterie, l&apos;agence adapte ses prix selon la demande (<em>yield management</em>), l&apos;heure des matchs et l&apos;affiche proposée, tout en gardant des places à petits prix pour remplir les tribunes.
         </p>
 
         <p>

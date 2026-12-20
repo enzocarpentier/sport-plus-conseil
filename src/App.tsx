@@ -113,7 +113,7 @@ export function App() {
 
   const handleNavigateToDossierPage = (pageNum: number) => {
     setActiveView('dossier')
-    window.location.hash = '#dossier'
+    window.history.replaceState(null, '', '#dossier')
     setTimeout(() => {
       handleScrollToPage(pageNum)
     }, 80)
@@ -163,7 +163,7 @@ export function App() {
 
     window.addEventListener('scroll', handleScroll, { passive: true })
     const initialPage = calculateVisiblePage()
-    setCurrentVisiblePage(initialPage)
+    window.requestAnimationFrame(() => setCurrentVisiblePage(initialPage))
 
     return () => {
       window.removeEventListener('scroll', handleScroll)
@@ -264,7 +264,7 @@ export function App() {
       {/* BARRE DE NAVIGATION ET D'ACTIONS FLOTTANTE EN HAUT */}
       <div className="no-print print:hidden fixed top-3 right-4 z-40 flex items-center gap-2 max-w-[calc(100vw-2rem)]">
         
-        {/* COMMUTATEUR DE VUE : DOSSIER (21 PAGES) VS FICHE TD 1 */}
+        {/* COMMUTATEUR DE VUE : DOSSIER (30 PAGES) VS FICHE TD 1 */}
         <div className="flex items-center bg-white/95 backdrop-blur-md p-1 rounded-lg border border-gray-300 shadow-md">
           <button
             onClick={() => handleSwitchView('dossier')}
@@ -273,12 +273,12 @@ export function App() {
                 ? 'bg-[#1c2d42] text-white shadow-xs font-semibold'
                 : 'text-gray-700 hover:text-gray-900 hover:bg-gray-100'
             }`}
-            title="Afficher le dossier académique complet au format A4 officiel (21 pages)"
+            title="Afficher le dossier académique complet au format A4 officiel (30 pages)"
           >
             <FileText size={13} />
             <span className="hidden sm:inline">Dossier Académique</span>
             <span className="sm:hidden">Dossier</span>
-            <span className="text-[10px] opacity-80">(21p)</span>
+            <span className="text-[10px] opacity-80">(30p)</span>
           </button>
           <button
             onClick={() => handleSwitchView('td1')}
@@ -295,7 +295,7 @@ export function App() {
           </button>
         </div>
 
-        {/* SÉLECTEUR RAPIDE DE NAVIGATION ENTRE LES 21 PAGES (ACTIF EN VUE DOSSIER) */}
+        {/* SÉLECTEUR RAPIDE DE NAVIGATION ENTRE LES 30 PAGES (ACTIF EN VUE DOSSIER) */}
         {activeView === 'dossier' && (
           <div className="relative hidden lg:block">
             <select

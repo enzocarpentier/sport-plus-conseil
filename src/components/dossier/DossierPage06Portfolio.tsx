@@ -45,7 +45,7 @@ export const DossierPage06Portfolio: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
-          Le troisième pilier est le tennis professionnel avec l&apos;Open Capfinances Rouen Métropole. Lancé en 2022 en catégorie WTA 125 et monté dès 2024 en WTA 250, ce tournoi dirigé par Charles Roche est le seul tournoi mondial sur terre battue en salle en France, servant de préparation pour Roland-Garros. Élu Meilleur Tournoi International Féminin Français 2025, il a accueilli de grandes joueuses (Sloane Stephens en 2024, Elina Svitolina en 2025). L&apos;agence réalise aussi des missions pour la Fédération Française de Handball (FFHB).
+          Le troisième pilier est le tennis professionnel avec l&apos;Open Capfinances Rouen Métropole. Lancé en 2022 en catégorie WTA 125 et monté dès 2024 en WTA 250, ce tournoi dirigé par Charles Roche est le seul tournoi WTA sur terre battue en salle en France, servant de préparation pour Roland-Garros. Élu Meilleur Tournoi International Féminin Français 2025, il a accueilli de grandes joueuses (Sloane Stephens en 2024, Elina Svitolina en 2025). L&apos;agence réalise aussi des missions pour la Fédération Française de Handball (FFHB).
         </p>
       </div>
 

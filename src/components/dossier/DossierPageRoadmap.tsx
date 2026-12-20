@@ -45,7 +45,7 @@ export const DossierPageRoadmap: React.FC<DossierPageProps> = ({
               <tr className="border-b border-gray-300">
                 <td className="p-1.5 border-r border-gray-300 font-semibold">Court terme (2026-2027)</td>
                 <td className="p-1.5 border-r border-gray-300">Valorisation CRM &amp; B2B</td>
-                <td className="p-1.5">Unifier les bases données coureurs/spectateurs et lancer des offres hospitalités multi-événements à l&apos;année.</td>
+                <td className="p-1.5">Unifier les bases de données coureurs et spectateurs et lancer des offres hospitalités multi-événements à l&apos;année.</td>
               </tr>
               <tr className="border-b border-gray-300">
                 <td className="p-1.5 border-r border-gray-300 font-semibold">Moyen terme (2027-2028)</td>

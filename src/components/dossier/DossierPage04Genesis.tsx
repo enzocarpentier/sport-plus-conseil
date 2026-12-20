@@ -29,7 +29,7 @@ export const DossierPage04Genesis: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Créée en 1996 par Pascal Biojout, Sport Plus Conseil est née avec l&apos;objectif d&apos;accompagner la professionnalisation du spectacle sportif en France en intervenant sur plusieurs métiers complémentaires : gestion de salles, régie commerciale, conseil aux fédérations, production TV et gestion de club. Sous le statut juridique d&apos;une Société par Actions Simplifiée (SAS), l&apos;agence représente parfaitement l&apos;organisation sportive de niveau 2 : elle ne produit pas la compétition sportive elle-même, mais organise toute la logistique, la vente et la médiatisation qui permettent de la rentabiliser.
+          Créée en 1996 par Pascal Biojout, Sport Plus Conseil est née avec l&apos;objectif d&apos;accompagner la professionnalisation du spectacle sportif en France en intervenant sur plusieurs métiers complémentaires : gestion de salles, régie commerciale, conseil aux fédérations, production TV et gestion de club. Sous le statut juridique de Société par Actions Simplifiée (SAS), l&apos;agence représente parfaitement l&apos;organisation sportive de niveau 2 : elle ne produit pas la compétition sportive elle-même, mais organise toute la logistique, la vente et la médiatisation qui permettent de la rentabiliser.
         </p>
 
         <p>

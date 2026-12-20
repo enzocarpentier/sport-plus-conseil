@@ -33,6 +33,10 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </p>
 
         <p>
+          Pour Michael Porter (2001), le modèle d&apos;affaires explique comment l&apos;entreprise crée et capte de la valeur pour gagner de l&apos;argent. Alexander Osterwalder (2010) le présente comme l&apos;architecture qui transforme les ressources en une offre, crée de la valeur pour le client et en capte une part pour l&apos;organisation.
+        </p>
+
+        <p>
           Comme le rappelle Aurélien François en cours, il ne faut pas confondre modèle économique et stratégie : le modèle économique décrit comment l&apos;entreprise fonctionne et gagne de l&apos;argent en interne, tandis que la stratégie regroupe les choix faits pour devancer ses concurrents. Le modèle économique est donc la mise en pratique concrète et financière des décisions prises par la direction de l&apos;agence.
         </p>
 

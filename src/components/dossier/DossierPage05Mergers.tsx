@@ -29,11 +29,11 @@ export const DossierPage05Mergers: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          L&apos;année 2015 marque un tournant majeur pour l&apos;agence avec son rapprochement avec GM Sports Consulting, société créée par Gaëtan Muller. Ancien basketteur professionnel et président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller devient président du groupe. Classé en tête du classement Choiseul Sport &amp; Business, il apporte à l&apos;agence un réseau de contacts très solide auprès des grandes entreprises et des instances sportives internationales.
+          L&apos;année 2015 marque un tournant majeur pour l&apos;agence, qui se rapproche de GM Sports Consulting, société créée par Gaëtan Muller. Ancien basketteur professionnel et président délégué du club d&apos;EuroLeague LDLC ASVEL, Gaëtan Muller devient président du groupe. Classé en tête du classement Choiseul Sport &amp; Business, il apporte à l&apos;agence un réseau de contacts très solide auprès des grandes entreprises et des instances sportives internationales.
         </p>
 
         <p>
-          Cette fusion a permis d&apos;associer le savoir-faire logistique de Pascal Biojout à une approche commerciale plus offensive, tournée vers les grands sponsors et l&apos;accueil VIP des entreprises. Cette direction à deux têtes a permis à Sport Plus Conseil de grandir de façon maîtrisée et de devenir un partenaire de confiance incontournable pour la Ligue Nationale de Basket et la Fédération Française de Basket-Ball, avec plusieurs contrats sur le long terme.
+          Cette fusion a permis d&apos;associer le savoir-faire logistique de Pascal Biojout à une approche commerciale plus offensive, tournée vers les grands sponsors et l&apos;accueil VIP des entreprises. Cette direction à deux têtes a permis à Sport Plus Conseil de grandir de façon maîtrisée et de devenir un partenaire de confiance solide pour la Ligue Nationale de Basket et la Fédération Française de Basket-Ball, avec plusieurs contrats sur le long terme.
         </p>
 
         <h2 className="academic-h1">

@@ -41,11 +41,11 @@ export const DossierPage09PestelEnvLeg: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Les lois qui encadrent les événements sportifs en France sont très strictes. Utiliser de grandes salles comme l&apos;Accor Arena ou le Kindarena oblige à respecter les règles des Établissements Recevant du Public (ERP) de 1ère catégorie : contrôles de sécurité en préfecture, sorties de secours, systèmes anti-incendie et accès pour les personnes à mobilité réduite. Avec le niveau élevé du plan Vigipirate, l&apos;agence doit aussi engager des agents de sécurité agréés CNAPS et installer des postes de secours avec le SAMU et la Croix-Rouge.
+          Les lois qui encadrent les événements sportifs en France sont très strictes. Utiliser de grandes salles comme l&apos;Accor Arena ou le Kindarena oblige à respecter les règles des Établissements Recevant du Public (ERP) de 1re catégorie : contrôles de sécurité en préfecture, sorties de secours, systèmes anti-incendie et accès pour les personnes à mobilité réduite. Avec le niveau élevé du plan Vigipirate, l&apos;agence doit aussi engager des agents de sécurité agréés CNAPS et installer des postes de secours avec le SAMU et la Croix-Rouge.
         </p>
 
         <p>
-          En plus de la loi française, l&apos;agence doit respecter les règles très précises des ligues internationales (NBA, WTA) : gestion des droits à l&apos;image des joueurs, protection des sponsors officiels contre les marques concurrentes non autorisées (<em>ambush marketing</em>) et qualité d&apos;éclairage pour la télévision. Enfin, la gestion des billets numériques et des listes d&apos;invités exige un respect strict du RGPD pour protéger les données personnelles.
+          En plus de la loi française, l&apos;agence doit respecter les règles très précises des ligues internationales (NBA, WTA) : gestion des droits à l&apos;image des joueurs, protection des sponsors officiels contre les marques concurrentes non autorisées (<em>ambush marketing</em>) et qualité d&apos;éclairage pour la télévision. Enfin, la gestion des billets numériques et des listes d&apos;invités exige un respect strict du Règlement général sur la protection des données (RGPD) pour protéger les données personnelles.
         </p>
       </div>
 

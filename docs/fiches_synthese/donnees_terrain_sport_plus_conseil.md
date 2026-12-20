@@ -1,4 +1,4 @@
-# 🏢 Données Terrain & Étude de Cas : Sport Plus Conseil & son Portefeuille Multisport
+# Données Terrain & Étude de Cas : Sport Plus Conseil & son Portefeuille Multisport
 
 *Synthèse stratégique globale sur l'agence d'événementiel et de marketing sportif (OS de niveau 2).*
 
@@ -19,7 +19,7 @@
 - **Historique des rapprochements stratégiques :**
   - **2015 :** Fusion avec GM Sports Consulting (Gaëtan Muller) étendant le réseau d'influence et l'offre commerciale.
   - **2019 :** Rapprochement avec TV Sport Events (Samir Boudjemaa) intégrant la production, la captation audiovisuelle et le *sportainment*.
-  - **2024–2025 :** Prise de participation puis rachat majoritaire du club phare **Rouen Hockey Élite 76 (les Dragons de Rouen)** par Gaëtan Muller et Charles Roche, renforçant l'ancrage territorial en Normandie.
+  - **2024-2025 :** Prise de participation puis rachat majoritaire du club phare **Rouen Hockey Élite 76 (les Dragons de Rouen)** par Gaëtan Muller et Charles Roche, renforçant l'ancrage territorial en Normandie.
 
 ### B. Portefeuille d'événements majeurs et diversifié
 1. **Basket-ball d'élite & international :**

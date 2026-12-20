@@ -25,7 +25,7 @@ export const DossierPage19RseStrategy: React.FC<DossierPageProps> = ({
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          4.7 Sport Féminin, Marketing Solidaire (CRM) et Légitimité Commerciale
+          4.7 Sport Féminin, Marketing Solidaire et Gestion de la Relation Client (CRM)
         </h2>
 
         <p>

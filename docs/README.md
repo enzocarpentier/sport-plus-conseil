@@ -26,6 +26,8 @@ docs/
 - `Syllabus Stratégie des OS - UE4 - S1 M1.pdf` : Programme du cours, objectifs et planning d'enseignement.
 - `Evaluation.pdf` : Règles du contrôle continu (75 % dossier écrit, 25 % oral) et critères de notation.
 - `consignes_dossier.md` : Fiche synthétique des exigences formelles (volume d'une vingtaine de pages, plan imposé).
+- `TD 1 - Point davancée du dossier.pdf` : Fiche officielle du TD 1 (points d'avancée).
+- `td1_points_avancee.md` : Reprise du TD 1 (questions et attendus).
 
 ### 2. 📖 `docs/cours/`
 - `Chapitre 1. Liste des tableaux et figures.pdf` : Introduction à la stratégie des organisations sportives.
@@ -33,6 +35,8 @@ docs/
 - `Chapitre 3. Liste des tableaux et figures.pdf` : Modèle d'affaires (Business Model) dans les OS.
 - `Chapitre 3 stratégie des OS modèle d'affaire.pdf` : Support complet du Chapitre 3 (Porter 2001, Osterwalder, VRIO, Freeman).
 - `Chapitre 4. Liste des tableaux et figures.pdf` : Choix stratégiques et orientations génériques.
+- `Qui sont les experts du sport business, 5ème édition, Sporsora.pdf` : Guide Sporsora 2025/2026 (version compressée).
+- `spc 1.m4a` et `spc 2.m4a` : Enregistrements audio du cours.
 
 ### 3. 🔬 `docs/articles/`
 - `Safari en pays stratégie (introduction), Mintzberg, H..pdf` : Texte d'Henry Mintzberg sur les écoles de pensée et la fable de l'éléphant.
@@ -58,4 +62,5 @@ docs/
 - `notions_et_theories.md` : Synthèse théorique (VRIO de Barney, parties prenantes de Freeman, Porter 2001, Mintzberg).
 - `notes_de_cours.md` : Prises de notes de cours et séminaires.
 - `bibliographie_et_references.md` : Normes de citation académique APA et références bibliographiques.
+- `synthese_cours_et_theories_francois.md` : Synthèse du cours et des théories mobilisées.
 - `lexique_et_mots_cles.md` : Définitions des notions clés du management du sport.

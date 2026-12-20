@@ -41,7 +41,7 @@ export const DossierPage08PestelSocTech: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          La technologie change aussi la façon d&apos;organiser les événements sportifs. Le développement du streaming (OTT) et des réseaux sociaux oblige les organisateurs à produire très vite des vidéos courtes et faciles à partager. Grâce à l&apos;intégration de TV Sport Events, Sport Plus Conseil possède un vrai avantage : elle filme et réalise ses propres images en direct, au niveau demandé par les chaînes françaises (beIN Sports, L&apos;Équipe) et par les circuits internationaux WTA et NBA.
+          La technologie change aussi la façon d&apos;organiser les événements sportifs. Le développement du streaming sur Internet (OTT) et des réseaux sociaux oblige les organisateurs à produire très vite des vidéos courtes et faciles à partager. Grâce à l&apos;intégration de TV Sport Events, Sport Plus Conseil possède un vrai avantage : elle filme et réalise ses propres images en direct, au niveau demandé par les chaînes françaises (beIN Sports, L&apos;Équipe) et par les circuits internationaux WTA et NBA.
         </p>
 
         <p>

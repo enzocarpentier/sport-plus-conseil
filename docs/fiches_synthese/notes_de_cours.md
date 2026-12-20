@@ -1,4 +1,4 @@
-# 📖 Notes de Cours & Extraits de Séances
+# Notes de Cours & Extraits de Séances
 
 *Collez ici vos prises de notes brutes, résumés de chapitres, retranscriptions de slides ou études de cas abordées en cours.*
 

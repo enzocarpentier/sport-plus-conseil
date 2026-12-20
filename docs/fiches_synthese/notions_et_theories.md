@@ -1,4 +1,4 @@
-# 🧠 Notions Théoriques & Concepts Clés — Chapitre 3 : Modèles d'Affaires dans les Organisations Sportives
+# Notions Théoriques & Concepts Clés : Chapitre 3 : Modèles d'Affaires dans les Organisations Sportives
 
 *Synthèse issue du cours dispensé par M. Aurélien FRANÇOIS (`Chapitre 3 stratégie des OS modèle d'affaire.pdf`).*
 
@@ -48,4 +48,4 @@
 - **Modèle PESTEL :** Macro-environnement politique, économique, socioculturel, technologique, écologique, légal.
 - **5 Forces de Porter :** Rivalité sectorielle, pouvoir des clients, pouvoir des fournisseurs, menace des nouveaux entrants, menace des produits de substitution.
 - **Matrice SWOT :** Diagnostic interne (Forces/Faiblesses) et externe (Opportunités/Menaces).
-- **Référence Mintzberg et al. (2009) :** Fable *« Les aveugles et les éléphants »* (*Safari en pays stratégie*) : nécessité d'avoir une vision globale et non parcellaire de la stratégie d'une organisation sportive.
+- **Référence Mintzberg et al. (2009) :** Fable *« Les aveugles et l'éléphant »* (*Safari en pays stratégie*) : nécessité d'avoir une vision globale et non parcellaire de la stratégie d'une organisation sportive.

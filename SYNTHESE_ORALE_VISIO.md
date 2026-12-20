@@ -37,10 +37,10 @@
 - **Concept clé : Organisation Sportive de Niveau 2 (OS 2)** (Aurélien François, 2026).
   - *Différence avec OS 1* : les OS 1 (CIO, FIFA, ligues, clubs) poursuivent l'intérêt général et la régulation sportive (le profit n'est qu'un moyen). L'OS 2 (Sport Plus Conseil) est une entreprise commerciale : son existence dépend de sa rentabilité financière et de son efficience sur le marché.
 - **Les 2 tournants stratégiques majeurs :**
-  - **2015** : Fusion avec **GM Sports Consulting** $\rightarrow$ arrivée de Gaëtan Muller, apport d'un capital relationnel de très haut niveau (EuroLeague, milieu corporate).
-  - **2019** : Intégration de **TV Sport Events** $\rightarrow$ internalisation de la production audiovisuelle multicaméras (beIN Sports, L'Équipe, NBA, WTA), fin de la dépendance aux sous-traitants vidéo.
+  - **2015** : Fusion avec **GM Sports Consulting** → arrivée de Gaëtan Muller, apport d'un capital relationnel de très haut niveau (EuroLeague, milieu corporate).
+  - **2019** : Intégration de **TV Sport Events** → internalisation de la production audiovisuelle multicaméras (beIN Sports, L'Équipe, NBA, WTA), fin de la dépendance aux sous-traitants vidéo.
 - **Passage de l'éphémère au pérenne (2024-2025) :**
-  - Rachat majoritaire du club des **Dragons de Rouen (RHE 76)** $\rightarrow$ permet à l'agence de dépasser l'événementiel ponctuel pour piloter une franchise sportive à l'année avec des flux de trésorerie continus.
+  - Rachat majoritaire du club des **Dragons de Rouen (RHE 76)** → permet à l'agence de dépasser l'événementiel ponctuel pour piloter une franchise sportive à l'année avec des flux de trésorerie continus.
 
 ---
 
@@ -89,7 +89,7 @@
   - **R**areté : OUI (très peu de PME cumulent arénas NBA + WTA + régie TV intégrée).
   - **I**nimitabilité : OUI (repose sur la dépendance de sentier / *path dependency* depuis 1996 et la complexité sociale du réseau, impossible à acheter sur étagère).
   - **O**rganisation : OUI (hiérarchie courte, agilité, décision partagée).
-  - **$\rightarrow$ Conclusion VRIO : Avantage concurrentiel soutenable et durable.**
+  - **Conclusion VRIO : avantage concurrentiel soutenable et durable.**
 
 ---
 
@@ -154,7 +154,7 @@
   2. *Stratégie commerciale* (monétisation des loges VIP B2B, désensibilisation aux subventions).
   3. *Stratégie territoriale & sociétale* (marketing urbain pour Rouen/Normandie, parité WTA, éco-responsabilité 0 plastique).
 * **Lien de parenté des stratégies :**
-  - Lien organique en cascade : la stratégie sportive crée l'attraction $\rightarrow$ la stratégie commerciale transforme l'attraction en argent $\rightarrow$ la stratégie territoriale pérennise l'ancrage local $\rightarrow$ la stratégie RSE légitime l'accès aux arénas et aux commandes publiques.
+  - Lien organique en cascade : la stratégie sportive crée l'attraction → la stratégie commerciale transforme l'attraction en argent → la stratégie territoriale pérennise l'ancrage local → la stratégie RSE légitime l'accès aux arénas et aux commandes publiques.
 * **Réponse aux menaces et opportunités :**
   - *Opportunités :* Engouement pour le sport féminin (WTA), besoin d'hospitalités B2B des entreprises régionales, statut de Rouen comme capitale du sport normand.
   - *Menaces :* Baisse des subventions publiques (riposte par les loges privées), inflation des coûts logistiques, concurrence agressive des géants mondiaux du divertissement.

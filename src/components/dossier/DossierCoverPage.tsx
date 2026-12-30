@@ -45,12 +45,12 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
       {/* Bas de page compact : Les 5 étudiants, encadrement et mention */}
       <div className="space-y-3 pt-3 border-t border-black text-[11pt] shrink-0 mt-auto">
         <div className="grid grid-cols-2 gap-6 items-start text-left">
-          {/* Auteurs du dossier formatés de manière compacte */}
+          {/* Auteurs du dossier */}
           <div>
-            <p className="font-bold text-[10pt] uppercase tracking-wider mb-1.5">
-              Dossier rédigé et présenté par :
+            <p className="font-bold text-[10pt] mb-1">
+              Rédigé par :
             </p>
-            <div className="text-[10.5pt] leading-snug space-y-0.5 font-medium">
+            <div className="text-[10.5pt] leading-snug space-y-0.5">
               <p>• Louis LIEURY &amp; Romain LAVICE</p>
               <p>• Kilian LECOMTE &amp; Clément USUBELLI</p>
               <p>• Enzo CARPENTIER</p>
@@ -59,21 +59,20 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
 
           {/* Enseignant référent */}
           <div className="text-right">
-            <p className="font-bold text-[10pt] uppercase tracking-wider mb-1.5">
-              À l’attention de :
+            <p className="font-bold text-[10pt] mb-1">
+              Enseignant :
             </p>
             <div className="text-[10.5pt] leading-snug">
-              <p className="font-semibold">M. Aurélien FRANÇOIS</p>
-              <p className="text-[9.5pt] text-gray-700">Maître de conférences en Management du Sport</p>
-              <p className="text-[9.5pt] text-gray-600 italic mt-1">Remise officielle : Dimanche 3 janvier 2027</p>
+              <p>M. Aurélien FRANÇOIS</p>
+              <p className="text-[10pt] text-gray-700">Remise : 3 janvier 2027</p>
             </div>
           </div>
         </div>
 
         {/* Ligne finale d'archivage sur une seule ligne */}
         <div className="flex justify-between items-center text-[9.5pt] text-gray-700 pt-2 border-t border-gray-300">
-          <span>Organisation étudiée : Sport Plus Conseil &amp; Open Capfinances</span>
-          <span className="italic">Année 2026-2027</span>
+          <span>Sport Plus Conseil &amp; Open Capfinances</span>
+          <span>2026-2027</span>
           <span>Mont-Saint-Aignan, Rouen</span>
         </div>
       </div>

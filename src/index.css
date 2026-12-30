@@ -327,7 +327,7 @@
 
 .bibliography p {
   text-indent: 0 !important;
-  margin-bottom: 3pt !important;
+  margin-bottom: 0 !important;
   text-align: left !important;
 }
 

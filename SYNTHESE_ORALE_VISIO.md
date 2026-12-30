@@ -1,6 +1,6 @@
-# Fiche de synthèse exécutive : visio Sport Plus Conseil
-> Document mémo pour l'oral  
-> *Synthèse des 24 pages du dossier académique.*
+# Fiche de synthèse exécutive : Sport Plus Conseil
+> Document mémo, sans usage noté : l'oral est supprimé depuis le 30 novembre 2026  
+> *Synthèse des 25 pages du dossier académique. L'évaluation repose sur la seule note de dossier (100 %), remise le 3 janvier 2027 sur UniversiTICE.*
 
 ---
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 2. LE PITCH EN 2 MINUTES (Pour ouvrir votre intervention en visio)
+## 2. LE PITCH EN 2 MINUTES (Résumé du positionnement)
 
 > *« Sport Plus Conseil est un cas d'école remarquable dans le management du sport français : c'est une **PME indépendante d'une quinzaine de salariés**, fondée en 1996 par Pascal Biojout et présidée par Gaëtan Muller, qui réussit à s'imposer face à des multinationales géantes du divertissement comme Live Nation ou IMG.*
 >
@@ -33,7 +33,7 @@
 
 ## 3. LES 5 GRANDS BLOCS DU DOSSIER (Faits + Théories académiques)
 
-### BLOC 1 : Genèse, Identité & Portefeuille d'Activités (Pages 4 à 7)
+### BLOC 1 : Genèse, Identité & Portefeuille d'Activités (Pages 4 à 6)
 - **Concept clé : Organisation Sportive de Niveau 2 (OS 2)** (Aurélien François, 2026).
   - *Différence avec OS 1* : les OS 1 (CIO, FIFA, ligues, clubs) poursuivent l'intérêt général et la régulation sportive (le profit n'est qu'un moyen). L'OS 2 (Sport Plus Conseil) est une entreprise commerciale : son existence dépend de sa rentabilité financière et de son efficience sur le marché.
 - **Les 2 tournants stratégiques majeurs :**
@@ -44,7 +44,7 @@
 
 ---
 
-### BLOC 2 : Diagnostic de l'Environnement (PESTEL & Grand SWOT) (Pages 8 à 13)
+### BLOC 2 : Diagnostic de l'Environnement (PESTEL & Grand SWOT) (Pages 7 à 12)
 
 #### A. Le PESTEL (Macro-environnement)
 1. **Politique** : Phase post-JO Paris 2024 marquée par le resserrement budgétaire de l'État et des collectivités. Obligation de conventions pluriannuelles et de justification de l'utilité publique.
@@ -68,7 +68,7 @@
 
 ---
 
-### BLOC 3 : Modèle d'Affaires & Ressources (RBV / VRIO) (Pages 14 à 17)
+### BLOC 3 : Modèle d'Affaires & Ressources (RBV / VRIO) (Pages 13 à 17)
 
 #### A. Business Model vs Stratégie
 - **Distinction théorique capitale** (Magretta 2002, Teece 2010, Lecocq/Demil/Warnier 2006 modèle RCOV) :
@@ -93,7 +93,7 @@
 
 ---
 
-### BLOC 4 : Les Stratégies Délibérées à l'Œuvre (Pages 18 à 21)
+### BLOC 4 : Les Stratégies Délibérées à l'Œuvre (Pages 18 à 22)
 1. **Stratégie sportive & technique** :
    - Capacité à monter des infrastructures d'élite éphémères (transformer le parquet du Kindarena en court de terre battue indoor homologué WTA en quelques jours).
    - Prise de contrôle des **Dragons de Rouen** (Ligue Magnus) : fertilisation croisée entre événementiel et club pro.
@@ -110,7 +110,7 @@
 
 ---
 
-### BLOC 5 : Prospective et vision d'ensemble de Mintzberg (Pages 22 et 23)
+### BLOC 5 : Prospective et vision d'ensemble de Mintzberg (Pages 23 et 24)
 - **Défis 2030** :
   - *Hybridation numérique* : immersion en coulisses, retransmission enrichie sur second écran.
   - *Décarbonation totale* : maîtrise des scopes 1, 2 et 3 sous peine d'éco-conditionnalité des financements publics.
@@ -163,7 +163,7 @@
 
 ---
 
-## 5. LES 4 QUESTIONS PIÈGES DU JURY (Et les répliques parfaites)
+## 5. LES 4 QUESTIONS PIÈGES DU JURY (Réponses de référence, sans oral)
 
 ### Question 1 : « Pourquoi l'agence reste-t-elle une PME d'une quinzaine de salariés au lieu de grossir comme ses concurrents ? »
 > **Réponse clé :** *« C'est un choix stratégique délibéré. Dans le modèle VRIO de Barney, l'Organisation (O) de Sport Plus Conseil repose sur des circuits de décision très courts. Face aux aléas du direct ou aux exigences de dernière minute de la NBA, une équipe resserrée et polyvalente réagit en quelques minutes, là où les filiales des grands groupes multinationaux s'enlisent dans des validations hiérarchiques lourdes. De plus, cela limite les coûts fixes structurels lors des saisons creuses. »*
@@ -179,7 +179,7 @@
 
 ---
 
-## 6. INDEX DES AUTEURS ACADÉMIQUES À CITER À L'ORAL
+## 6. INDEX DES AUTEURS ACADÉMIQUES CITÉS DANS LE DOSSIER
 
 | Auteur & Date | Ouvrage / Concept clé | Comment le placer dans la discussion |
 | :--- | :--- | :--- |
@@ -192,4 +192,4 @@
 | **Henry MINTZBERG (2009)** | *Safari en pays stratégie* (Fable de l'éléphant) | Pour conclure sur la vision d'ensemble indispensable du management sportif. |
 
 ---
-*Fiche prête à l'emploi. Bonne préparation pour la visio !*
+*Fiche de synthèse du dossier, sans usage oral depuis le 30 novembre 2026.*

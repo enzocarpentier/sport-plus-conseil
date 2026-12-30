@@ -18,26 +18,18 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 3 : Modèle d&apos;Affaires dans les OS 2</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 3 : Modèle d’Affaires et Positionnement</span>
       </div>
 
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.1 Définition Conceptuelle du Business Model et Distinction avec la Stratégie
+          3.1 Définition du Business Model et Distinction avec la Stratégie
         </h2>
 
         <p>
-          Pour David Teece (2010) et Joan Magretta (2002), le modèle économique (Business Model) explique « comment l&apos;entreprise crée, livre et vend de la valeur pour gagner de l&apos;argent ». Joan Magretta montre qu&apos;un bon modèle doit réussir deux tests simples : le <em>test du récit</em> (est-ce que l&apos;offre a du sens pour les clients ?) et le <em>test des chiffres</em> (est-ce que l&apos;activité est rentable durablement ?). En France, le modèle RCOV (Lecocq, Demil et Warnier, 2006) complète cette vision en reliant Ressources et compétences (R), Coordination et organisation (C), Offre (O) et Volume de revenus et coûts (V).
-        </p>
-
-        <p>
-          Pour Michael Porter (2001), le modèle d&apos;affaires explique comment l&apos;entreprise crée et capte de la valeur pour gagner de l&apos;argent. Alexander Osterwalder (2010) le présente comme l&apos;architecture qui transforme les ressources en une offre, crée de la valeur pour le client et en capte une part pour l&apos;organisation.
-        </p>
-
-        <p>
-          Comme le rappelle Aurélien François en cours, il ne faut pas confondre modèle économique et stratégie : le modèle économique décrit comment l&apos;entreprise fonctionne et gagne de l&apos;argent en interne, tandis que la stratégie regroupe les choix faits pour devancer ses concurrents. Le modèle économique est donc la mise en pratique concrète et financière des décisions prises par la direction de l&apos;agence.
+          Pour David Teece (2010) et Joan Magretta (2002), le modèle économique explique « comment l’entreprise crée, livre et vend de la valeur pour gagner de l’argent ». Magretta montre qu’un bon modèle doit réussir deux tests : le test du récit et le test des chiffres. Le modèle RCOV (Lecocq, Demil et Warnier, 2006) relie Ressources et compétences, Coordination, Offre et Volume de revenus et coûts. Porter (2001) et Osterwalder (2010) le définissent comme l’architecture qui crée et capte de la valeur. Pour Aurélien François (2026), il ne faut pas confondre modèle économique et stratégie : le premier décrit comment l’entreprise gagne de l’argent, la seconde regroupe les choix faits pour devancer ses concurrents.
         </p>
 
         <h2 className="academic-h1">
@@ -45,11 +37,19 @@ export const DossierPage12BusinessModel: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Dans le sport spectacle, il faut bien séparer les organisations de niveau 1 et de niveau 2. Les organisations de niveau 1 (fédérations internationales comme le CIO ou la FIFA, ligues et clubs) ont d&apos;abord une mission sportive et d&apos;intérêt général : leur priorité est l&apos;utilité sociale, l&apos;équité des compétitions et la promotion de leur sport, pas le profit à tout prix.
+          Les organisations de niveau 1 (CIO, FIFA, ligues, clubs) ont d’abord une mission sportive et d’intérêt général. Sport Plus Conseil, au contraire, est une OS 2 : une agence commerciale privée qui doit être rentable pour survivre. Elle investit son propre argent, prend le risque sur la billetterie et le sponsoring, et doit dégager assez de bénéfices pour payer ses salariés, rentabiliser TV Sport Events et couvrir les imprévus techniques de chaque événement.
+        </p>
+
+        <h2 className="academic-h1">
+          3.3 Où se Situe Sport Plus Conseil Face aux Autres Agences ?
+        </h2>
+
+        <p>
+          L’annuaire Sporsora (2025/2026) montre un marché français à deux étages. D’un côté, de grands groupes internationaux ou intégrés : Infront, « leader mondial du marketing sportif » (droits médias, hospitalité VIP, production TV, plus de 180 détenteurs de droits), Wasserman (28 pays), Auditoire (co-producteur des cérémonies des Jeux de Paris 2024), Hopscotch Sport ou On Location, filiale d’Endeavor spécialisée dans l’hospitalité premium. De l’autre, des agences indépendantes à taille humaine : Playground (55 personnes, métiers internalisés), KCO Event (créée en 2005, événements sportifs et solidaires) ou Sport Market (conseil en communication sport, sans détention de droits).
         </p>
 
         <p>
-          À l&apos;inverse, Sport Plus Conseil est une organisation sportive de niveau 2 (OS 2). En tant qu&apos;agence commerciale privée, elle doit absolument être rentable pour survivre. L&apos;agence investit son propre argent, prend le risque financier sur la billetterie et le sponsoring, et doit dégager assez de bénéfices pour payer ses salariés permanents, rentabiliser TV Sport Events et couvrir les imprévus techniques de chaque événement.
+          Sport Plus Conseil appartient à cette seconde famille, avec un modèle plus intégré que ses pairs. Sporsora le présente comme « un des premiers acteurs indépendants de l’organisation d’événements en France ». Sa taille reste celle d’une PME (10 à 19 salariés en 2024) et son rayon d’action surtout national. Mais, contrairement à Sport Market, elle organise elle-même ses événements, les commercialise, produit ses images et exploite un club professionnel. Face à Infront ou Auditoire, elle n’a ni la taille ni le réseau mondial : sa force est l’ancrage local et la maîtrise complète de l’événement.
         </p>
       </div>
 

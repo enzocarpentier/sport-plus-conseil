@@ -18,18 +18,18 @@ export const DossierPagePestelSynthesis: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 2 : Synthèse PESTEL &amp; Variables Pivots</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 2 : Synthèse PESTEL &amp; Variables Pivots</span>
       </div>
 
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          2.7 Hiérarchisation des Variables Macro-Environnementales (Matrice d&apos;Impact)
+          2.7 Hiérarchisation des Variables Macro-Environnementales (Matrice d’Impact)
         </h2>
 
         <p>
-          Au terme de l&apos;examen des six dimensions du modèle PESTEL, l&apos;exercice stratégique consiste à dépasser le simple inventaire descriptif pour hiérarchiser les facteurs selon deux critères : leur probabilité d&apos;évolution incertaine et l&apos;intensité de leur impact structurel sur la rentabilité de Sport Plus Conseil. Ce filtrage permet d&apos;isoler les variables pivots qui conditionnent directement la trajectoire de l&apos;agence à horizon 2030.
+          Au terme de l’examen des six dimensions du modèle PESTEL, l’exercice stratégique consiste à dépasser le simple inventaire descriptif pour hiérarchiser les facteurs selon deux critères : leur probabilité d’évolution incertaine et l’intensité de leur impact structurel sur la rentabilité de Sport Plus Conseil. Ce filtrage permet d’isoler les variables pivots qui conditionnent directement la trajectoire de l’agence à horizon 2030.
         </p>
 
         <div className="overflow-hidden border border-gray-400 my-2">
@@ -37,7 +37,7 @@ export const DossierPagePestelSynthesis: React.FC<DossierPageProps> = ({
             <thead>
               <tr className="bg-gray-100 border-b border-gray-400 text-left">
                 <th className="p-1.5 border-r border-gray-300 font-bold">Variable PESTEL</th>
-                <th className="p-1.5 border-r border-gray-300 font-bold">Impact sur SPC</th>
+                <th className="p-1.5 border-r border-gray-300 font-bold">Impact sur l’agence</th>
                 <th className="p-1.5 border-r border-gray-300 font-bold">Incertitude</th>
                 <th className="p-1.5 font-bold">Statut stratégique</th>
               </tr>
@@ -68,7 +68,7 @@ export const DossierPagePestelSynthesis: React.FC<DossierPageProps> = ({
                 <td className="p-1.5">Contrainte structurante</td>
               </tr>
               <tr>
-                <td className="p-1.5 border-r border-gray-300 font-semibold">Sécurité privée et loi Évin (L)</td>
+                <td className="p-1.5 border-r border-gray-300 font-semibold">Sécurité privée et règles ERP (L)</td>
                 <td className="p-1.5 border-r border-gray-300">Élevé</td>
                 <td className="p-1.5 border-r border-gray-300">Moyenne</td>
                 <td className="p-1.5">Risque réglementaire majeur</td>
@@ -82,7 +82,7 @@ export const DossierPagePestelSynthesis: React.FC<DossierPageProps> = ({
         </h2>
 
         <p>
-          Le croisement de ces variables révèle une asymétrie majeure : si les tendances socioculturelles (essor du running populaire, féminisation du spectacle sportif, digitalisation de la billetterie) créent un terreau de croissance durable, les facteurs politico-économiques constituent la principale source de vulnérabilité. La contraction des dotations publiques post-Paris 2024 combinée à la hausse des coûts énergétiques des arénas impose à Sport Plus Conseil de réduire progressivement sa dépendance aux subventions directes en augmentant la part des recettes marchandes B2B.
+          Le croisement de ces variables révèle une asymétrie majeure : si les tendances socioculturelles (essor du running populaire, féminisation du spectacle sportif, digitalisation de la billetterie) créent un terreau de croissance durable, les facteurs politico-économiques constituent la principale source de vulnérabilité. La possible contraction des dotations publiques après Paris 2024 combinée à la hausse des coûts énergétiques des arénas impose à Sport Plus Conseil de réduire progressivement sa dépendance aux subventions directes en augmentant la part des recettes marchandes B2B.
         </p>
       </div>
 

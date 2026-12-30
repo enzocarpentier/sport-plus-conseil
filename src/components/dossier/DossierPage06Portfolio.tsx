@@ -18,34 +18,34 @@ export const DossierPage06Portfolio: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 1 : Portefeuille Multisport d&apos;Événements</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 1 : Portefeuille, Gouvernance &amp; Bénévoles</span>
       </div>
 
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          1.5 Le Basket-Ball d&apos;Élite : Du Sommet Américain de la NBA aux Bastions Nationaux
+          1.5 Un Portefeuille Multisport Équilibré
         </h2>
 
         <p>
-          Sport Plus Conseil gère un portefeuille d&apos;événements varié, organisé autour de trois sports principaux. Le premier est le basket-ball de haut niveau, domaine dans lequel l&apos;agence possède une grande légitimité historique. Au niveau international, elle gère la logistique et l&apos;accueil des NBA Paris Games à l&apos;Accor Arena, un match officiel du championnat américain qui demande de respecter des règles très strictes : sécurité, parquet démontable, accueil des équipes et espaces VIP haut de gamme.
+          Le portefeuille couvre plusieurs sports, ce qui limite la dépendance à une seule discipline. En basket-ball, l’agence est opérateur des NBA Paris Games à l’Accor Arena, producteur du All Star Game de la Ligue Nationale de Basket depuis 2015 (après treize ans pour Nike), et organisatrice de la Leaders Cup, des finales LNB et de tournois FIBA 3x3 (site de l’agence). Le All Star Game a réuni 15 912 spectateurs en décembre 2025 (LNB, 2025). En tennis féminin, elle organise l’Open Capfinances Rouen Métropole, passé de WTA 125 en 2022 à WTA 250 en 2024 : 22 000 entrées, 12,6 millions de téléspectateurs dans 68 pays et 70 joueuses en 2025 (Rouen Tourisme, 2025). Le tournoi a été élu meilleur tournoi international féminin français 2025 (site du tournoi, décembre 2025). L’agence organise aussi l’Open BLS de Limoges, plus ancien tournoi WTA 125 du monde (site du tournoi, 2026).
         </p>
 
         <p>
-          En France, l&apos;agence organise le All Star Game de la Ligue Nationale de Basket, qui a réuni 15 912 spectateurs à l&apos;Accor Arena en 2025, à guichets fermés (LNB, 2025). Cet événement mêle match de gala, concours de dunks et animations musicales. Sport Plus Conseil gère aussi la Leaders Cup LNB (tournoi regroupant les 8 meilleures équipes de Betclic Élite) et des tournois de basket 3x3 FIBA, ce qui montre sa capacité à couvrir le basket sous toutes ses formes.
+          En course à pied, elle organise le Seine-Marathon 76, créé à l’initiative du Département de la Seine-Maritime, avec près de 17 000 participants en 2025 sur plusieurs formats, dont un relais entreprises (organisation, 2025 ; La Clé Publique, 2026). Depuis juin 2025, le groupe détient 76 % du club de hockey Rouen Hockey Élite 76 (Paris Normandie, 2025). L’agence travaille aussi pour la Fédération Française de Handball et organise le Trophée BNP Paribas de la Famille ou le Human Padel Open (site de l’agence).
         </p>
 
         <h2 className="academic-h1">
-          1.6 La Course à Pied Grand Public et le Tennis Féminin International
+          1.6 Gouvernance, Entreprise Étendue et Poids des Bénévoles
         </h2>
 
         <p>
-          Le deuxième pilier est la course à pied populaire avec l&apos;organisation du Seine-Marathon 76. Réunissant près de 17 000 participants sur cinq formats (marathon, semi-marathon, 10 km, 5 km et courses enfants ; organisation, 2025), cet événement co-organisé avec la Métropole de Rouen Normandie et le Département demande une organisation lourde : fermeture des routes, sécurité avec la préfecture, ravitaillements écologiques et gestion de plus de 700 bénévoles (organisation, 2025).
+          La gouvernance associe Gaëtan Muller, président, Pascal Biojout, fondateur et directeur général, et Samir Boudjemaa, directeur général chargé de l’audiovisuel (annuaire des entreprises, 2026 ; site de l’agence). L’équipe permanente s’organise en quatre pôles : production et logistique, commercial (sponsoring et hospitalités), communication et billetterie, audiovisuel (TV Sport Events).
         </p>
 
         <p>
-          Le troisième pilier est le tennis professionnel avec l&apos;Open Capfinances Rouen Métropole. Lancé en 2022 en catégorie WTA 125 et monté dès 2024 en WTA 250, ce tournoi dirigé par Charles Roche est le seul tournoi WTA sur terre battue en salle en France, servant de préparation pour Roland-Garros. Élu Meilleur Tournoi International Féminin Français 2025, il a accueilli de grandes joueuses (Sloane Stephens en 2024, Elina Svitolina en 2025). L&apos;agence réalise aussi des missions pour la Fédération Française de Handball (FFHB).
+          Pour absorber les pics d’activité, l’agence fonctionne en entreprise étendue : elle mobilise des prestataires (sécurité agréée CNAPS, régie technique, restauration, hôtels) et des collaborateurs ponctuels. Elle s’appuie surtout sur ses bénévoles : plus de 700 sur le Seine-Marathon 76 en 2025 et 93 sur l’Open de Rouen 2026 (organisation, 2025 ; Paris Normandie, 2026), avec les bénévoles du Comité et de la Ligue de Tennis de Normandie et les ramasseurs de balles (site du tournoi, 2026). Sans eux, l’agence ne pourrait pas tenir ces événements dans les mêmes conditions : leur travail non rémunéré est une ressource stratégique (voir 3.6 et 3.8).
         </p>
       </div>
 

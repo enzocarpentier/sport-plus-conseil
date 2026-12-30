@@ -1,7 +1,8 @@
 # 📋 TD N°1 — Points d'Avancée du Dossier de Stratégie des Organisations Sportives
 
 *Document officiel remis par Aurélien FRANÇOIS (Maître de conférences, UFR STAPS Rouen).*  
-*Source : `docs/consignes/TD 1 - Point davancée du dossier.pdf`*
+*Source : `docs/consignes/TD 1 - Point davancée du dossier.pdf`*  
+*TD du 4 décembre 2026 : point d'avancement sans note. L'oral est supprimé depuis le 30 novembre 2026 ; le dossier compte pour 100 % et se remet le 3 janvier 2027 sur UniversiTICE.*
 
 ---
 
@@ -23,7 +24,7 @@
 - **Multisport et multiactivité :**
   - Basket-ball (NBA Paris Games, All Star Game LNB à l'Accor Arena).
   - Tennis féminin international (Open Capfinances Rouen Métropole WTA 250).
-  - Course hors-stade grand public (Seine-Marathon 76, 10 000 participants).
+  - Course hors-stade grand public (Seine-Marathon 76, près de 17 000 participants, organisation, 2025).
   - Hockey sur glace professionnel (Actionnaire majoritaire du RHE 76 - Dragons de Rouen).
   - Régie commerciale et conseil B2B aux marques et collectivités.
   - Production audiovisuelle intégrée via la filiale *TV Sport Events*.

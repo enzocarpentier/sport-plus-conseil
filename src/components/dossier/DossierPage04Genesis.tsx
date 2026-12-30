@@ -18,34 +18,34 @@ export const DossierPage04Genesis: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 1 : Genèse &amp; Identité de la Structure</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 1 : Genèse, Statut &amp; Modèle PME</span>
       </div>
 
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          1.1 Genèse Historique et Statut Juridique d&apos;Organisation Sportive de Niveau 2
+          1.1 Genèse Historique, Statut Juridique et Chiffres Clés
         </h2>
 
         <p>
-          Créée en 1996 par Pascal Biojout, Sport Plus Conseil est née avec l&apos;objectif d&apos;accompagner la professionnalisation du spectacle sportif en France en intervenant sur plusieurs métiers complémentaires : gestion de salles, régie commerciale, conseil aux fédérations, production TV et gestion de club. Sous le statut juridique de Société par Actions Simplifiée (SAS), l&apos;agence représente parfaitement l&apos;organisation sportive de niveau 2 : elle ne produit pas la compétition sportive elle-même, mais organise toute la logistique, la vente et la médiatisation qui permettent de la rentabiliser.
+          Créée en 1996 par Pascal Biojout, Sport Plus Conseil et Organisation est une société par actions simplifiée (SAS, SIREN 403 544 281) immatriculée le 1er février 1996 (annuaire des entreprises, 2026). Son siège social se situe au 23 avenue de Poumeyrol à Caluire-et-Cuire, près de Lyon, avec un bureau à Paris, 64 rue Tiquetonne (mentions légales de l’agence ; Sporsora, 2025/2026). Précurseur du marketing sportif, le groupe a scénarisé près de 30 événements à l’Accor Arena de Paris Bercy et accompagné la professionnalisation du spectacle sportif en France (site de l’agence).
         </p>
 
         <p>
-          En près de trente ans, l&apos;entreprise a suivi l&apos;évolution du sport français, passant de simples animations à l&apos;organisation complète de grands événements. Sa culture d&apos;entreprise repose sur la passion du sport et un grand souci du détail sur le terrain. Pour ses dirigeants, chaque événement doit offrir à la fois de fortes émotions au public, un accueil de qualité pour les partenaires et une sécurité irréprochable.
+          Sous ce statut, Sport Plus Conseil est une organisation sportive de niveau 2 (OS 2). Elle ne produit pas la compétition elle-même : elle organise la logistique, la vente et la médiatisation qui permettent de la rentabiliser. Son activité couvre trois familles complémentaires : l’organisation d’événements, le conseil aux marques qui veulent communiquer par le sport et la gestion d’image de sportifs de haut niveau (site de l’agence).
         </p>
 
         <h2 className="academic-h1">
-          1.2 Modèle PME, Réactivité Terrain et Présence Régionale
+          1.2 Modèle PME, Équipe Permanente et Quatre Bureaux
         </h2>
 
         <p>
-          À la différence des grands groupes cotés en bourse, Sport Plus Conseil a choisi de rester une PME à taille humaine, avec une équipe stable de 10 à 19 salariés permanents (Pappers, 2022). Cette structure légère lui donne une grande rapidité d&apos;action : les décisions se prennent vite, sans lourdeur administrative, ce qui est précieux face aux imprévus du terrain ou aux demandes urgentes des ligues. En échange, chaque salarié doit être très polyvalent et savoir gérer aussi bien les dossiers commerciaux que la logistique le jour de l&apos;événement.
+          À la différence des grands groupes, Sport Plus Conseil est restée une PME à taille humaine. En 2024, l’entreprise compte 10 à 19 salariés et sa filiale TV Sport Events 6 à 9 (annuaire des entreprises, 2024). Sporsora (2025/2026) indique « près de 25 collaborateurs permanents » pour le groupe, qui organise « plus de 30 événements » par an. Cette structure légère donne une grande rapidité d’action : les décisions se prennent vite, sans lourdeur administrative. En échange, chaque salarié doit être polyvalent, du dossier commercial à la logistique du jour J.
         </p>
 
         <p>
-          Pour rester proche à la fois des grands décideurs et des territoires locaux, l&apos;agence dispose de quatre bureaux (site de l&apos;agence) : Paris (siège social, lien avec les fédérations et les chaînes TV), Lyon (pôle commercial en Auvergne-Rhône-Alpes), Limoges (ville historique du basket français) et Rouen (base normande pour l&apos;Open de tennis WTA et le Seine-Marathon). Cette implantation répartie lui permet de bien connaître les acteurs locaux tout en gardant un rayonnement national.
+          Pour rester proche des décideurs et des territoires, l’agence dispose de quatre implantations (site de l’agence) : Caluire-et-Cuire (siège), Paris (fédérations, ligues et chaînes TV), Limoges (basket et tennis féminin) et Rouen (Open de tennis WTA, Seine-Marathon 76, club de hockey). Son objectif affiché est de devenir « le groupe leader des agences indépendantes dans l’univers du marketing sportif en France ». Elle est membre de Sporsora, l’association professionnelle du secteur.
         </p>
       </div>
 

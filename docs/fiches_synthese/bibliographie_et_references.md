@@ -20,7 +20,7 @@
 - **MENDELOW, A. L. (1981).** « Environmental Scanning: The Impact of the Stakeholder Concept », *Proceedings of the Second International Conference on Information Systems*, p. 407-418.
 - **DETCHENIQUE, G., CEZAR, F. (2023).** « La remise en cause d'un business model dominant : le cas du football français », *Innovations*, vol. 71, p. 151-178.
 - **BARGET, Emmanuel, VAILLEAU, Dominique (2008).** *Le management du sport. Théories et pratiques*, Bruxelles, De Boeck.
-- **MORIN, Edgar (1990).** *Introduction à la pensée complexe*, Paris, Éditions du Seuil.
+- **MORIN, Edgar (1990).** *Introduction à la pensée complexe*, Paris, ESF éditeur, 158 p.
 
 ---
 

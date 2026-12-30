@@ -14,8 +14,10 @@
   4. Clément USUBELLI
   5. Enzo CARPENTIER
 - **Organisation choisie :** **Sport Plus Conseil** (Organisation Sportive de niveau 2 : organisateur d'événements, régie commerciale, agence conseil)
-- **Modalité d'évaluation du dossier écrit :** Note collective comptant pour **75 % de la note finale** du contrôle continu
-- **Date de remise du dossier :** 23 décembre 2026
+- **Modalité d'évaluation :** Note collective portant sur le **seul dossier écrit (100 %)** depuis le changement annoncé par mail par Aurélien François le 30 novembre 2026. L'oral prévu par le support Evaluation.pdf est supprimé.
+- **Date de remise du dossier :** dimanche 3 janvier 2027, 23 h 59, sur UniversiTICE.
+- **TD du 4 décembre 2026 :** simple point d'avancement, sans note.
+- **2e chance :** examen individuel sur table de 2 heures, semaine de rattrapage.
 
 ---
 

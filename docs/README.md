@@ -24,7 +24,7 @@ docs/
 
 ### 1. 📌 `docs/consignes/`
 - `Syllabus Stratégie des OS - UE4 - S1 M1.pdf` : Programme du cours, objectifs et planning d'enseignement.
-- `Evaluation.pdf` : Règles du contrôle continu (75 % dossier écrit, 25 % oral) et critères de notation.
+- `Evaluation.pdf` : Support d'origine du contrôle continu (75 % dossier écrit, 25 % oral). Depuis le mail d'Aurélien François du 30 novembre 2026, l'oral est supprimé : le dossier compte pour 100 % de la note, remise le 3 janvier 2027 sur UniversiTICE.
 - `consignes_dossier.md` : Fiche synthétique des exigences formelles (volume d'une vingtaine de pages, plan imposé).
 - `TD 1 - Point davancée du dossier.pdf` : Fiche officielle du TD 1 (points d'avancée).
 - `td1_points_avancee.md` : Reprise du TD 1 (questions et attendus).

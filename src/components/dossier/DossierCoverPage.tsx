@@ -24,31 +24,31 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
           UFR STAPS • Master Management du Sport
         </p>
         <p className="text-[10pt] text-gray-700 italic">
-          UE Stratégie des Organisations Sportives - Enseignant : M. Aurélien FRANÇOIS
+          UE Stratégie des Organisations Sportives - Enseignant : M. Aurélien FRANÇOIS
         </p>
         <div className="w-20 h-px bg-black mx-auto mt-2" />
       </div>
 
-      {/* Centre : Titre, nature et objet d'étude concret */}
+      {/* Centre : Titre, nature et objet d'étude concret */}
       <div className="text-center space-y-4 py-4 my-auto">
         <h1 className="text-[15.5pt] font-bold leading-snug uppercase max-w-xl mx-auto text-black">
-          Analyse Stratégique et Modèle d&apos;Affaires d&apos;une Organisation Sportive de Niveau 2 : Le Cas de Sport Plus Conseil et de l&apos;Open Capfinances (WTA 250)
+          Analyse Stratégique et Modèle d’Affaires d’une Organisation Sportive de Niveau 2 : Le Cas de Sport Plus Conseil et de l’Open Capfinances (WTA 250)
         </h1>
 
         <div className="w-12 h-px bg-black mx-auto" />
 
         <p className="text-[11pt] italic leading-relaxed max-w-lg mx-auto text-gray-800">
-          Étude empirique de l&apos;agence (culture, fusions, portefeuille), diagnostics PESTEL et SWOT, modélisation des ressources et compétences (VRIO), cartographie des parties prenantes (Freeman) et prospective stratégique.
+          Étude empirique de l’agence (culture, fusions, portefeuille), diagnostics PESTEL et SWOT, modélisation des ressources et compétences (VRIO), cartographie des parties prenantes (Freeman) et prospective stratégique.
         </p>
       </div>
 
-      {/* Bas de page compact : Les 5 étudiants, encadrement et mention */}
+      {/* Bas de page compact : Les 5 étudiants, encadrement et mention */}
       <div className="space-y-3 pt-3 border-t border-black text-[11pt] shrink-0 mt-auto">
         <div className="grid grid-cols-2 gap-6 items-start text-left">
           {/* Auteurs du dossier formatés de manière compacte */}
           <div>
             <p className="font-bold text-[10pt] uppercase tracking-wider mb-1.5">
-              Dossier rédigé et présenté par :
+              Dossier rédigé et présenté par :
             </p>
             <div className="text-[10.5pt] leading-snug space-y-0.5 font-medium">
               <p>• Louis LIEURY &amp; Romain LAVICE</p>
@@ -60,19 +60,19 @@ export const DossierCoverPage: React.FC<DossierCoverPageProps> = ({ id }) => {
           {/* Enseignant référent */}
           <div className="text-right">
             <p className="font-bold text-[10pt] uppercase tracking-wider mb-1.5">
-              À l&apos;attention de :
+              À l’attention de :
             </p>
             <div className="text-[10.5pt] leading-snug">
               <p className="font-semibold">M. Aurélien FRANÇOIS</p>
               <p className="text-[9.5pt] text-gray-700">Maître de conférences en Management du Sport</p>
-              <p className="text-[9.5pt] text-gray-600 italic mt-1">Remise officielle : Décembre 2026</p>
+              <p className="text-[9.5pt] text-gray-600 italic mt-1">Remise officielle : Dimanche 3 janvier 2027</p>
             </div>
           </div>
         </div>
 
         {/* Ligne finale d'archivage sur une seule ligne */}
         <div className="flex justify-between items-center text-[9.5pt] text-gray-700 pt-2 border-t border-gray-300">
-          <span>Organisation étudiée : Sport Plus Conseil &amp; Open Capfinances</span>
+          <span>Organisation étudiée : Sport Plus Conseil &amp; Open Capfinances</span>
           <span className="italic">Année 2026-2027</span>
           <span>Mont-Saint-Aignan, Rouen</span>
         </div>

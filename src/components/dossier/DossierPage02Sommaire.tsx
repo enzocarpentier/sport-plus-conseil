@@ -20,55 +20,58 @@ interface SommaireSection {
 
 const SOMMAIRE_SECTIONS: SommaireSection[] = [
   {
-    title: "Partie 1 : Présentation de l'Organisation Choisie",
+    title: "Partie 1 : Présentation de l’Organisation Choisie",
     page: 4,
     items: [
-      { label: '1.1 - 1.4 Genèse historique, culture PME et rapprochements clés', page: 4 },
-      { label: '1.5 - 1.6 Portefeuille multisport (NBA, All Star Game, WTA, Marathon)', page: 6 },
-      { label: '1.7 - 1.8 Gouvernance interne et entreprise étendue', page: 7 },
+      { label: '1.1 - 1.2 Genèse, statut juridique et modèle PME', page: 4 },
+      { label: '1.3 - 1.4 TV Sport Events (2019) et rachat des Dragons de Rouen', page: 5 },
+      { label: '1.5 - 1.6 Portefeuille multisport, gouvernance et bénévoles', page: 6 },
     ],
   },
   {
-    title: "Partie 2 : Analyse de l'Environnement (Macro et Micro)",
-    page: 8,
+    title: "Partie 2 : Analyse de l’Environnement (Macro et Micro)",
+    page: 7,
     items: [
-      { label: '2.1 - 2.6 Diagnostic PESTEL complet (6 dimensions macro)', page: 8 },
-      { label: '2.7 - 2.8 Synthèse PESTEL et hiérarchisation des variables pivots', page: 11 },
-      { label: '2.9 - 2.12 Diagnostic SWOT et matrice TOWS', page: 12 },
+      { label: '2.1 - 2.6 Diagnostic PESTEL complet (6 dimensions macro)', page: 7 },
+      { label: '2.7 - 2.8 Synthèse PESTEL et hiérarchisation des variables pivots', page: 10 },
+      { label: '2.9 - 2.12 SWOT (éléments de présentation) et matrice TOWS', page: 11 },
     ],
   },
   {
-    title: "Partie 3 : Analyse du Modèle d'Affaires (Business Model)",
-    page: 14,
+    title: "Partie 3 : Analyse du Modèle d’Affaires (Business Model)",
+    page: 13,
     items: [
-      { label: "3.1 - 3.2 Modèle d'affaires et spécificité des OS 2", page: 14 },
-      { label: '3.3 - 3.4 Parties prenantes (Freeman) et attentes', page: 15 },
-      { label: '3.5 - 3.8 Théorie des ressources (RBV) et modèle VRIO de Barney', page: 16 },
+      { label: '3.1 - 3.3 Modèle d’affaires et positionnement face aux agences', page: 13 },
+      { label: '3.4 Bilan et compte de résultat : ce que l’on peut savoir', page: 14 },
+      { label: '3.5 - 3.6 Parties prenantes (Freeman) et poids des bénévoles', page: 15 },
+      { label: '3.7 - 3.8 Théorie des ressources (RBV)', page: 16 },
+      { label: '3.9 - 3.10 Modèle VRIO de Barney', page: 17 },
     ],
   },
   {
-    title: "Partie 4 : Analyse des Stratégies à l'Œuvre",
+    title: "Partie 4 : Analyse des Stratégies à l’Œuvre",
     page: 18,
     items: [
       { label: '4.1 - 4.2 Stratégie sportive et rachat des Dragons de Rouen', page: 18 },
       { label: '4.3 - 4.4 Stratégie commerciale et hospitalités B2B', page: 19 },
       { label: '4.5 - 4.6 Stratégie territoriale', page: 20 },
-      { label: '4.7 - 4.8 Stratégie sociétale et RSE', page: 21 },
+      { label: '4.7 - 4.8 Stratégie sociétale, RSE et écologie', page: 21 },
+      { label: '4.9 Ce qui pousse l’agence à s’engager (moteurs)', page: 22 },
     ],
   },
   {
-    title: 'Partie 5 : Analyse Prospective (Valant Conclusion)',
-    page: 22,
+    title: 'Partie 5 : Analyse Prospective (Valant Conclusion)',
+    page: 23,
     items: [
-      { label: '5.1 - 5.2 Prospective stratégique et fable de Mintzberg', page: 22 },
-      { label: '5.3 - 5.4 Feuille de route 2026-2030 et conclusion générale', page: 23 },
+      { label: '5.1 - 5.2 Prospective stratégique et fable de Mintzberg', page: 23 },
+      { label: '5.3 - 5.4 Feuille de route 2026-2030 et conclusion générale', page: 24 },
     ],
   },
   {
-    title: 'Partie 6 : Sources et Bibliographie Académique Complète',
-    page: 24,
+    title: 'Partie 6 : Sources et Bibliographie Académique Complète',
+    page: 25,
     items: [
-      { label: '6.1 - 6.3 Ouvrages, supports de cours et rapports sectoriels', page: 24 },
+      { label: '6.1 - 6.3 Ouvrages, supports de cours, presse et sites', page: 25 },
     ],
   },
 ]
@@ -93,7 +96,7 @@ export const DossierPage02Sommaire: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-2 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
         <span className="italic whitespace-nowrap shrink-0">Sommaire Général</span>
       </div>
 

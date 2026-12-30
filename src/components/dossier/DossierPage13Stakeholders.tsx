@@ -18,34 +18,34 @@ export const DossierPage13Stakeholders: React.FC<DossierPageProps> = ({
     >
       {/* En-tête courant académique */}
       <div className="page-header pb-1 mb-3 flex items-center justify-between text-[10pt] text-gray-700 border-b border-gray-400 shrink-0 w-full overflow-hidden">
-        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
-        <span className="italic whitespace-nowrap shrink-0">Partie 3 : Cartographie des Parties Prenantes</span>
+        <span className="uppercase tracking-wide whitespace-nowrap shrink-0">Stratégie des OS : Cas Sport Plus Conseil</span>
+        <span className="italic whitespace-nowrap shrink-0">Partie 3 : Cartographie des Parties Prenantes</span>
       </div>
 
       {/* Corps du texte */}
       <div className="academic-body flex-1 flex flex-col justify-start">
         <h2 className="academic-h1">
-          3.3 Fondements Théoriques de Freeman (1984) et Parties Prenantes Primaires
+          3.5 Freeman (1984) et l’Ensemble des Acteurs du Modèle d’Affaires
         </h2>
 
         <p>
-          Selon la théorie de R. Edward Freeman (1984), la réussite et la durée de vie d&apos;une entreprise dépendent de sa capacité à répondre aux attentes de tous les acteurs qui l&apos;entourent (ses « parties prenantes »). Pour une agence événementielle comme Sport Plus Conseil, bien identifier et gérer ces différents acteurs est essentiel pour travailler sereinement sur le long terme avec des partenaires aux besoins très variés.
+          Selon R. Edward Freeman (1984), la réussite d’une entreprise dépend de sa capacité à répondre aux attentes de tous les acteurs qui l’entourent, ses « parties prenantes ». Pour une agence événementielle comme Sport Plus Conseil, ces acteurs sont d’abord des apporteurs de ressources : sans leur contribution, le modèle d’affaires ne tient pas.
         </p>
 
         <p>
-          On distingue d&apos;abord les parties prenantes primaires, qui apportent directement les ressources nécessaires à l&apos;agence : les ligues (NBA, LNB, WTA) accordent le droit d&apos;organiser les compétitions ; les collectivités (Métropole de Rouen, Région Normandie, Ville de Paris) apportent les subventions et les salles (Kindarena, Accor Arena) ; les sponsors privés (Capfinances, partenaires B2B) financent les budgets ; et le public (spectateurs et coureurs) paie les billets et les inscriptions.
+          Les parties prenantes primaires, liées par des contrats ou des échanges directs, sont : les ayants droit sportifs (NBA, LNB, WTA, FFHB, FIBA), qui accordent le droit d’organiser les compétitions ; les collectivités (Métropole Rouen Normandie, Département de la Seine-Maritime, Ville de Rouen, Région Normandie, Ville de Paris), qui apportent salles, subventions, domaines publics et autorisations ; les sponsors et partenaires (Capfinances, Matmut, BLS, fondation Engie, partenaires B2B), qui financent les budgets ; le public (spectateurs, coureurs, abonnés), qui paie billets et inscriptions ; les dirigeants et actionnaires ; les salariés permanents ; les diffuseurs et TV Sport Events ; les prestataires techniques (sécurité CNAPS, régie, terre battue, restauration, hôtels).
         </p>
 
         <h2 className="academic-h1">
-          3.4 Parties Prenantes Secondaires et Équilibre entre les Attentes
+          3.6 Les Bénévoles, Acteurs Vitaux, et l’Équilibre entre les Attentes
         </h2>
 
         <p>
-          Les parties prenantes secondaires n&apos;ont pas de contrat commercial direct, mais apportent une aide indispensable. Le meilleur exemple est celui des bénévoles : sans les plus de 700 bénévoles du Seine-Marathon 76 (organisation, 2025) ni les 93 bénévoles de l&apos;Open de tennis (Paris-Normandie, 2026), l&apos;agence ne pourrait pas équilibrer ses budgets. On y trouve aussi les services publics (préfectures, police, SAMU) et les mairies qui prêtent les routes et les stades. Ce soutien permet à une petite équipe d&apos;une quinzaine de salariés d&apos;organiser de grands événements sans avoir à acheter ses propres salles.
+          Les bénévoles occupent à part entière cette place d’apporteurs de ressources. Sans eux, l’agence ne pourrait probablement pas organiser ces événements et son modèle économique serait remis en cause : ils sont plus de 700 sur le Seine-Marathon 76 en 2025 et 93 sur l’Open de Rouen 2026 (organisation, 2025 ; Paris Normandie, 2026), avec les bénévoles du Comité et de la Ligue de Tennis de Normandie et les ramasseurs de balles (site du tournoi, 2026). Ce sont eux qui sécurisent les parcours, ravitaillent les coureurs, accueillent les joueuses et les invités. Leur travail n’est pas compté dans les comptes (voir 3.4) : c’est pourtant une prestation gratuite considérable, que l’agence fidélise d’une édition à l’autre.
         </p>
 
         <p>
-          Le rôle des dirigeants est alors de concilier des demandes opposées : les élus veulent des prix accessibles et des retombées pour tous, tandis que les sponsors veulent des espaces VIP haut de gamme pour leurs invités. Sport Plus Conseil règle ce problème en proposant des tarifs bien séparés : des places abordables pour les familles et les jeunes, et des loges privées très rentables pour les entreprises.
+          Les parties prenantes secondaires n’ont pas de contrat direct mais apportent une aide indispensable : préfecture, police, SAMU, CNAPS, médias, associations partenaires (Fête le Mur, Entente Tennis Plateau Est, FC Sapins), riverains et fédérations. Le rôle des dirigeants est de concilier des demandes opposées : élus et coureurs veulent des prix accessibles, sponsors et entreprises des espaces VIP haut de gamme. L’agence répond par des tarifs séparés : places abordables pour les familles et loges privées très rentables pour les entreprises.
         </p>
       </div>
 

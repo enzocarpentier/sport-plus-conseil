@@ -77,7 +77,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             className="flex items-center gap-2 bg-white text-[#1c2d42] hover:bg-blue-50 font-semibold px-4 py-2 rounded-lg shadow-sm transition-all cursor-pointer text-xs"
           >
             <FileText size={14} />
-            <span>Consulter le Dossier complet (24 pages A4)</span>
+            <span>Consulter le Dossier complet (25 pages A4)</span>
           </button>
         </div>
       </div>
@@ -169,16 +169,16 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
 
           <div className="p-6 text-sm text-gray-700 space-y-4 leading-relaxed">
             <p>
-              Ce temps inaugural permet de caler le calendrier de restitution, de confirmer l&apos;ordre de passage et de valider les modalités techniques d&apos;évaluation en visioconférence.
+              Ce temps inaugural sert à caler le calendrier de restitution et à valider les attendus du dossier. Depuis le 30 novembre 2026, l&apos;oral est supprimé : la note repose sur le seul dossier (100 %).
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
               <div className="bg-blue-50/60 p-4 rounded-lg border border-blue-100">
                 <span className="text-xs font-bold text-blue-900 uppercase tracking-wider block mb-1">Cadre formel</span>
-                <p className="text-xs text-blue-950 font-medium">Soutenance formative collective STAPS Management du Sport sous l&apos;égide d&apos;Aurélien François.</p>
+                <p className="text-xs text-blue-950 font-medium">Dossier de groupe STAPS Management du Sport évalué par Aurélien François, remise le 3 janvier 2027 sur UniversiTICE.</p>
               </div>
               <div className="bg-blue-50/60 p-4 rounded-lg border border-blue-100">
-                <span className="text-xs font-bold text-blue-900 uppercase tracking-wider block mb-1">Répartition orale</span>
-                <p className="text-xs text-blue-950 font-medium">Distribution équitable du temps de parole sur les 3 grands attendus : Environnement, Modèle d&apos;affaires, Stratégies.</p>
+                <span className="text-xs font-bold text-blue-900 uppercase tracking-wider block mb-1">Note de dossier</span>
+                <p className="text-xs text-blue-950 font-medium">Note collective de 100 % sur le dossier : Environnement, Modèle d&apos;affaires, Stratégies, Prospective et Sources.</p>
               </div>
               <div className="bg-blue-50/60 p-4 rounded-lg border border-blue-100">
                 <span className="text-xs font-bold text-blue-900 uppercase tracking-wider block mb-1">Support de référence</span>
@@ -253,7 +253,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <ul className="list-disc list-inside space-y-1 text-gray-600 pl-2 text-xs sm:text-sm">
                 <li>Les données d&apos;audience et de fréquentation ont été vérifiées auprès de la presse économique et sportive spécialisée (<em>L&apos;Équipe, Sport Stratégies, SportBusiness.Club</em>).</li>
                 <li>Les métriques d&apos;affluence sont réelles et étayées : <strong>plus de 700 bénévoles et près de 17 000 participants</strong> sur le Seine-Marathon 76 (organisation, 2025) ; <strong>15 912 spectateurs</strong> à l&apos;Accor Arena pour le All Star Game LNB (LNB, 2025) ; <strong>22 000 entrées</strong> au Kindarena pour l&apos;édition 2025 du WTA 250 (Métropole Rouen Normandie, 2025).</li>
-                <li>Aucune spéculation gratuite : distinction stricte entre bilans comptables consolidés et estimations de flux indirects.</li>
+                <li>Aucune spéculation gratuite : les comptes n’étant pas publics, le dossier distingue les données sourcées des limites et n’avance aucun chiffre financier non vérifié (voir page 14).</li>
               </ul>
             </div>
 
@@ -267,7 +267,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   onClick={() => onNavigateToDossierPage(5)}
                   className="inline-flex items-center gap-1.5 text-xs text-emerald-700 hover:text-emerald-900 font-medium bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200 transition-colors cursor-pointer"
                 >
-                  <span>Dossier Page 5 (Alliances)</span>
+                  <span>Dossier Page 5 (TV Sport Events et rachat RHE)</span>
                   <ArrowRight size={12} />
                 </button>
               </div>
@@ -303,7 +303,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   § En quoi s&apos;illustre la Professionnalisation ?
                 </span>
                 <p className="text-xs text-gray-700 leading-relaxed">
-                  Sport Plus Conseil a opéré une rupture managériale historique : passée d&apos;une agence artisanale d&apos;ingénierie sportive fondée en 1996 par Pascal Biojout à une <strong>entreprise de divertissement sportif structurée</strong> sous la présidence de Gaëtan Muller. Cette professionnalisation s&apos;exprime par l&apos;alignement sur les cahiers des charges les plus exigeants (NBA et WTA), la mise en place d&apos;une gestion de la relation client (CRM) prédictive, la digitalisation complète des parcours d&apos;hospitalités B2B, et une politique de responsabilité sociétale des entreprises (RSE) certifiée.
+                  Sport Plus Conseil a opéré une rupture managériale historique : passée d&apos;une agence artisanale d&apos;ingénierie sportive fondée en 1996 par Pascal Biojout à une <strong>entreprise de divertissement sportif structurée</strong> sous la présidence de Gaëtan Muller. Cette professionnalisation s&apos;exprime par l&apos;alignement sur les cahiers des charges les plus exigeants (NBA et WTA), la digitalisation des parcours d&apos;hospitalités B2B, et une politique de responsabilité sociétale des entreprises (RSE) concrète, portée par les tournois et le club (voir pages 21 et 22).
                 </p>
               </div>
             </div>
@@ -340,22 +340,22 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                 </h3>
                 <div className="flex items-center gap-1.5">
                   <button
-                    onClick={() => onNavigateToDossierPage(8)}
+                    onClick={() => onNavigateToDossierPage(7)}
                     className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
                   >
-                    P.8-11 PESTEL
+                    P.7-10 PESTEL
+                  </button>
+                  <button
+                    onClick={() => onNavigateToDossierPage(11)}
+                    className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
+                  >
+                    P.11 SWOT (1/2)
                   </button>
                   <button
                     onClick={() => onNavigateToDossierPage(12)}
                     className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
                   >
-                    P.12 SWOT (1/2)
-                  </button>
-                  <button
-                    onClick={() => onNavigateToDossierPage(13)}
-                    className="text-xs text-amber-700 hover:text-amber-900 font-medium bg-amber-50 px-2 py-0.5 rounded border border-amber-200 transition-colors cursor-pointer"
-                  >
-                    P.13 SWOT (2/2) &amp; TOWS
+                    P.12 SWOT (2/2) &amp; TOWS
                   </button>
                 </div>
               </div>
@@ -365,11 +365,11 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1 text-xs">
                 <div className="bg-amber-50/50 p-3 rounded-lg border border-amber-100">
                   <strong className="text-amber-900 block mb-1">1. Matrice PESTEL Approfondie (Macro)</strong>
-                  Étude exhaustive des 6 dimensions macro-environnementales : Politique, Économique, Sociale, Technologique, Écologique et Légale (Pages 8 à 11 du dossier).
+                  Étude exhaustive des 6 dimensions macro-environnementales : Politique, Économique, Sociale, Technologique, Écologique et Légale (Pages 7 à 10 du dossier).
                 </div>
                 <div className="bg-amber-50/50 p-3 rounded-lg border border-amber-100">
                   <strong className="text-amber-900 block mb-1">2. Diagnostic SWOT Étendu &amp; Matrice TOWS (Micro/Méso)</strong>
-                  Confrontation rigoureuse des Forces / Faiblesses internes face aux Opportunités / Menaces externes, débouchant sur 4 axes stratégiques croisés (Pages 12 et 13).
+                  Confrontation rigoureuse des Forces / Faiblesses internes face aux Opportunités / Menaces externes, débouchant sur 4 axes stratégiques croisés (Pages 11 et 12).
                 </div>
               </div>
             </div>
@@ -461,10 +461,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   § Êtes-vous capable de définir le modèle d&apos;affaires de votre organisation ?
                 </h3>
                 <button
-                  onClick={() => onNavigateToDossierPage(14)}
+                  onClick={() => onNavigateToDossierPage(13)}
                   className="inline-flex items-center gap-1.5 text-xs text-teal-700 hover:text-teal-900 font-medium bg-teal-50 px-2.5 py-1 rounded-md border border-teal-200 transition-colors cursor-pointer"
                 >
-                  <span>Dossier Page 14 (Modèle d&apos;affaires)</span>
+                  <span>Dossier Page 13 (Modèle d&apos;affaires)</span>
                   <ArrowRight size={12} />
                 </button>
               </div>
@@ -519,7 +519,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   • Comment ces ressources s&apos;inscrivent dans le modèle d&apos;affaires et le configurent ?
                 </strong>
                 <p className="text-gray-700">
-                  Selon le modèle <strong>RCOV (Ressources et compétences, Coordination et organisation, Offre, Volume de revenus et coûts ; Lecocq, Demil et Warnier, 2006)</strong>, ces ressources non financières configurent directement le modèle d&apos;affaires en le rendant <strong>très agile et léger en capital fixe (modèle allégé en actifs)</strong>. Une PME d&apos;une quinzaine de salariés permanents n&apos;aurait jamais la capacité financière de posséder en propre des arénas de plusieurs milliers de places ni de rémunérer des centaines d&apos;agents logistiques sur un week-end. En captant des ressources publiques et bénévoles, Sport Plus Conseil transforme ces contributions externes en leviers d&apos;efficacité opérationnelle, conservant une rentabilité nette protégée de l&apos;amortissement d&apos;infrastructures lourdes.
+                  Selon le modèle <strong>RCOV (Ressources et compétences, Coordination et organisation, Offre, Volume de revenus et coûts ; Lecocq, Demil et Warnier, 2006)</strong>, ces ressources non financières configurent directement le modèle d&apos;affaires en le rendant <strong>très agile et léger en capital fixe (modèle allégé en actifs)</strong>. Une PME de 10 à 19 salariés (annuaire des entreprises, 2024) n&apos;aurait jamais la capacité financière de posséder en propre des arénas de plusieurs milliers de places ni de rémunérer des centaines d&apos;agents logistiques sur un week-end. En captant des ressources publiques et bénévoles, Sport Plus Conseil transforme ces contributions externes en leviers d&apos;efficacité opérationnelle, conservant une rentabilité nette protégée de l&apos;amortissement d&apos;infrastructures lourdes.
                 </p>
               </div>
 
@@ -625,7 +625,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
                   <ul className="list-disc list-inside space-y-0.5 text-amber-950">
                     <li>Inflation brutale des coûts de sécurité et d&apos;énergie (absorbée par les marges VIP).</li>
                     <li>Concurrence agressive des multinationales du divertissement (contrée par l&apos;ancrage local).</li>
-                    <li>Risque de contestation écologique (neutralisé par les actions RSE certifiées).</li>
+                    <li>Risque de contestation écologique (limité par les actions RSE concrètes des tournois et du club, pages 21 et 22).</li>
                   </ul>
                 </div>
               </div>
@@ -664,10 +664,10 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
               </h2>
             </div>
             <button
-              onClick={() => onNavigateToDossierPage(22)}
+              onClick={() => onNavigateToDossierPage(23)}
               className="inline-flex items-center gap-1.5 text-xs text-blue-700 hover:text-blue-900 font-medium bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200 transition-colors cursor-pointer"
             >
-              <span>Dossier Page 22 (Prospective et Mintzberg)</span>
+              <span>Dossier Page 23 (Prospective et Mintzberg)</span>
               <ArrowRight size={12} />
             </button>
           </div>
@@ -716,7 +716,7 @@ export const Td1EvaluationPage: React.FC<Td1EvaluationPageProps> = ({
             onClick={onBackToDossier}
             className="bg-[#1c2d42] text-white px-3.5 py-1.5 rounded-md hover:bg-[#2e4768] transition-colors cursor-pointer print:hidden font-serif"
           >
-            Retourner au Dossier (24 pages)
+            Retourner au Dossier (25 pages)
           </button>
         </div>
       </div>

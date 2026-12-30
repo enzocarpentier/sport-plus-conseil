@@ -9,7 +9,7 @@
 - **Enseignant référent :** Aurélien FRANÇOIS (Maître de conférences en Management du Sport, CETAPS / UFR STAPS, Université de Rouen Normandie).
 - **Matière :** Stratégie des Organisations Sportives (UE4 : Code Apogée KMG1A4M1, M1 Management du Sport).
 - **Format du dossier écrit :**
-  - **Pondération :** 75 % de la note finale du contrôle continu (note collective de groupe).
+  - **Pondération :** 100 % de la note finale (note collective de groupe sur le seul dossier) depuis le 30 novembre 2026 ; l'oral initialement prévu est supprimé. Remise le 3 janvier 2027 sur UniversiTICE.
   - **Volume :** Une vingtaine de pages (**+/- 25 %**, soit 15 à 25 pages).
   - **Mise en page imposée :** Times New Roman 12 pt (TNR 12), interligne 1,5, marges classiques (2,5 cm).
   - **Structure obligatoire :**

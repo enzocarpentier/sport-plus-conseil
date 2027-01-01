@@ -1,0 +1,90 @@
+name: Revue automatique
+on: [push, pull_request]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: revue-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  revue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Analyser
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          cat > "$RUNNER_TEMP/r.mjs" <<'REVUE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import { spawnSync } from 'node:child_process';
+          const P = [], N = [];
+          const skip = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.astro', 'coverage', 'vendor', '.vercel', 'out']);
+          const add = (g, m) => P.push({ g, m });
+          const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => {
+            if (skip.has(e.name)) return [];
+            const p = path.join(d, e.name);
+            return e.isDirectory() ? walk(p) : [p];
+          });
+          const extTxt = new Set(['.js', '.mjs', '.cjs', '.ts', '.tsx', '.jsx', '.json', '.html', '.css', '.md', '.yml', '.yaml', '.astro', '.swift', '.py', '.sh']);
+          for (const f of walk('.')) {
+            const ext = path.extname(f).toLowerCase();
+            if (!extTxt.has(ext)) continue;
+            let st; try { st = fs.statSync(f); } catch { continue; }
+            if (st.size > 2e6 || !st.size) continue;
+            let s; try { s = fs.readFileSync(f, 'utf8'); } catch { continue; }
+            if (/^(<{7}|>{7}|={7})( |$)/m.test(s)) add('moyen', 'Conflit non résolu dans `' + f + '`');
+            if (ext === '.json' && !/tsconfig.*\.json$/.test(path.basename(f)) && !f.endsWith('.jsonc')) {
+              try { JSON.parse(s.replace(/^\uFEFF/, '')); } catch (e) { add('moyen', 'JSON invalide : `' + f + '`'); }
+            }
+          }
+          let diff = '';
+          try {
+            const args = process.env.GITHUB_EVENT_NAME === 'pull_request' && process.env.GITHUB_BASE_REF
+              ? ['diff', '--unified=0', 'origin/' + process.env.GITHUB_BASE_REF + '...HEAD']
+              : ['show', '--format=', '--unified=0', 'HEAD'];
+            diff = spawnSync('git', args, { encoding: 'utf8', maxBuffer: 5e7 }).stdout || '';
+          } catch {}
+          const motifs = [[/AKIA[0-9A-Z]{16}/, 'clé AWS'], [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, 'clé privée'], [/\bgh[pousr]_[A-Za-z0-9]{36,}/, 'jeton GitHub'], [/\bsk-[A-Za-z0-9_-]{24,}/, 'clé secrète'], [/xox[baprs]-[A-Za-z0-9-]{10,}/, 'jeton Slack']];
+          let cur = '', vus = new Set();
+          for (const l of diff.split('\n')) {
+            if (l.startsWith('+++ b/')) cur = l.slice(6);
+            else if (l.startsWith('+') && !l.startsWith('+++')) {
+              for (const [re, nom] of motifs) if (re.test(l) && !vus.has(cur)) { vus.add(cur); add('eleve', 'Secret probable (' + nom + ') dans `' + cur + '` (masqué)'); }
+            }
+          }
+          if (fs.existsSync('package.json') && fs.existsSync('package-lock.json')) {
+            let pkg = null;
+            try { pkg = JSON.parse(fs.readFileSync('package.json', 'utf8').replace(/^\uFEFF/, '')); } catch {}
+            const sc = (pkg && pkg.scripts) || {};
+            const run = ['typecheck', 'type-check', 'lint', 'test'].filter(n => typeof sc[n] === 'string' && !/no test specified/.test(sc[n]));
+            if (run.length) {
+              const i = spawnSync('npm', ['ci', '--no-audit', '--no-fund', '--ignore-scripts'], { encoding: 'utf8', timeout: 3e5, maxBuffer: 2e7 });
+              if (i.status !== 0) N.push('installation impossible, scripts non lancés');
+              else for (const n of run) {
+                const r = spawnSync('npm', ['run', n], { encoding: 'utf8', timeout: 3e5, maxBuffer: 2e7 });
+                if (r.status === 0) N.push('`' + n + '` OK');
+                else add('eleve', 'Script `' + n + '` en échec :\n' + ((r.stdout || '') + '\n' + (r.stderr || '')).trim().split('\n').slice(-8).join('\n').slice(0, 800));
+              }
+            }
+          }
+          const max = P.some(p => p.g === 'eleve') ? 'Élevé' : P.some(p => p.g === 'moyen') ? 'Moyen' : 'Faible';
+          const L = ['## Revue automatique', '', '**Score de risque : ' + max + '** · ' + P.length + ' problème(s)', ''];
+          if (P.length) for (const p of P) L.push('- [' + p.g + '] ' + p.m.replace(/\n/g, '\n  '));
+          else L.push('Aucun problème détecté sur ce push.');
+          if (N.length) L.push('', 'Contrôles : ' + N.join(' · '));
+          const out = L.join('\n');
+          fs.writeFileSync('resume-revue.md', out + '\n');
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, out + '\n');
+          if (process.env.GITHUB_EVENT_NAME === 'pull_request' && process.env.PR) spawnSync('gh', ['pr', 'comment', process.env.PR, '--body-file', 'resume-revue.md'], { encoding: 'utf8' });
+          console.log(out);
+          if (max === 'Élevé') process.exit(1);
+          REVUE
+          node "$RUNNER_TEMP/r.mjs"
